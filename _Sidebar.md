@@ -1,7 +1,7 @@
 ### [Home](https://github.com/mahjerion/Craft-to-Exile/wiki)
 
 ### Start Here
-* First Steps
+* [First Steps](https://github.com/mahjerion/Craft-to-Exile/wiki/First-Steps)
 * Traversing Dimensions
 * FAQ
 
