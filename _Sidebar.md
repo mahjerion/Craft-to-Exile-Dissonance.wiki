@@ -2,12 +2,12 @@
 
 ### Start Here
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile/wiki/First-Steps)
-* Crafting Equipment
-* Traversing Dimensions
-* FAQ
+* [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Crafting-Equipment)
+* [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile/wiki/Traversing-Dimensions)
+* [FAQ](https://github.com/mahjerion/Craft-to-Exile/wiki/FAQ)
 
 ### Mine & Slash
-* Equipment
+* [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
 * Ores
 * Currency
 * Maps
