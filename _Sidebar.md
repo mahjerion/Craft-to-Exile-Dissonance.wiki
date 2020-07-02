@@ -2,6 +2,7 @@
 
 ### Start Here
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile/wiki/First-Steps)
+* Crafting Equipment
 * Traversing Dimensions
 * FAQ
 
