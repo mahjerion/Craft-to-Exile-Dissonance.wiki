@@ -1,5 +1,7 @@
 ![Title](https://i.imgur.com/wIinFlk.png)
 
-Welcome to the Craft to Exile Wiki!
+Welcome to the Craft to Exile wiki!
 
-This is a WIP. None of the sidebar links work yet.
+Craft to Exile is a modpack designed around exploration. Mods in the modpack aim to enhance the players' experience with Mine and Slash - a thorough RPG mod dedicated to exploration. This mod draws inspiration from popular action RPGs such as Diablo II and Path of Exile.
+
+Please use the sidebar to navigate around the wiki.
