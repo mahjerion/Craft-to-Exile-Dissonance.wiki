@@ -1,3 +1,5 @@
+### Main Areas:
+
 Lv. 1-40  -  Overworld
 
 Lv. 10-25 -  Bumblezone
@@ -14,7 +16,7 @@ Lv. 60-75 -  Midnight
 
 Lv. 75+   -  Maps
 
-Side Areas:
+### Side Areas:
 
 Lv. 40+   - Cavern
 
