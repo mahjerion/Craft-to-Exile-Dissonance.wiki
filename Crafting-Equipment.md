@@ -1,11 +1,14 @@
 In Craft to Exile, it is possible to craft your equipment till end game. It's not recommended, but it's possible. Crafted gear will be limited in the tiers of power they can achieve, until approximately level 40. Up until then, you cannot craft legendary equipment (except for gold). Additionally, by crafted gear will scale to your level within limits (below). Also, by crafting your equipment, you limit your play-style to basically ranged or melee. To see what kind of equipment is available in Craft to Exile, click [here](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment).
 
+_Note: crafted equipment cannot be salvaged!_
+
 ### Melee Weapons (Levels)
 * 1-3: Wooden
 * 1-40: Gold
 * 4-10: Stone
 * 21-30: Iron
 * 31-35: Steel
+* 35-50: Magnite/Aquamarine
 * 36-40: Diamond/Neptunium
 * 41-45: Candy
 * 46-50: Necrum/Rainbow
