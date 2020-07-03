@@ -35,5 +35,5 @@
 * Kitchen
 * Fishing
 
-### Immersive Engineering
+### Tech
 * Getting Started With IE
