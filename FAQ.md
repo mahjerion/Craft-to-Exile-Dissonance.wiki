@@ -8,3 +8,6 @@
 > Unfortunately, there seems to be some sort of mod interaction that prevents Immersive Engineering hemp seeds to drop. As a temporary fix, I've added a crafting recipe for them.
 
 ![hemp recipe](https://i.imgur.com/iTGl6Ar.png)
+
+**Help! I died and my tomb didn't spawn. How do I get my stuff back?
+> If this happens, you can sneak + right click your death receipt while in creative mode to get your stuff back.
