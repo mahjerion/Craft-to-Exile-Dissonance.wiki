@@ -9,5 +9,5 @@
 
 ![hemp recipe](https://i.imgur.com/iTGl6Ar.png)
 
-**Help! I died and my tomb didn't spawn. How do I get my stuff back?
+**Help! I died and my tomb didn't spawn. How do I get my stuff back?**
 > If this happens, you can sneak + right click your death receipt while in creative mode to get your stuff back.
