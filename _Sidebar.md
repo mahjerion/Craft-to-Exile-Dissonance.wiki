@@ -10,6 +10,8 @@
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
 * [Ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency)
+* Spells
+* Talents
 * Maps
 * [Stations](https://github.com/mahjerion/Craft-to-Exile/wiki/Stations)
 * Suffixes
