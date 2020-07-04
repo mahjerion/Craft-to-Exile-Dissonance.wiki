@@ -10,6 +10,7 @@
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
 * [Ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency)
+* [Runes](https://github.com/mahjerion/Craft-to-Exile/wiki/Runes)
 * Spells
 * Talents
 * Maps
