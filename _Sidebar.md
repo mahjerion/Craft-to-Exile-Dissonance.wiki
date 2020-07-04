@@ -24,7 +24,7 @@
 * The End
 * Good Night's Sleep
 * Midnight
-* Maps
+* Endgame Maps
 
 ### MineColonies
 * Getting Started With Colonies
