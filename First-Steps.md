@@ -9,7 +9,5 @@ Craft to Exile was intended for group play. Luckily, partying is implemented (al
 There are a few other things you can do as well, such as setting up a **MineColonies** base, or playing with cooking and **Immersive Engineering**. The associated quests for these are located in the 'crafting' section of the quest log.
 
 Also,
-
-# PLEASE PRESS H OR YOU'RE MISSING OUT!
-
+### PLEASE PRESS H OR YOU'RE MISSING OUT!
 Do not worry about 'messing' up your skills and stats, as there are ways to recover points later.
