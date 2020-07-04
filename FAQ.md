@@ -19,4 +19,7 @@
 > There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client.
 
 **I spawned in and nothing loaded in, what happened?**
-> This is a known issue and I suspect it's because of MineColonies. Just restart and it should go away.
+> This is a known issue and I suspect it should be mostly fixed. If you're still encountering this check a few things:
+> 1. Try making a new world.
+> 1. _Delete_ and reinstall Craft to Exile.
+> 1. Check that there's about 4-6 GB allocated to Minecraft in the launcher options.
