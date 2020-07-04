@@ -1,1 +1,38 @@
-initial
+Stations allow the player to interact with **Mine and Slash** gear in a variety of ways.
+
+## Gear Repair Station
+
+This station allows you to repair your gear using [ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores).
+1. The top slot can hold a capacitor to lower the cost of repairing.
+1. The lower slot is the fuel (ore) input. It will consume any ores you place. You can only use the ores from **Mine and Slash**!
+1. The left area holds the items being repaired (input).
+1. The right area holds the repaired items (output).
+
+## Gear Salvage Station
+
+This station allows you to recycle gear to obtain ores and sometimes currency.
+
+The better the ore, the better the output!
+
+1. The top slot can hold a capacitor to increase the salvage chance.
+1. The left area holds the items being salvaged (input).
+1. The right area holds the obtained materials (output).
+
+## Gear Modify Station
+
+This station allows you to modify gears or maps with [currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency) or [runes](https://github.com/mahjerion/Craft-to-Exile/wiki/Runes).
+
+Note that runes can not be attached to gears without rune slots, or gears with a lower level than the rune.
+
+1. The top slot is the currency input.
+1. The left slot holds the gear to modify (input).
+1. The right slot holds the modified gear (output).
+
+## Map Device
+
+1. This allows you to activate the maps you have gathered, and sacrifice other maps to increase the Tier or Level of your current map. The maximum tier you can increase your map to is 5.
+1. The map device requires 2500 fuel.
+1. The map device must be in a 13x13 block open space to use a map.
+1. Right click the device with the map to begin.
+
+_Copied from [**Mine and Slash** wiki](https://github.com/RobertSkalko/Mine-and-Slash/wiki)._
