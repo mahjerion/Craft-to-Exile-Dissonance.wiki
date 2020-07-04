@@ -8,10 +8,10 @@
 
 ### Mine & Slash
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
-* Ores
-* Currency
+* [Ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores)
+* [Currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency)
 * Maps
-* Stations
+* [Stations](https://github.com/mahjerion/Craft-to-Exile/wiki/Stations)
 * Suffixes
 
 ### Dimensions
