@@ -1,0 +1,4 @@
+The Bumblezone is a low-level zone. There isn't as much to explore as some of the later zones, but nonetheless The Bumblezone provides you with a unique experience, bringing you across a honey-filled paradise (or wasteland). It is meant to be an introductory dimension. As such, quests in the zone provide you with a bit more experience than other zones.
+
+## How To Get There
+Simply find a bee nest and throw an ender pearl at it. It's that easy!
