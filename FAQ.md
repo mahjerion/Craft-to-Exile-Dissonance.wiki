@@ -10,7 +10,7 @@
 ![hemp recipe](https://i.imgur.com/iTGl6Ar.png)
 
 **How do I party in Craft to Exile?**
-> Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two).
+> Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team', you need to have permissions at least level 2 (just OP yourself/enable cheats).
 
 **Help! I died and my tomb didn't spawn. How do I get my stuff back?**
 > If this happens, you can sneak + right click your death receipt while in creative mode to get your stuff back.
