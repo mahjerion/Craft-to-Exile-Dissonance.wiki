@@ -11,3 +11,9 @@
 
 **Help! I died and my tomb didn't spawn. How do I get my stuff back?**
 > If this happens, you can sneak + right click your death receipt while in creative mode to get your stuff back.
+
+**Why is my quest log all bugged?**
+> There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client.
+
+** I spawned in and nothing loaded in, what happened?**
+> This is a known issue and I suspect it's because of MineColonies. Just restart and it should go away.
