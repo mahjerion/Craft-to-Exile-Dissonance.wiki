@@ -16,7 +16,7 @@
 
 ### Dimensions
 * Overworld
-* The Bumblezone
+* [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
 * Nether
 * The End
 * Good Night's Sleep
