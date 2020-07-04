@@ -1,4 +1,4 @@
-Craft to Exile follows a loose progression system that can be followed using the quest log. More dimensions are coming, but for the meantime, click the dimension to find out more.
+Craft to Exile follows a loose progression system that can be followed using the quest log. More dimensions are coming, but for the meantime, click the dimension to find out more (such as how to get there).
 
 ### Main Areas:
 
