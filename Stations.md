@@ -32,6 +32,8 @@ Note that runes can not be attached to gears without rune slots, or gears with a
 1. The left slot holds the gear to modify (input).
 1. The right slot holds the modified gear (output).
 
+Each modification you make will increase the instability of the gear. Instability increases the chances of breaking that equipment when you modify it.
+
 ## Map Device
 
 1. This allows you to activate the maps you have gathered, and sacrifice other maps to increase the Tier or Level of your current map. The maximum tier you can increase your map to is 5.
