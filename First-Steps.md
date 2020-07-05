@@ -10,4 +10,7 @@ There are a few other things you can do as well, such as setting up a **MineColo
 
 Also,
 ### PLEASE PRESS H OR YOU'RE MISSING OUT!
+
+![hub](https://i.imgur.com/hQHszFj.png)
+
 Do not worry about 'messing' up your skills and stats, as there are ways to recover points later.
