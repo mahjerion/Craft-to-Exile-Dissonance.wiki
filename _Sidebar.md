@@ -8,7 +8,7 @@
 
 ### Mine & Slash
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
-* Spells
+* [Skills/Spells](https://github.com/mahjerion/Craft-to-Exile/wiki/Skills)
 * Talents
 * [Ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency)
