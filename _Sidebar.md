@@ -15,7 +15,7 @@
 * Talents
 * Maps
 * [Stations](https://github.com/mahjerion/Craft-to-Exile/wiki/Stations)
-* Suffixes
+* Affixes
 
 ### Dimensions
 * Overworld
