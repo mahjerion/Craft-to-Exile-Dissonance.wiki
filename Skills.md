@@ -2,7 +2,7 @@
 
 In Craft to Exile, there are 6 different skill trees to choose from. You can access the skill menu through the **Mine and Slash** hub (press H).
 
-Note: you get to choose from an additional skill tree at level 10.
+Note: you get to choose from an additional skill tree at level 10. Be careful allocating your first point as you cannot take back the point. However, it is possible to craft reset potions later on.
 
 **Water**: Utility & Healing
 **Fire**: Damage
