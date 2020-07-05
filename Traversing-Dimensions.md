@@ -4,7 +4,7 @@ Craft to Exile follows a loose progression system that can be followed using the
 
 Lv. 1-40  -  Overworld
 
-Lv. 10-25 -  [Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
+Lv. 10-25 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
 
 Lv. 20-35 -  Nether
 
