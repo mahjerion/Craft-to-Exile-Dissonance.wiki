@@ -1,3 +1,5 @@
+![storage](https://media.forgecdn.net/attachments/32/863/2015-04-19_23.png)
+
 Storage Drawers adds a plethora of aesthetic storage containers. Not only aesthetic, these containers are compact and highly functional.
 
 ## Usage
