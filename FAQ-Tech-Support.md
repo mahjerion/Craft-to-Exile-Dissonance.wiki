@@ -18,6 +18,9 @@
 **Common ore doesn't seem to repair my gear, why?**
 > Common ore is _awful_ at repairing - it's super inefficient. Please use at least uncommon ore.
 
+**The quest log isn't detecting that I've traveled to ____ dimension. Is it broken?**
+> Chances are you aren't close enough to X:0, Y:0, Z:0. Due to how **Custom Quests** is coded, it is not possible (currently) to check for travel to a dimension at any point.
+
 **Help! I died and my tomb didn't spawn. How do I get my stuff back?**
 > If this happens, you can sneak + right click your death receipt while in creative mode to get your stuff back.
 
