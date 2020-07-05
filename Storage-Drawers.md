@@ -8,4 +8,4 @@ Storage Drawers adds a plethora of aesthetic storage containers. Not only aesthe
 **Shift+Left-Click**: Remove a full stack from the drawer.
 **Shift+Right-Click** _with empty hand/off hand_: Open UI to see exact item counts and manage applied upgrades.
 
-_Copied from [Storage Drawers page.](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)_
+_Copied from [Storage Drawers page](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)._
