@@ -1,6 +1,6 @@
-Stations allow the player to interact with **Mine and Slash** gear in a variety of ways.
-
 ![Stations](https://i.imgur.com/pz1WKOp.png)
+
+Stations allow the player to interact with **Mine and Slash** gear in a variety of ways.
 
 ## Gear Repair Station
 
