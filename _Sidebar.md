@@ -4,6 +4,7 @@
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile/wiki/First-Steps)
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Crafting-Equipment)
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile/wiki/Traversing-Dimensions)
+* [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile/wiki/Storage-Drawers)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile/wiki/FAQ-Tech-Support)
 
 ### Mine & Slash
