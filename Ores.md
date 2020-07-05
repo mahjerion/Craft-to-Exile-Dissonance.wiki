@@ -1,8 +1,8 @@
+![Ores](https://i.imgur.com/BILLPh4.png)
+
 In Craft to Exile, you might find various ores from **Mine and Slash**. These have rarities associated with them: common, uncommon, rare, epic, legendary. The rarer ores are found deeper in the caves.
 
 Ores have a few uses in Craft to Exile:
 1. You use them to craft various items from **Mine and Slash** (check JEI), such as [currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency).
 1. You use them to repair your equipment using the [repair station](https://github.com/mahjerion/Craft-to-Exile/wiki/Stations).
 1. You can craft lower tier ore into higher tier ore (check JEI).
-
-![Ores](https://i.imgur.com/BILLPh4.png)
