@@ -22,6 +22,8 @@ The better the ore, the better the output!
 
 ## Gear Modify Station
 
+![modify station](https://i.imgur.com/Iuc47TJ.png)
+
 This station allows you to modify gears or maps with [currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency) or [runes](https://github.com/mahjerion/Craft-to-Exile/wiki/Runes).
 
 Note that runes can not be attached to gears without rune slots, or gears with a lower level than the rune.
