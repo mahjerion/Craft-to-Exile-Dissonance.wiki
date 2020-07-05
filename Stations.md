@@ -1,5 +1,7 @@
 Stations allow the player to interact with **Mine and Slash** gear in a variety of ways.
 
+![Stations](https://i.imgur.com/pz1WKOp.png)
+
 ## Gear Repair Station
 
 This station allows you to repair your gear using [ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores).
