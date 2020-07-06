@@ -26,7 +26,7 @@
 > This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled. Alternatively, you can have an admin use '/deathhistory'.
 
 **Why is my quest log all bugged?**
-> There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client.
+> There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client. Note: this will erase questing progress.
 
 **I spawned in and nothing loaded in, what happened?**
 > This is a known issue and I suspect it should be mostly fixed. If you're still encountering this check a few things:
