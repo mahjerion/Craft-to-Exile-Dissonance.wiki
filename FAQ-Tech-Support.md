@@ -23,7 +23,7 @@
 
 **Help! I died and my corpse didn't spawn. How do I get my stuff back?**
 
-> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to use view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled.
+> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to use view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled. Alternatively, you can have an admin use '/deathhistory'.
 
 **Why is my quest log all bugged?**
 > There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client.
