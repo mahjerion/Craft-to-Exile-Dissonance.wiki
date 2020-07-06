@@ -21,11 +21,9 @@
 **The quest log isn't detecting that I've traveled to ____ dimension. Is it broken?**
 > Chances are you aren't close enough to X:0, Y:0, Z:0. Due to how **Custom Quests** is coded, it is not possible (currently) to check for travel to a dimension at any point.
 
-**Help! I died and my tomb didn't spawn. How do I get my stuff back?**
+**Help! I died and my corpse didn't spawn. How do I get my stuff back?**
 
-![gravestone](https://i.imgur.com/sIeDQ5E.png)
-
-> This may happen. If it does and you can't find your gravestone, then the only way to recover your stuff is to use /db (must be op or have cheats on). This will let you restore your items. **Death Back-Up** automatically archives your deaths.
+> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to use view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled.
 
 **Why is my quest log all bugged?**
 > There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client.
