@@ -9,6 +9,7 @@
 * [Comforts](https://www.curseforge.com/minecraft/mc-mods/comforts)
 * [Pane In The Glass](https://www.curseforge.com/minecraft/mc-mods/pane-in-the-glass)
 * [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
+* [Spice of Life: Carrot Edition](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition)
 * Movement Mods: Wall-Jump!, Air Hop, Dash, Step, Leap
 
 ## Keeping An Eye Out
