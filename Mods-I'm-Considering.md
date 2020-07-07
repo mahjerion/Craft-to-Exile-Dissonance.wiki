@@ -8,6 +8,7 @@
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus)
 * [Pam's HarvestCraft 2](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)
+* Farlanders
 
 ## Keeping An Eye Out
 * [Atum 2](https://www.curseforge.com/minecraft/mc-mods/atum) <-- soon to be in 1.15.2
