@@ -6,7 +6,6 @@
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Venture](https://www.curseforge.com/minecraft/mc-mods/venture)
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
-* [Pandora's Creatures](https://www.curseforge.com/minecraft/mc-mods/pandoras-creatures)
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus)
 * [Pam's HarvestCraft 2](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)
 
