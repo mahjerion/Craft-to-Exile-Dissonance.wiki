@@ -3,13 +3,8 @@
 * [Venture](https://www.curseforge.com/minecraft/mc-mods/venture)
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Pandora's Creatures](https://www.curseforge.com/minecraft/mc-mods/pandoras-creatures)
-* [Snow! Real Magic!](https://www.curseforge.com/minecraft/mc-mods/snow-real-magic)
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus)
 * [Pam's HarvestCraft 2](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)
-* [Comforts](https://www.curseforge.com/minecraft/mc-mods/comforts)
-* [Pane In The Glass](https://www.curseforge.com/minecraft/mc-mods/pane-in-the-glass)
-* [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
-* [Spice of Life: Carrot Edition](https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition)
 * Movement Mods: Wall-Jump!, Air Hop, Dash, Step, Leap
 
 ## Keeping An Eye Out
