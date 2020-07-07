@@ -5,7 +5,6 @@
 * [Pandora's Creatures](https://www.curseforge.com/minecraft/mc-mods/pandoras-creatures)
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus)
 * [Pam's HarvestCraft 2](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)
-* Movement Mods: Wall-Jump!, Air Hop, Dash, Step, Leap
 
 ## Keeping An Eye Out
 * [Atum 2](https://www.curseforge.com/minecraft/mc-mods/atum) <-- soon to be in 1.15.2
