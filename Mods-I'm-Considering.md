@@ -1,3 +1,7 @@
+## Coming Soon
+* [Create](https://www.curseforge.com/minecraft/mc-mods/create)
+* [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
+
 ## Potential
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Venture](https://www.curseforge.com/minecraft/mc-mods/venture)
@@ -10,4 +14,4 @@
 * [Atum 2](https://www.curseforge.com/minecraft/mc-mods/atum) <-- soon to be in 1.15.2
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 * The Aether
-* Savage to Ravage
+* [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
