@@ -11,7 +11,6 @@
 * Farlanders
 * [The Abyss Project](https://www.curseforge.com/minecraft/mc-mods/the-abyss)
 * [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/the-abyss)
-* [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph)
 
 ## Keeping An Eye Out
 * [Atum 2](https://www.curseforge.com/minecraft/mc-mods/atum) <-- soon to be in 1.15.2
