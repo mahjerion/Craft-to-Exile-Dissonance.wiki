@@ -3,12 +3,12 @@
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [The Abyss Project](https://www.curseforge.com/minecraft/mc-mods/the-abyss)
 * [Pam's HarvestCraft 2](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core)
-* [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 
 ## Potential
 * [Venture](https://www.curseforge.com/minecraft/mc-mods/venture)
 * [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/the-abyss)
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus) + [Farlanders](https://www.curseforge.com/minecraft/mc-mods/farlanders)
+* [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 
 ## Keeping An Eye Out
 * [Atum 2](https://www.curseforge.com/minecraft/mc-mods/atum) <-- soon to be in 1.15.2
