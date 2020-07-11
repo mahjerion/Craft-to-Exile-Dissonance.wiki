@@ -1,7 +1,7 @@
 ## Coming Soon
 
 ## Potential
-* [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/the-abyss)
+* [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus) + [Farlanders](https://www.curseforge.com/minecraft/mc-mods/farlanders)
 * [Hardcore Revival](https://www.curseforge.com/minecraft/mc-mods/hardcore-revival)
 * [Flopper](https://www.curseforge.com/minecraft/mc-mods/flopper)
