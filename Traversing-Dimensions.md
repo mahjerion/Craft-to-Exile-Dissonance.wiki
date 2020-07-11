@@ -2,24 +2,28 @@ Craft to Exile follows a loose progression system that can be followed using the
 
 ### Main Areas:
 
-Lv. 1-40  -  Overworld
+Lv. 1-30  -  Overworld
 
-Lv. 10-25 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
+Lv. 10-18 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
 
-Lv. 20-35 -  Nether
+Lv. 18-26 -  Nether
 
-Lv. 35-40 -  The End
+Lv. 26-30 -  The End
 
-Lv. 40-55 -  Good Night's Sleep (Good Dream)
+Lv. 30-40 -  Atum
 
-Lv. 40-65 -  Good Night's Sleep (Nightmare)
+Lv. 40-45 -  Good Night's Sleep (Good Dream)
 
-Lv. 60-75 -  Midnight
+Lv. 45-50 -  Good Night's Sleep (Nightmare)
 
-Lv. 75+   -  Maps
+Lv. 50-58 -  Midnight
+
+Lv. 58-66 -  The Abyss
+
+Lv. 66+   -  Maps
 
 ### Side Areas:
 
-Lv. 40+   - Cavern
+Lv. 30+   - Cavern
 
-Lv. 80+   - Cavern II
+Lv. 70+   - Cavern II
