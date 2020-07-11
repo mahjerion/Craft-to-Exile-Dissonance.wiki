@@ -14,7 +14,7 @@ Lv. 30-40 -  Atum
 
 Lv. 40-45 -  Good Night's Sleep (Good Dream)
 
-Lv. 45-50 -  Good Night's Sleep (Nightmare)
+Lv. 40-50 -  Good Night's Sleep (Nightmare)
 
 Lv. 50-58 -  Midnight
 
