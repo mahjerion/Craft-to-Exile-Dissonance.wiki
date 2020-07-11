@@ -21,11 +21,13 @@
 ### Dimensions
 * Overworld
 * [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
-* Nether
+* The Nether
 * The End
+* Atum
 * Good Night's Sleep
 * Midnight
-* Endgame Maps
+* The Abyss
+* Maps
 
 ### MineColonies
 * Getting Started With Colonies
