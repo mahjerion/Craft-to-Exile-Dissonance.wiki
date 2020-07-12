@@ -18,9 +18,7 @@ Lv. 40-50 -  Good Night's Sleep (Nightmare)
 
 Lv. 50-58 -  Midnight
 
-Lv. 58-66 -  The Abyss
-
-Lv. 66+   -  Maps
+Lv. 59+   -  Maps
 
 ### Side Areas:
 
