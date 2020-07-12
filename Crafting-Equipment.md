@@ -43,4 +43,4 @@ _Note: crafted equipment cannot be salvaged!_
 * 21-40: Heavy Plated Shield
 * 51-60: Rockshroom Shield
 
-* - can be crafted into a unique (1% chance).
+\* - can be crafted into a unique (1% chance).
