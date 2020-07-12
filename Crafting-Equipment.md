@@ -5,43 +5,42 @@ _Note: crafted equipment cannot be salvaged!_
 ### Melee Weapons (Levels)
 * 1-3: Wooden
 * 1-40: Gold*
-* 4-10: Stone
-* 21-30: Iron
-* 31-35: Steel
-* 35-50: Magnite*/Aquamarine*
-* 36-40: Diamond/Neptunium*
-* 41-45: Candy
-* 46-50: Necrum/Rainbow
-* 51-55: Zitrite/Positite
-* 56-60: Negatite
-* 61-62: Shadowroot
-* 63-65: Nightstone
-* 66-68: Ebonite
-* 69-70: Nagrilite
-* 71-72: Tenebrum
+* 4-8: Stone
+* 9-20: Iron
+* 21-30: Diamond/Neptunium*
+* 31-35: Magnite*/Aquamarine*
+* 41-43: Candy
+* 44-46: Necrum/Rainbow
+* 47-49: Zitrite/Positite
+* 49-50: Negatite
+* 50-51: Shadowroot
+* 51-52: Nightstone
+* 52-53: Ebonite
+* 53-54: Nagrilite
+* 54-55: Tenebrum
 
 ### Bows (Levels)
-* 1-15: Bow
-* 16-30: Crossbow
-* 31-45: Neptunium Bow*
+* 1-10: Bow
+* 11-20: Crossbow
+* 21-40: Neptunium Bow*
 
 ### Armours (Levels)
 * 1-10: Leather
 * 1-40: Gold*
 * 11-20: Chainmail/Faraday
-* 21-30: Iron
-* 36-40: Diamond/Neptunium*
-* 41-45: Candy
-* 46-50: Rainbow
-* 51-55: Zitrite/Positite
-* 56-60: Negatite
-* 61-65: Rockshroom
-* 66-70: Tenebrum
+* 11-20: Iron
+* 21-30: Diamond/Neptunium*
+* 41-43: Candy
+* 44-46: Rainbow
+* 47-49: Zitrite/Positite
+* 49-50: Negatite
+* 51-54: Rockshroom
+* 55-58: Tenebrum
 
 ### Shields (Levels)
-* 1-20: Shield
-* 21-40: Honey Crystal Shield*
-* 41-60: Heavy Plated Shield
-* 61-70: Rockshroom Shield
+* 1-10: Shield
+* 11-20: Honey Crystal Shield*
+* 21-40: Heavy Plated Shield
+* 51-60: Rockshroom Shield
 
 * - can be crafted into a unique (1% chance).
