@@ -26,7 +26,6 @@
 * Atum
 * Good Night's Sleep
 * Midnight
-* The Abyss
 * Maps
 
 ### MineColonies
