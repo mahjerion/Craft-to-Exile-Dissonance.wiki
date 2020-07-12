@@ -58,4 +58,5 @@ _Note: crafted equipment cannot be salvaged!_
 * 51-60: Rockshroom Shield
 
 \* - can be crafted into a unique (1% chance).
+
 _Italicized_ equipment can't actually be crafted but can be found in the **Atum** dimension.
