@@ -4,11 +4,15 @@ _Note: crafted equipment cannot be salvaged!_
 
 ### Melee Weapons (Levels)
 * 1-3: Wooden
-* 1-40: Gold*
+* 1-30: Gold*
 * 4-8: Stone
 * 9-20: Iron
 * 21-30: Diamond/Neptunium*
+* 26-30: Limestone
+* 31-35: Stoneguard (Khnumite)
 * 31-35: Magnite*/Aquamarine*
+* 36-40: _Atum Scepters + Atum Iron Weapons_
+* 40: _Atum Special Equipment_
 * 41-43: Candy
 * 44-46: Necrum/Rainbow
 * 47-49: Zitrite/Positite
@@ -22,14 +26,21 @@ _Note: crafted equipment cannot be salvaged!_
 ### Bows (Levels)
 * 1-10: Bow
 * 11-20: Crossbow
-* 21-40: Neptunium Bow*
+* 21-30: Neptunium Bow*
+* 31-35: _Shortbow_
+* 40: _Atum Special Equipment_
 
 ### Armours (Levels)
 * 1-10: Leather
-* 1-40: Gold*
+* 1-30: Gold*
 * 11-20: Chainmail/Faraday
 * 11-20: Iron
 * 21-30: Diamond/Neptunium*
+* 31-33: Mummy/Wanderer
+* 31-50: Desert (Gold)*
+* 34-36: Desert (Iron)
+* 37-39: Desert (Diamond)
+* 40: _Atum Special Equipment*_
 * 41-43: Candy
 * 44-46: Rainbow
 * 47-49: Zitrite/Positite
@@ -40,7 +51,11 @@ _Note: crafted equipment cannot be salvaged!_
 ### Shields (Levels)
 * 1-10: Shield
 * 11-20: Honey Crystal Shield*
-* 21-40: Heavy Plated Shield
+* 21-30: Heavy Plated Shield
+* 31-35: Stoneguard Shield
+* 36-40: Brigand
+* 45: _Atum's Protection*_
 * 51-60: Rockshroom Shield
 
 \* - can be crafted into a unique (1% chance).
+_Italicized_ equipment can't actually be crafted but can be found in the **Atum** dimension.
