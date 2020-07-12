@@ -9,3 +9,4 @@
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
+* [Extended Nether](https://www.curseforge.com/minecraft/mc-mods/extended-nether)
