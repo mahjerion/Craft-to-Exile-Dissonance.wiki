@@ -18,7 +18,7 @@ Lv. 40-50 -  Good Night's Sleep (Nightmare)
 
 Lv. 50-58 -  Midnight
 
-Lv. 59+   -  Maps
+Lv. 30+   -  Maps
 
 ### Side Areas:
 
