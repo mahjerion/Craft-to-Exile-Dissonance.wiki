@@ -6,6 +6,8 @@
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
 * [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)
 * [More Overlays Updated](https://www.curseforge.com/minecraft/mc-mods/more-overlays-updated)
+* [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
+* [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
