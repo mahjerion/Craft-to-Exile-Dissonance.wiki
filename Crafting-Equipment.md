@@ -52,7 +52,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 11-20: Honey Crystal Shield*
 * 21-60: Heavy Plated Shield
 * 31-35: Stoneguard Shield
-* 36-40: Brigand
+* 36-40: Brigand Shield
 * 51-60: Rockshroom Shield
 
 \* - can be crafted into a unique (1% chance).
