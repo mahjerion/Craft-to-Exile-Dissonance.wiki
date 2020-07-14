@@ -10,6 +10,7 @@
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [Portable Crafter (Forge)](https://www.curseforge.com/minecraft/mc-mods/portable-crafter-forge)
+* [Restricted Portals](https://www.curseforge.com/minecraft/mc-mods/restricted-portals)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
