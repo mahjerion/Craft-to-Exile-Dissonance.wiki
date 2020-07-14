@@ -7,11 +7,13 @@ _Note: crafted equipment cannot be salvaged!_
 * 1-30: Gold*
 * 4-8: Stone
 * 9-20: Iron
-* 21-30: Diamond/Neptunium*
+* 21-30: Diamond
+* 21-40: Neptunium*
 * 26-30: Limestone
 * 31-35: Stoneguard (Khnumite)
 * 31-35: Magnite*/Aquamarine*
 * 36-40: _Atum Scepters + Atum Iron Weapons_
+* 36-50: Steel
 * 40: _Atum Special Equipment_
 * 41-43: Candy
 * 44-46: Necrum/Rainbow
@@ -26,7 +28,7 @@ _Note: crafted equipment cannot be salvaged!_
 ### Bows (Levels)
 * 1-10: Bow
 * 11-20: Crossbow
-* 21-30: Neptunium Bow*
+* 21-40: Neptunium Bow*
 * 31-35: _Shortbow_
 * 40: _Atum Special Equipment_
 
@@ -35,10 +37,12 @@ _Note: crafted equipment cannot be salvaged!_
 * 1-30: Gold*
 * 11-20: Chainmail/Faraday
 * 11-20: Iron
-* 21-30: Diamond/Neptunium*
+* 21-30: Diamond
+* 21-40: Neptunium*
 * 31-33: Mummy/Wanderer
 * 31-50: Desert (Gold)*
 * 34-36: Desert (Iron)
+* 36-50: Steel
 * 37-39: Desert (Diamond)
 * 40: _Atum Special Equipment*_
 * 41-43: Candy
