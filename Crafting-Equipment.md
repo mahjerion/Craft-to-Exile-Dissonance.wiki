@@ -20,10 +20,10 @@ _Note: crafted equipment cannot be salvaged!_
 * 47-49: Zitrite/Positite
 * 49-50: Negatite
 * 50-51: Shadowroot
-* 51-52: Nightstone
-* 52-53: Ebonite
-* 53-54: Nagrilite
-* 54-55: Tenebrum
+* 52-53: Nightstone
+* 54-55: Ebonite
+* 56-57: Nagrilite
+* 58-60: Tenebrum
 
 ### Bows (Levels)
 * 1-10: Bow
