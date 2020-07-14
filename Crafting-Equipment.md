@@ -12,9 +12,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 26-30: Limestone
 * 31-35: Stoneguard (Khnumite)
 * 31-35: Magnite*/Aquamarine*
-* 36-40: _Atum Scepters + Atum Iron Weapons_
 * 36-60: Steel
-* 40: _Atum Special Equipment_
 * 41-43: Candy
 * 44-46: Necrum/Rainbow
 * 47-49: Zitrite/Positite
@@ -29,8 +27,6 @@ _Note: crafted equipment cannot be salvaged!_
 * 1-10: Bow
 * 11-20: Crossbow
 * 21-40: Neptunium Bow*
-* 31-35: _Shortbow_
-* 40: _Atum Special Equipment_
 
 ### Armours (Levels)
 * 1-10: Leather
@@ -44,7 +40,6 @@ _Note: crafted equipment cannot be salvaged!_
 * 34-36: Desert (Iron)
 * 36-60: Steel
 * 37-39: Desert (Diamond)
-* 40: _Atum Special Equipment*_
 * 41-43: Candy
 * 44-46: Rainbow
 * 47-49: Zitrite/Positite
@@ -58,7 +53,6 @@ _Note: crafted equipment cannot be salvaged!_
 * 21-60: Heavy Plated Shield
 * 31-35: Stoneguard Shield
 * 36-40: Brigand
-* 45: _Atum's Protection*_
 * 51-60: Rockshroom Shield
 
 \* - can be crafted into a unique (1% chance).
