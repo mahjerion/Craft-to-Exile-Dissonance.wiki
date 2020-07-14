@@ -13,7 +13,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 31-35: Stoneguard (Khnumite)
 * 31-35: Magnite*/Aquamarine*
 * 36-40: _Atum Scepters + Atum Iron Weapons_
-* 36-50: Steel
+* 36-60: Steel
 * 40: _Atum Special Equipment_
 * 41-43: Candy
 * 44-46: Necrum/Rainbow
@@ -42,7 +42,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 31-33: Mummy/Wanderer
 * 31-50: Desert (Gold)*
 * 34-36: Desert (Iron)
-* 36-50: Steel
+* 36-60: Steel
 * 37-39: Desert (Diamond)
 * 40: _Atum Special Equipment*_
 * 41-43: Candy
@@ -55,7 +55,7 @@ _Note: crafted equipment cannot be salvaged!_
 ### Shields (Levels)
 * 1-10: Shield
 * 11-20: Honey Crystal Shield*
-* 21-30: Heavy Plated Shield
+* 21-60: Heavy Plated Shield
 * 31-35: Stoneguard Shield
 * 36-40: Brigand
 * 45: _Atum's Protection*_
