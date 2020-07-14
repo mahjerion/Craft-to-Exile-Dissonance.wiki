@@ -9,6 +9,7 @@
 * [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
+* [Portable Crafter (Forge)](https://www.curseforge.com/minecraft/mc-mods/portable-crafter-forge)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
