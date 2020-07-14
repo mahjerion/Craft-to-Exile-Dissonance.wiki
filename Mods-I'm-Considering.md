@@ -8,6 +8,7 @@
 * [More Overlays Updated](https://www.curseforge.com/minecraft/mc-mods/more-overlays-updated)
 * [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
+* [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
