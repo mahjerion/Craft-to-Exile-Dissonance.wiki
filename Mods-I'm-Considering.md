@@ -15,8 +15,11 @@
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
 * [Extended Nether](https://www.curseforge.com/minecraft/mc-mods/extended-nether)
 
-## Replace Lycanites If I Remove It
+## POSSIBLY Replace Lycanites If I Remove It
+I will only do this if I can find mods to replace the functionality of LycanitesMobs that I added it for in the first place.
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus) + [Farlanders](https://www.curseforge.com/minecraft/mc-mods/farlanders)
-* [Nasty Mobs](https://www.curseforge.com/minecraft/mc-mods/nasty-mobs)
-* [AzureDoom's Doom Mod](https://www.curseforge.com/minecraft/mc-mods/azuredoom-doom-mod)
-* [Minions Mod](https://www.curseforge.com/minecraft/mc-mods/minions-mod)
+* [Nasty Mobs](https://www.curseforge.com/minecraft/mc-mods/nasty-mobs) <-- increase difficulty of vanilla
+* [AzureDoom's Doom Mod](https://www.curseforge.com/minecraft/mc-mods/azuredoom-doom-mod) <-- nether mobs
+* [Minions Mod](https://www.curseforge.com/minecraft/mc-mods/minions-mod) <-- replace summoning
+* [Mystical World](https://www.curseforge.com/minecraft/mc-mods/mystical-world) <-- flesh out world
+* [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus)
