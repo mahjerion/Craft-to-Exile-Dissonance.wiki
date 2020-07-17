@@ -14,6 +14,8 @@
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
 * [Extended Nether](https://www.curseforge.com/minecraft/mc-mods/extended-nether)
+* [Advent of Ascension](https://www.curseforge.com/minecraft/mc-mods/advent-of-ascension-nevermine)
+* [Ice and Fire](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)
 
 ## POSSIBLY Replace Lycanites If I Remove It
 I will only do this if I can find mods to replace the functionality of LycanitesMobs that I added it for in the first place.
