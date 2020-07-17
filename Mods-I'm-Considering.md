@@ -9,6 +9,7 @@
 * [Restricted Portals](https://www.curseforge.com/minecraft/mc-mods/restricted-portals)
 
 ## Keeping An Eye Out
+* [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
