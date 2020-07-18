@@ -27,7 +27,7 @@
 * Atum
 * Good Night's Sleep
 * Midnight
-* Maps
+* Map Dimension
 
 ### MineColonies
 * Getting Started With Colonies
