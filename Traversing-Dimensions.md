@@ -22,6 +22,4 @@ Lv. 30+   -  Maps
 
 ### Side Areas:
 
-Lv. 30+   - Cavern
-
-Lv. 70+   - Cavern II
+Lv. 30+   - Mining Dimension
