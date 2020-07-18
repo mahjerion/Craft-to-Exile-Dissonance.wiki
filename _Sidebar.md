@@ -26,7 +26,7 @@
 * [The End](https://github.com/mahjerion/Craft-to-Exile/wiki/The-End)
 * [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile/wiki/Mining-Dimension)
 * [Atum](https://github.com/mahjerion/Craft-to-Exile/wiki/Atum)
-* [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile/wiki/Good-Nights-Sleep)
+* [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile/wiki/Good-Night's-Sleep)
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile/wiki/Midnight)
 * Maps (Dimension)
 
