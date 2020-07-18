@@ -20,7 +20,7 @@
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile/wiki/Summoning)
 
 ### Dimensions
-* Overworld
+* [Overworld](https://github.com/mahjerion/Craft-to-Exile/wiki/Overworld)
 * [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
 * [Nether](https://github.com/mahjerion/Craft-to-Exile/wiki/Nether)
 * [The End](https://github.com/mahjerion/Craft-to-Exile/wiki/The-End)
@@ -31,7 +31,7 @@
 * Maps (Dimension)
 
 ### MineColonies
-* Getting Started With Colonies
+* [Getting Started With Colonies](https://github.com/mahjerion/Craft-to-Exile/wiki/Getting-Started-With-Colonies)
 * Buildings
 * Citizens
 * Raids
