@@ -6,6 +6,7 @@
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile/wiki/Traversing-Dimensions)
 * [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile/wiki/Storage-Drawers)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile/wiki/FAQ-Tech-Support)
+* [Known Issues](https://github.com/mahjerion/Craft-to-Exile/wiki/Known-Issues)
 
 ### Mine & Slash
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
@@ -21,12 +22,12 @@
 ### Dimensions
 * Overworld
 * [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
-* Nether
-* The End
-* Mining Dimension
-* Atum
-* Good Night's Sleep
-* Midnight
+* [Nether](https://github.com/mahjerion/Craft-to-Exile/wiki/Nether)
+* [The End](https://github.com/mahjerion/Craft-to-Exile/wiki/The-End)
+* [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile/wiki/Mining-Dimension)
+* [Atum](https://github.com/mahjerion/Craft-to-Exile/wiki/Atum)
+* [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile/wiki/Good-Nights-Sleep)
+* [Midnight](https://github.com/mahjerion/Craft-to-Exile/wiki/Midnight)
 * Maps (Dimension)
 
 ### MineColonies
