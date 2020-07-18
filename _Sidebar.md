@@ -14,7 +14,7 @@
 * [Ores](https://github.com/mahjerion/Craft-to-Exile/wiki/Ores)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile/wiki/Currency)
 * [Runes](https://github.com/mahjerion/Craft-to-Exile/wiki/Runes)
-* Maps
+* Maps (Item)
 * [Stations](https://github.com/mahjerion/Craft-to-Exile/wiki/Stations)
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile/wiki/Summoning)
 
@@ -27,7 +27,7 @@
 * Atum
 * Good Night's Sleep
 * Midnight
-* Map Dimension
+* Maps (Dimension)
 
 ### MineColonies
 * Getting Started With Colonies
