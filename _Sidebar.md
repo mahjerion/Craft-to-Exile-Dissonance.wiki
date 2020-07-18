@@ -21,7 +21,7 @@
 ### Dimensions
 * Overworld
 * [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
-* The Nether
+* Nether
 * The End
 * Mining Dimension
 * Atum
