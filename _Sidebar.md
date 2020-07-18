@@ -16,7 +16,7 @@
 * [Runes](https://github.com/mahjerion/Craft-to-Exile/wiki/Runes)
 * Maps
 * [Stations](https://github.com/mahjerion/Craft-to-Exile/wiki/Stations)
-* [Summoning]()
+* [Summoning](https://github.com/mahjerion/Craft-to-Exile/wiki/Summoning)
 
 ### Dimensions
 * Overworld
