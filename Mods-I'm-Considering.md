@@ -1,4 +1,6 @@
 ## Coming Soon
+* [End: Reborn](https://www.curseforge.com/minecraft/mc-mods/end-reborn) <-- end mobs (also compat with endergetic exp.)
+* [Minions Mod](https://www.curseforge.com/minecraft/mc-mods/minions-mod) <-- replace summoning
 
 ## Potential
 * [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)
@@ -20,8 +22,6 @@ I will only do this if I can find mods to replace the functionality of Lycanites
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus) + [Farlanders](https://www.curseforge.com/minecraft/mc-mods/farlanders)
 * [Nasty Mobs](https://www.curseforge.com/minecraft/mc-mods/nasty-mobs) <-- increase difficulty of vanilla
 * [AzureDoom's Doom Mod](https://www.curseforge.com/minecraft/mc-mods/azuredoom-doom-mod) <-- nether mobs
-* [End: Reborn](https://www.curseforge.com/minecraft/mc-mods/end-reborn) <-- end mobs (also compat with endergetic exp.)
-* [Minions Mod](https://www.curseforge.com/minecraft/mc-mods/minions-mod) <-- replace summoning
 
 One of:
 * [Mystical World](https://www.curseforge.com/minecraft/mc-mods/mystical-world) <-- flesh out world
