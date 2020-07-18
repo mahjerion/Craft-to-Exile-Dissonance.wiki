@@ -24,6 +24,7 @@ I will only do this if I can find mods to replace the functionality of Lycanites
 * [AzureDoom's Doom Mod](https://www.curseforge.com/minecraft/mc-mods/azuredoom-doom-mod) <-- nether mobs
 * [End: Reborn](https://www.curseforge.com/minecraft/mc-mods/end-reborn) <-- end mobs (also compat with endergetic exp.)
 * [Minions Mod](https://www.curseforge.com/minecraft/mc-mods/minions-mod) <-- replace summoning
+
 One of:
 * [Mystical World](https://www.curseforge.com/minecraft/mc-mods/mystical-world) <-- flesh out world
 * [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) <-- flesh out world
