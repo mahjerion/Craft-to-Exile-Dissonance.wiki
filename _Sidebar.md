@@ -23,6 +23,7 @@
 * [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
 * The Nether
 * The End
+* Mining Dimension
 * Atum
 * Good Night's Sleep
 * Midnight
