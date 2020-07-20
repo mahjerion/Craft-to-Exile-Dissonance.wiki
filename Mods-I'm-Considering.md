@@ -8,6 +8,7 @@
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [Restricted Portals](https://www.curseforge.com/minecraft/mc-mods/restricted-portals)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
+* [Storage Overhaul](https://www.curseforge.com/minecraft/mc-mods/storage-overhaul)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
