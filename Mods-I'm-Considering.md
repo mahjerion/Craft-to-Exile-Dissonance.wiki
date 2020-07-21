@@ -6,6 +6,10 @@
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
+* [Bandits](https://www.curseforge.com/minecraft/mc-mods/bandits)
+* [Rotten Creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
+* [Stray Spawns](https://www.curseforge.com/minecraft/mc-mods/stray-spawn)
+* [Dude! Where's My Horse?](https://www.curseforge.com/minecraft/mc-mods/dude-wheres-my-horse)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
