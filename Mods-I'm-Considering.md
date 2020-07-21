@@ -22,9 +22,6 @@ I will only do this if I can find mods to replace the functionality of Lycanites
 * [Nasty Mobs](https://www.curseforge.com/minecraft/mc-mods/nasty-mobs) <-- increase difficulty of vanilla
 * [AzureDoom's Doom Mod](https://www.curseforge.com/minecraft/mc-mods/azuredoom-doom-mod) <-- add more to the Nether (subject to change)
 * [Minions Mod](https://www.curseforge.com/minecraft/mc-mods/minions-mod) <-- replace summoning
-
-One of:
-* [Mystical World](https://www.curseforge.com/minecraft/mc-mods/mystical-world) <-- flesh out overworld
 * [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) <-- flesh out overworld
 
 Added:
