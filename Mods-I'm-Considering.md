@@ -1,14 +1,11 @@
 ## Coming Soon
 
 ## Potential
-* [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
 * [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
-* [Restricted Portals](https://www.curseforge.com/minecraft/mc-mods/restricted-portals)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
-* [Storage Overhaul](https://www.curseforge.com/minecraft/mc-mods/storage-overhaul)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
