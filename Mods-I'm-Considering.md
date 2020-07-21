@@ -6,7 +6,6 @@
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
-* [Bandits](https://www.curseforge.com/minecraft/mc-mods/bandits)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
