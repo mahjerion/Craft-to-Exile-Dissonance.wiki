@@ -19,8 +19,6 @@ I will only do this if I can find mods to replace the functionality of Lycanites
 * [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus) <-- more dungeons + retain vanilla mob feel
 * [Extended Nether](https://www.curseforge.com/minecraft/mc-mods/extended-nether) <-- more nether
 * [Nasty Mobs](https://www.curseforge.com/minecraft/mc-mods/nasty-mobs) <-- increase difficulty of vanilla
-* [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) <-- flesh out overworld
-* [Dude! Where's My Horse?](https://www.curseforge.com/minecraft/mc-mods/dude-wheres-my-horse) <-- replace mounts
-
+* [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus) <-- flesh out overworld +replace taming/mounts
 Added:
 * [End: Reborn](https://www.curseforge.com/minecraft/mc-mods/end-reborn) <-- more The End
