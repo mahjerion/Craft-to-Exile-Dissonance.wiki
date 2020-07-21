@@ -12,6 +12,7 @@
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
 * [Extended Nether](https://www.curseforge.com/minecraft/mc-mods/extended-nether)
+* [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
 
 ## POSSIBLY Replace Lycanites If I Remove It
 I will only do this if I can find mods to replace the functionality of LycanitesMobs that I added it for in the first place. I'm currently looking for a mob mod that can be configured to only spawn in Good Night's Sleep dimensions.
