@@ -25,7 +25,10 @@
 > This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled. Alternatively, you can have an admin use '/deathhistory'.
 
 **What is the drop rate of Wither Skeleton Skulls?**
-> 2.5%, but I've included wither skeleton tweaks which makes wither skeletons have a 50% chance of dropping skull fragments. Craft 9 fragments into a skull!
+> 2.5%, but I've included wither skeleton tweaks which makes wither skeletons have a 100% chance of dropping skull fragments. Craft 9 fragments into a skull!
+
+**I can't access my Storage Drawer interface but I could before?**
+> Make sure that you have nothing in your offhand, as well.
 
 **Why is my quest log all bugged?**
 > There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client. Note: this will erase questing progress.
