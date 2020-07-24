@@ -15,7 +15,6 @@ _Note: crafted equipment cannot be salvaged!_
 * 26-30: Limestone
 * 31-35: Endorium
 * 31-35: Stoneguard (Khnumite)
-* 31-35: Magnite*/Aquamarine*
 * 36-60: Steel
 * 41-43: Candy
 * 44-46: Necrum/Rainbow
