@@ -1,9 +1,5 @@
 ## Coming Soon
-* [Rotten Creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
-* [Dungeons Plus](https://www.curseforge.com/minecraft/mc-mods/dungeons-plus)
-* [Extended Nether](https://www.curseforge.com/minecraft/mc-mods/extended-nether)
-* [Nasty Mobs](https://www.curseforge.com/minecraft/mc-mods/nasty-mobs)
-* [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus)
+* [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
 
 ## Potential
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
@@ -16,4 +12,3 @@
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
-* [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
