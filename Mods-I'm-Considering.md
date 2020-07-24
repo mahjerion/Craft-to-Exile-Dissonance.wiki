@@ -2,6 +2,7 @@
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
 * [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 * [ReAuth](https://www.curseforge.com/minecraft/mc-mods/reauth)
+* Animal Weapons and Armor
 
 ## Potential
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
