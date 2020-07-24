@@ -41,7 +41,6 @@ _Note: crafted equipment cannot be salvaged!_
 * 21-30: Netherite (stonger than diamond)
 * 21-40: Neptunium*
 * 26-30: Tungsten
-* 26-30: Limestone
 * 31-33: Mummy/Wanderer
 * 31-35: Ender Boots*
 * 31-50: Desert (Gold)*
