@@ -64,4 +64,4 @@ _Note: crafted equipment cannot be salvaged!_
 * 31-35: Stoneguard Shield
 * 51-60: Rockshroom Shield
 
-\* - can be crafted into a unique (1% chance).
+\* - can be crafted into a unique (at least 1% chance).
