@@ -7,10 +7,13 @@ _Note: crafted equipment cannot be salvaged!_
 * 1-30: Gold*
 * 4-8: Stone
 * 9-20: Iron
-* 21-30: Diamond
-* 21-30: Netherite (stonger than diamond)
+* 21-25: Diamond
+* 21-30: Netherite (higher rarity than diamond)
 * 21-40: Neptunium*
+* 26-30: End Stone
+* 26-30: Tungsten
 * 26-30: Limestone
+* 31-35: Endorium
 * 31-35: Stoneguard (Khnumite)
 * 31-35: Magnite*/Aquamarine*
 * 36-60: Steel
@@ -34,10 +37,14 @@ _Note: crafted equipment cannot be salvaged!_
 * 1-30: Gold*
 * 11-20: Chainmail/Faraday
 * 11-20: Iron
-* 21-30: Diamond
+* 21-25: Diamond
 * 21-30: Netherite (stonger than diamond)
 * 21-40: Neptunium*
+* 26-30: End Stone
+* 26-30: Tungsten
+* 26-30: Limestone
 * 31-33: Mummy/Wanderer
+* 31-35: Endorium
 * 31-50: Desert (Gold)*
 * 34-36: Desert (Iron)
 * 36-60: Steel
