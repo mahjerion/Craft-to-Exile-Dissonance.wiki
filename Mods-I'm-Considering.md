@@ -1,8 +1,8 @@
 ## Coming Soon
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
+* [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 
 ## Potential
-* [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
