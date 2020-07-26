@@ -8,6 +8,8 @@
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
+* [When Was That Again](https://www.curseforge.com/minecraft/mc-mods/wwta)
+* [Waila Harvestability](https://www.curseforge.com/minecraft/mc-mods/waila-harvestability)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
