@@ -29,7 +29,6 @@ _Note: crafted equipment cannot be salvaged!_
 ### Bows (Levels)
 * 1-10: Bow
 * 11-20: Crossbow
-* 21-40: Blaze Bow**
 * 21-40: Neptunium Bow*
 
 ### Armours (Levels)
@@ -62,4 +61,3 @@ _Note: crafted equipment cannot be salvaged!_
 * 51-60: Rockshroom Shield
 
 \* - can be crafted into a unique (at least 1% chance).
-\** - guaranteed unique.
