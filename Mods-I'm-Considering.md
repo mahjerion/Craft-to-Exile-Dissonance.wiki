@@ -1,12 +1,10 @@
 ## Coming Soon
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
-* [Riddle Chests](https://www.curseforge.com/minecraft/mc-mods/riddle-chests)
 
 ## Potential
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
-* [When Was That Again](https://www.curseforge.com/minecraft/mc-mods/wwta)
 * [Waila Harvestability](https://www.curseforge.com/minecraft/mc-mods/waila-harvestability)
 
 ## Keeping An Eye Out
