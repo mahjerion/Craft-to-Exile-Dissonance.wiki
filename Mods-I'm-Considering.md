@@ -12,3 +12,4 @@
 * [TerraForged](https://www.curseforge.com/minecraft/mc-mods/terraforged)
 * [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
 * [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
+* [The Deep Dark Ocean Dimension](https://www.curseforge.com/minecraft/mc-mods/the-deep-dark-ocean-dimension)
