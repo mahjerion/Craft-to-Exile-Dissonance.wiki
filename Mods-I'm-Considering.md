@@ -2,6 +2,7 @@
 * [Advanced Skin Customization](https://www.curseforge.com/minecraft/mc-mods/advanced-skin-customization)
 
 ## Potential
+* [FancyMenu] (https://www.curseforge.com/minecraft/mc-mods/fancymenu)
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
