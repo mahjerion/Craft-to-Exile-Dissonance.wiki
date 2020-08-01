@@ -29,15 +29,15 @@
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile/wiki/Midnight)
 * Maps (Dimension)
 
-### MineColonies
-* [Getting Started With MineColonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
-
 ### Agriculture
 * Fishing
 * Farming & Seasons
 * Cooking
 * Kitchen
 * Spice of Life: Carrot Edition
+
+### MineColonies
+* [Getting Started With MineColonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
 
 ### Tech
 * [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile/wiki/Storage-Drawers)
