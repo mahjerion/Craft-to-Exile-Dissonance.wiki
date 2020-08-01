@@ -4,7 +4,6 @@
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile/wiki/First-Steps)
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Crafting-Equipment)
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile/wiki/Traversing-Dimensions)
-* [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile/wiki/Storage-Drawers)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile/wiki/FAQ-Tech-Support)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile/wiki/Known-Issues)
 
@@ -31,17 +30,15 @@
 * Maps (Dimension)
 
 ### MineColonies
-* [Getting Started With Colonies](https://github.com/mahjerion/Craft-to-Exile/wiki/Getting-Started-With-Colonies)
-* Buildings
-* Citizens
-* Raids
+* [Getting Started With Colonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
 
 ### Agriculture
-* Seasons
+* Fishing
+* Farming & Seasons
 * Cooking
 * Kitchen
-* Fishing
 
 ### Tech
+* [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile/wiki/Storage-Drawers)
 * Getting Started With Create
 * Transitioning Into Immersive Engineering
