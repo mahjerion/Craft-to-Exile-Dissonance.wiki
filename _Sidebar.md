@@ -7,7 +7,7 @@
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile/wiki/FAQ-Tech-Support)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile/wiki/Known-Issues)
 
-### Mine & Slash
+### Mine and Slash
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile/wiki/Equipment)
 * [Skills](https://github.com/mahjerion/Craft-to-Exile/wiki/Skills)
 * [Talents](https://github.com/mahjerion/Craft-to-Exile/wiki/Talents)
@@ -30,13 +30,14 @@
 * Maps (Dimension)
 
 ### MineColonies
-* [Getting Started With Colonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
+* [Getting Started With MineColonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
 
 ### Agriculture
 * Fishing
 * Farming & Seasons
 * Cooking
 * Kitchen
+* Spice of Life: Carrot Edition
 
 ### Tech
 * [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile/wiki/Storage-Drawers)
