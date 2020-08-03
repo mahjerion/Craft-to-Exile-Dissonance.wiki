@@ -29,7 +29,7 @@
 > There can be many reasons for this, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client. Note: this will erase questing progress.
 
 **Why does starting up the modpack immediately crash?**
-> If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Make sure that it's the correct version and to install it in the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java. Please install Java 8.
+> If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Make sure that it's the correct version (31.2.31) and to install it in the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java. Please install Java 8.
 
 **I spawned in and nothing loaded in, what happened?**
 > This is a known issue and I suspect it should be mostly fixed. If you're still encountering this check a few things:
