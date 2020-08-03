@@ -1,5 +1,6 @@
 ## Coming Soon
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches)
+* Cull Particles
 
 ## Potential
 * [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu)
