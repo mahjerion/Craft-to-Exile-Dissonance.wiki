@@ -2,8 +2,8 @@
 
 ## Potential
 * [FancyMenu](https://www.curseforge.com/minecraft/mc-mods/fancymenu)
-* [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes)
-* [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je)
+* [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes) <-- CustomQuests Update
+* [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je) <-- CustomQuests Update
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
