@@ -1,5 +1,5 @@
 **Can you make an in-game wiki?**
-> It is possible, and it is on my list, but it's not a high priority right now.
+> I hope to accomplish a basal level through the quest log, while this wiki functions as a more in-depth guide.
 
 **Where can I contact you if I need help or suggestions?**
 > Drop by my [Discord](https://discord.gg/cJS6ZHs) if you want to contact me!
