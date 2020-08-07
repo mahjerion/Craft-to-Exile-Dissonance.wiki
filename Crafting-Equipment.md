@@ -25,11 +25,17 @@ _Note: crafted equipment cannot be salvaged!_
 * 54-55: Ebonite
 * 56-57: Nagrilite
 * 58-60: Tenebrum
+* 58-60: Kinu Tofu\**
+* 61-62: Momen Tofu\**
+* 63-64: Solid Tofu\**
+* 65-66: Metal Tofu\**
+* 67-68: Diamond Tofu\**
 
 ### Bows (Levels)
 * 1-10: Bow
 * 11-20: Crossbow
 * 21-40: Neptunium Bow*
+* 58-70: Zunda Bow*
 
 ### Armours (Levels)
 * 1-10: Leather
@@ -52,6 +58,11 @@ _Note: crafted equipment cannot be salvaged!_
 * 49-50: Negatite
 * 51-54: Rockshroom
 * 55-58: Tenebrum
+* 58: Kinu Tofu\**
+* 59-60: Momen Tofu\**
+* 61-62: Solid Tofu\**
+* 63-64: Metal Tofu\**
+* 65-66: Diamond Tofu\**
 
 ### Shields (Levels)
 * 1-10: Shield
@@ -59,5 +70,8 @@ _Note: crafted equipment cannot be salvaged!_
 * 21-60: Heavy Plated Shield
 * 31-35: Stoneguard Shield
 * 51-60: Rockshroom Shield
+* 61-65: Ishi Tofu Shield\**
+* 66-70: Metal Tofu Shield\**
 
 \* - can be crafted into a unique (at least 1% chance).
+\** - tofu equipment can be runed.
