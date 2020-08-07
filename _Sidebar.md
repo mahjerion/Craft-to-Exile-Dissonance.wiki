@@ -27,6 +27,7 @@
 * [Atum](https://github.com/mahjerion/Craft-to-Exile/wiki/Atum)
 * [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile/wiki/Good-Night's-Sleep)
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile/wiki/Midnight)
+* Tofu World
 * Maps (Dimension)
 
 ### Agriculture
