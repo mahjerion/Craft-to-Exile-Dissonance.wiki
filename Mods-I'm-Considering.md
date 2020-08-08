@@ -1,5 +1,4 @@
 ## Coming Soon
-* [Discord Integration](https://www.curseforge.com/minecraft/mc-mods/dcintegration)
 * [Smooth Scrolling](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)
 * [HotbarLock Reborn](https://www.curseforge.com/minecraft/mc-mods/hotbarlock-reborn)
 
