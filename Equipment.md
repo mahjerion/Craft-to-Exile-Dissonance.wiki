@@ -2,6 +2,10 @@ Craft to Exile adds many different weapon types that have unique properties. Not
 
 Furthermore, it is possible to enchant weapons and armour, but combat-based enchantments such as _Power_ and _Sharpness_ will not have any effect. A popular enchantment, however, is _Unbreaking_!
 
+
+***
+
+
 ### Armour Types
 * Cloth - typically for spell casters.
 * Leather - defensive yet nimble - for rogues and archers.
