@@ -4,7 +4,7 @@
 **Where can I contact you if I need help or suggestions?**
 > Drop by my [Discord](https://discord.gg/cJS6ZHs) if you want to contact me!
 
-**How do I party in Craft to Exile?**
+**How do I party in Craft to Exile [Dissonance]?**
 > Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team', you need to have permissions at least level 2 (just OP yourself/enable cheats).
 
 **What is common ore and what do I do with it?!**
@@ -34,5 +34,5 @@
 **I spawned in and nothing loaded in, what happened?**
 > This is a known issue and I suspect it should be mostly fixed. If you're still encountering this check a few things:
 > 1. Try making a new world.
-> 1. _Delete_ and reinstall Craft to Exile.
+> 1. _Delete_ and reinstall Craft to Exile [Dissonance].
 > 1. Check that there's about 4-6 GB allocated to Minecraft in the launcher options.
