@@ -1,10 +1,12 @@
 Craft to Exile follows a loose progression system that can be followed using the quest log. More dimensions are coming, but for the meantime, click the dimension to find out more (such as how to get there).
 
+***
+
 ### Main Areas:
 
 Lv. 1-30  -  Overworld
 
-Lv. 14-18 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile/wiki/The-Bumblezone)
+Lv. 14-18 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
 
 Lv. 18-26 -  Nether
 
