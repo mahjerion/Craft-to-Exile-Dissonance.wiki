@@ -1,4 +1,4 @@
-Craft to Exile adds many different weapon types that have unique properties. Note that any weapon without the **Mine and Slash** attributes will do next to no damage. Please find an appropriate weapon before adventuring.
+Craft to Exile [Dissonance] adds many different weapon types that have unique properties. Note that any weapon without the **Mine and Slash** attributes will do next to no damage. Please find an appropriate weapon before adventuring.
 
 Furthermore, it is possible to enchant weapons and armour, but combat-based enchantments such as _Power_ and _Sharpness_ will not have any effect. A popular enchantment, however, is _Unbreaking_!
 
@@ -24,7 +24,7 @@ Furthermore, it is possible to enchant weapons and armour, but combat-based ench
 * Torch - don't mistaken these for vanilla torches - can be right clicked (held) while holding to restore energy and mana.
 
 # Special Types
-In Craft to Exile, there are three alternative types that gear can roll.
+In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
 
 ### Set Items
 Likely the first type of equipment you'll encounter, set gear will provide bonus stats when more than one piece of the same set is equipped at the same time.
