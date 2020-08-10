@@ -6,7 +6,6 @@ Currencies will also drop from mobs, with the level and rarity of the mob determ
 
 All currencies can also be turned into ore by putting them through the equipment salvage station.
 
-
 ***
 
 **Currently Available Currencies**
