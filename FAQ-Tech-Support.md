@@ -1,4 +1,4 @@
-**The modpack isn't installing properly, it's missing mod(s) when using the Twitch App.
+**The modpack isn't installing properly, it's missing mod(s) when using the Twitch App.**
 > Honestly, just use [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up.
 
 **Why does starting up the modpack immediately crash? Or, I can't seem to start the modpack after downloading it.**
