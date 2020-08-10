@@ -42,3 +42,5 @@ Using the runes on the gear at a modify station in the correct order will let yo
 
 ### Uniques
 Uniques are very powerful, and very rare. Stronger uniques are gated behind stronger dimensions, and in some cases, maps.
+
+![uniques](https://i.imgur.com/x3XI0ln.png)
