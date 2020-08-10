@@ -1,4 +1,4 @@
-![Title](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/title/Dissonance%20Title.png)
+![Title](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/title/dissonance-title.png)
 
 Welcome to the Craft to Exile wiki!
 
