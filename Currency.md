@@ -1,4 +1,4 @@
-Currencies in Craft to Exile are used to augment your weapons and armor inside the equipment modify station. Prefixes and suffixes can be added as well as new stats and sets. Some currencies even allow you to change the rarity of an item or increase its level.
+Currencies in Craft to Exile [Dissonance] are used to augment your weapons and armor inside the equipment modify station. Prefixes and suffixes can be added as well as new stats and sets. Some currencies even allow you to change the rarity of an item or increase its level.
 
 Using these currencies comes at a cost though, as every currency will increase the instability of the equipment it is used on. Instability increases the chance your equipment will be destroyed when used in the equipment modify station. When destroyed, a loud explosion will be heard and a piece of gunpowder will left in the output slot of the modify station, so be careful!
 
