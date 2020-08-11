@@ -8,120 +8,30 @@ All currencies can also be turned into ore by putting them through the equipment
 
 ***
 
-**Currently Available Currencies**
+# Currently Available Currencies
 
-• Orb of Ever-Changing Prefix
-
-     Tier: 0
-     Instability: 25
-     Re-rolls the prefix of an item.
-•Orb of Ever-Changing Suffix
-
-     Tier: 0
-     Instability: 25
-     Re-rolls the suffix of an item.
-•Orb of Transmutation
-
-     Tier: 0
-     Instability: 0
-     Transforms a common item.
-•Orb of Blessing
-
-     Tier: 0
-     Instability: 25
-     Re-rolls all numbers on an item.
-•Crystal of Legend
-
-     Tier: 0
-     Instability: 10
-     Adds another secondary stat.
-•Stone of Corruption
-
-     Tier:1
-     Instability: 500
-     Increase an items level by 2.
-•Endless Road
-
-     Tier: 2
-     Instability: 0
-     Increases map tier.
-•Stone of Hope
-
-     Tier: 2
-     Instability: 0
-     Transform any rarity equipment into higher rarity.
-•Crystal of Ascension
-
-     Tier: 2
-     Instability: 5
-     Increases item level.
-•Painful Lesson
-
-     Tier: 2
-     Instability: 0
-     Transforms loot into exp bonus, times two.
-•Chaos Orb
-
-     Tier: 2
-     Instability: -25
-     Permanently adds a chaos stat.
-•Orb of Forgetfulness
-
-     Tier: 3
-     Instability: 10
-     Clears runes and runewords from an item.
-•Unearth Prefix
-
-     Tier: 3
-     Instability: 25
-     Adds a prefix.
-•Unearth Suffix
-
-     Tier: 3
-     Instability: 25
-     Adds a suffix.
-•Endless Skies
-
-     Tier: 3
-     Instability: 0
-     Increases map level by 5.
-•Gem of Unique Heaven
-
-     Tier: 3
-     Instability: 0
-     Transforms a unique item.
-•Leaf of Change
-
-     Tier: 3
-     Instability: 5
-     Re-rolls the primary stat numbers.
-•Orb of Prefix Blessing
-
-     Tier: 4
-     Instability: 10
-     Re-rolls the numbers of a prefix
-•Orb of Suffix Blessing
-
-     Tier: 4
-     Instability: 10
-     Re-rolls the numbers of a suffix
-•Orb of Unique Blessing
-
-     Tier: 4
-     Instability: 100
-     Re-rolls unique stat numbers.
-•Chaotic Wisp
-
-     Tier: 4
-     Instability: 15
-     Adds a major arcana chaos stat.
-•Key of Unity
-
-     Tier: 4
-     Instability: 40
-     Adds a set to an item.
-•Key of New Dawn
-
-     Tier: 5
-     Instability: 20
-     Re-rolls an item’s set.
+| Currency | Tier | Instability | Description |
+| -------- | ---- | ----------- | ----------- |
+| Orb of Ever-Changing Prefix | 0 | 25 | Re-rolls the prefix of an item. |
+| Orb of Ever-Changing Suffix | 0 | 25 | Re-rolls the suffix of an item. |
+| Orb of Transmutation | 0 | 0 | Transforms a common item. |
+| Orb of Blessing | o | 25 | Re-rolls all numbers on an item |
+| Crystal of Legend | 0 | 10 | Adds another secondary stat. |
+| Stone of Corruption | 1 | 500 | Increases an items level by 2. |
+| Endless Road | 2 | 0 | Increases map tier. |
+| Stone of Hope | 2 | 0 | Transform any rarity equipment into higher rarity |
+| Crystal of Ascension | 2 | 5 | Increases item level. |
+| Painful Lesson | 2 | 0 | Transforms loot into exp bonus, times two |
+| Chaos Orb | 2 | -25 | Permanently adds a chaos stat. |
+| Orb of Forgetfulness | 3 | 10 | Clears runes and runewords from an item. |
+| Unearth Prefix | 3 | 25 | Adds a prefix. |
+| Unearth Suffix | 3 | 25 | Adds a suffix. |
+| Endless Skies | 3 | 0 | Increases map level by 5. |
+| Gem of Unique Heaven | 3 | 0 | Transforms a unique item. |
+| Leaf of Change | 3 | 5 | Re-rolls the primary stat numbers. |
+| Orb of Prefix Blessing | 4 | 10 | Re-rolls the numbers of a prefix. |
+| Orb of Suffix Blessing | 4 | 10 | Re-rolls the numbers of a suffix. |
+| Orb of Unique Blessing | 4 | 100 | Re-rolls unique stat numbers. |
+| Chaotic Wisp | 4 | 15 | Adds a major arcana chaos stat. |
+| Key of Unity | 4 | 40 | Adds a set to an item. |
+| Key of New Dawn | 5 | 20 | Re-rolls an items set. |
