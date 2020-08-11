@@ -1,6 +1,6 @@
 # Level 1-30
 
-The Overworld is where you will start your adventure in Craft to Exile (Dissonance.) It contains many unique structures from mods such as Lycanite’s mobs, dungeons plus, and towers of the wild. The towers in particular are very useful for traveling long distances as they contain the only waystones found in the world. These towers can be seen from hundreds of blocks away and are good landmarks to note down during your travels.
+The Overworld is where you will start your adventure in Craft to Exile [Dissonance]. It contains many unique structures from mods such as Lycanite’s mobs, dungeons plus, and towers of the wild. The towers in particular are very useful for traveling long distances as they contain the only waystones found in the world. These towers can be seen from hundreds of blocks away and are good landmarks to note down during your travels.
 
 Thanks to modpack magic, you will always start your adventure in a village. There are plenty of things to do in your starter village before heading off such as collecting all the hay bales laying around for food, trading with villagers for some easy starting equipment, and even completing bounties on the bountiful boards for great rewards such as currency boxes and food!
 
