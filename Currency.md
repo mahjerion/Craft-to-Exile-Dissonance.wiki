@@ -13,10 +13,10 @@ All currencies can also be turned into ore by putting them through the equipment
 | Currency | Tier | Instability | Description | Image |
 | -------- | ---- | ----------- | ----------- | ----- |
 | Orb of Ever-Changing Prefix | 0 | 25 | Re-rolls the prefix of an item. | ![orb1](https://i.imgur.com/q8LWmRj.png) |
-| Orb of Ever-Changing Suffix | 0 | 25 | Re-rolls the suffix of an item. |
-| Orb of Transmutation | 0 | 0 | Transforms a common item. |
-| Orb of Blessing | o | 25 | Re-rolls all numbers on an item |
-| Crystal of Legend | 0 | 10 | Adds another secondary stat. |
+| Orb of Ever-Changing Suffix | 0 | 25 | Re-rolls the suffix of an item. | ![orb2](https://i.imgur.com/KEYnROZ.png) |
+| Orb of Transmutation | 0 | 0 | Transforms a common item. | ![orb3](https://i.imgur.com/C5Jr1d6.png) |
+| Orb of Blessing | o | 25 | Re-rolls all numbers on an item | ![orb4](https://i.imgur.com/DIua471.png) |
+| Crystal of Legend | 0 | 10 | Adds another secondary stat. | ![crystal1](https://i.imgur.com/F0RTPDz.png) |
 | Stone of Corruption | 1 | 500 | Increases an items level by 2. |
 | Endless Road | 2 | 0 | Increases map tier. |
 | Stone of Hope | 2 | 0 | Transform any rarity equipment into higher rarity |
