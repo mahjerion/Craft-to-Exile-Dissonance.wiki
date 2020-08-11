@@ -4,6 +4,8 @@
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes) <-- CustomQuests Update
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je) <-- CustomQuests Update
 * [Miner's Helmet](https://www.curseforge.com/minecraft/mc-mods/miners-helmet)
+* [MCMT](https://www.curseforge.com/minecraft/mc-mods/mcmt-multithreading)
+* [Ageing Spawners](https://www.curseforge.com/minecraft/mc-mods/ageing-spawners)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
