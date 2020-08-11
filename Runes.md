@@ -1,3 +1,14 @@
+<p align="center">
+<img width="84" height="84" src="https://i.imgur.com/HdHHtvZs.png">
+<img width="84" height="84" src="https://i.imgur.com/bDRZAfXs.png">
+<img width="84" height="84" src="https://i.imgur.com/UB3xOFVs.png">
+<img width="84" height="84" src="https://i.imgur.com/xstZrA6s.png">
+<img width="84" height="84" src="https://i.imgur.com/AYoIBDds.png">
+<img width="84" height="84" src="https://i.imgur.com/rjgkEDds.png">
+</p>
+
+***
+
 Runes are dropped like regular equipment when killing passive and/or hostile mobs and can be any rarity from common to legendary. They are applied to equipment, weapons, and accessories in the equipment modify station as long as the item has an available “rune slot” which will show up in the items description. Items can have between 0 and 5 rune slots, and once a rune is applied it cannot be taken off without an Orb of Forgetfulness.
 
 Each rune will have multiple effects depending on the type of item it is attached to. These can be anything from increasing elemental attack power to increasing the rate at which your mana shield regenerates. These effects will be active as long as the item is equipped or held.
