@@ -12,7 +12,7 @@ All currencies can also be turned into ore by putting them through the equipment
 
 | Currency | Tier | Instability | Description | Image |
 | -------- | ---- | ----------- | ----------- | ----- |
-| Orb of Ever-Changing Prefix | 0 | 25 | Re-rolls the prefix of an item. | ![](https://imgur.com/C5Jr1d6) |
+| Orb of Ever-Changing Prefix | 0 | 25 | Re-rolls the prefix of an item. | ![orb1](https://imgur.com/q8LWmRj) |
 | Orb of Ever-Changing Suffix | 0 | 25 | Re-rolls the suffix of an item. |
 | Orb of Transmutation | 0 | 0 | Transforms a common item. |
 | Orb of Blessing | o | 25 | Re-rolls all numbers on an item |
