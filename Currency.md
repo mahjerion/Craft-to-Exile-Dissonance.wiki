@@ -1,10 +1,10 @@
-Currencies in Craft to Exile [Dissonance] are used to augment your weapons and armor inside the equipment modify station. Prefixes and suffixes can be added as well as new stats and sets. Some currencies even allow you to change the rarity of an item or increase its level.
+Currencies in Craft to Exile [Dissonance] are used to augment your weapons and armor inside the [equipment modify station](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Stations). Prefixes and suffixes can be added as well as new stats and sets. Some currencies even allow you to change the rarity of an item or increase its level.
 
 Using these currencies comes at a cost though, as every currency will increase the instability of the equipment it is used on. Instability increases the chance your equipment will be destroyed when used in the equipment modify station. When destroyed, a loud explosion will be heard and a piece of gunpowder will left in the output slot of the modify station, so be careful!
 
 Currencies will also drop from mobs, with the level and rarity of the mob determining the rarity of the currency dropped. They can also be crafted, or dropped from currency boxes obtained through quests. These can be either epic or legendary rarity, though both can drop all currencies at different rates. Small boxes drop 6 items, medium boxes drop 8 items, and large boxes drop 10 items.
 
-All currencies can also be turned into ore by putting them through the equipment salvage station.
+All currencies can also be turned into ore by putting them through the [equipment salvage station](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Stations).
 
 ***
 
