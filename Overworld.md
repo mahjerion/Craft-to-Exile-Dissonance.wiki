@@ -4,7 +4,7 @@ The Overworld is where you will start your adventure in Craft to Exile [Dissonan
 
 Thanks to modpack magic, you will always start your adventure in a village. There are plenty of things to do in your starter village before heading off such as collecting all the hay bales laying around for food, trading with villagers for some easy starting equipment, and even completing bounties on the bountiful boards for great rewards such as currency boxes and food!
 
-Mobs in the Overworld will spawn between levels 1 and 30, depending on your distance from spawn. A general rule would be around 1 level higher for every 100 blocks from spawn. So be careful as you explore and remember that fighting mobs more than 5 levels above or below you will incur an experience penalty.
+Mobs in the Overworld will spawn between levels 1 and 30, depending on your distance from spawn. A general rule would be around 1 level higher for every 150 blocks from spawn. So be careful as you explore and remember that fighting mobs more than 5 levels above or below you will incur an experience penalty.
 
 Between exploring dungeons, making machines with Create, mining for ores, and completing bounties at bountiful boards, there is a lot to do in the Overworld before moving onto other dimensions such as the Bumblezone and the Nether!
 
