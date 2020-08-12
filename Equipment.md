@@ -5,23 +5,19 @@ Furthermore, it is possible to enchant weapons and armour, but combat-based ench
 
 ***
 
-
-### Armour Types
-* Cloth - typically for spell casters.
-* Leather - defensive yet nimble - for rogues and archers.
-* Plate - heavy but sturdy, great for adventurers who want to get in close.
-
-### Weapon Types
-* Sword - the sword is nimble and easy to use.
-* Axe - the axe is powerful but uses a lot of energy.
-* Hammer - the hammer is heavy but hits in an area.
-* Staff - the staff is ranged, but requires mana to use.
-* Crossbow - the crossbow is energy-efficient.
-* Bow - the bow requires a lot of energy to use but is powerful.
-
-### Offhand Types
-* Shield - can be right clicked (held) to reduce damage taken (no audible sound).
-* Torch - don't mistaken these for vanilla torches - can be right clicked (held) while holding to restore energy and mana.
+| Slot | Type | Description |
+| ---- | ---- | ----------- |
+| Armour | Cloth | Typically for spell casters, these armours grant bonuses to magic shield. |
+| Armour | Leather | Defensive yet nimble, these armours grant bonuses to dodge. |
+| Armour | Plate | Heavy and sturdy, these armours grant bonuses to health and armour. |
+| Weapon | Sword | The sword is easy to use and provides a standard amount of damage. |
+| Weapon | Axe | The axe is slower and requires more energy, but does twice as much damage. |
+| Weapon | Hammer | The hammer is heavy but hits with an area of effect. |
+| Weapon | Staff | Not suited for close combat, the staff uses mana to augment it's melee attacks. |
+| Weapon | Crossbow | A ranged weapon that is energy efficient. |
+| Weapon | Bow | The bow requires a lot of energy to be used, but is very powerful. |
+| Offhand | Shield | The shield can be right clicked (held) to reduce damage taken (no audible sound). |
+| Offhand | Torch | Don't mistake these for vanilla torches, they can be right clicked (held) to restore energy and mana at a cost. |
 
 # Special Types
 In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
