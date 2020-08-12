@@ -6,5 +6,5 @@ Thanks to modpack magic, you will always start your adventure in a village. Ther
 
 Mobs in the Overworld will spawn between levels 1 and 30, depending on your distance from spawn. A general rule would be around 1 level higher for every 150 blocks from spawn. So be careful as you explore and remember that fighting mobs more than 5 levels above or below you will incur an experience penalty.
 
-Between exploring dungeons, making machines with Create, mining for ores, and completing bounties at bountiful boards, there is a lot to do in the Overworld before moving onto other dimensions such as The Bumblezone and the Nether!
+Between exploring dungeons, making machines with Create, mining for ores, and completing bounties at bountiful boards, there is a lot to do in the Overworld before moving onto other dimensions such as [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) and the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether)!
 
