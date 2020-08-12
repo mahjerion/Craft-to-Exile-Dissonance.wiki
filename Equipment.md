@@ -2,8 +2,9 @@ Craft to Exile [Dissonance] adds many different weapon types that have unique pr
 
 Furthermore, it is possible to enchant weapons and armour, but combat-based enchantments such as _Power_ and _Sharpness_ will not have any effect. A popular enchantment, however, is _Unbreaking_!
 
-
 ***
+
+# Equipment Types
 
 | Slot | Type | Description |
 | ---- | ---- | ----------- |
