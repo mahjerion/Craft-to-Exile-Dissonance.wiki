@@ -18,7 +18,7 @@
 
 **How do I party in Craft to Exile [Dissonance]?**
 > Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason (it should be enabled by ThutPerms), you need to have permissions at least level 2 (just OP yourself/enable cheats).
-> Example: '/slash party create "party name"'
+> Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
 **My quest log isn't completing when my teammate finishes the quest, how do I enable this?**
 > Unfortunately, quest progress is not synced at the moment and is a feature that is coming soon.
