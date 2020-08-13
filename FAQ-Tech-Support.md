@@ -18,6 +18,7 @@
 
 **How do I party in Craft to Exile [Dissonance]?**
 > Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason (it should be enabled by ThutPerms), you need to have permissions at least level 2 (just OP yourself/enable cheats).
+> Example: '/slash party create "party name"'
 
 **The quest log isn't detecting that I've traveled to ____ dimension. Is it broken?**
 > Chances are you aren't close enough to X:0, Y:0, Z:0 (within 1000 blocks). Due to how **Custom Quests** is coded, it is not possible (currently) to check for travel to a dimension at any point. If you're playing on a server and you are near X:0, Y:0, Z:0 but it still isn't registering, it may just take a while (few minutes sometimes). You could also try relogging.
