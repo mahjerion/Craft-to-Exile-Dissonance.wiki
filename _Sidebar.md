@@ -5,7 +5,6 @@
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/FAQ-Tech-Support)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Known-Issues)
 
-
 ### Starting Out
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/First-Steps)
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Crafting-Equipment)
@@ -33,6 +32,9 @@
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 * Tofu World
 * Maps (Dimension)
+
+### Bosses
+* [Amalgalich](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Amalgalich)
 
 ### Agriculture
 * Fishing
