@@ -2,8 +2,6 @@ The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take
 
 ![amalgalich](https://wiki.lycanitesmobs.com/_media/creatures:amalgalich.png?w=300&tok=0ac35d)
 
-***
-
 # To Summon
 Create an altar in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld). It's made of 5 obsidian pillars in which the 4 outside pillars are 4 blocks tall and topped with a diamond block. The middle pillar is 5 blocks tall with an undead soulcube in the center (see below)
 
