@@ -13,3 +13,4 @@
 * [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden) <-- did the guy ditch 1.15.2..?
 * [The Deep Dark Ocean Dimension](https://www.curseforge.com/minecraft/mc-mods/the-deep-dark-ocean-dimension) + [Scuba Gear](https://www.curseforge.com/minecraft/mc-mods/scuba-gear)
 * [MCMT](https://www.curseforge.com/minecraft/mc-mods/mcmt-multithreading)
+* [Brine](https://www.curseforge.com/minecraft/mc-mods/brine)
