@@ -1,4 +1,4 @@
-![nether_banner1](https://i.imgur.com/7aXZa4j.png)
+![nether_banner1](https://i.imgur.com/7aXZa4j.png?1)
 # Level 18-26
 The Nether will be you first major challenge in Craft to Exile [Dissonance]. This is the first dimension where Lycanite’s mobs will be enabled, pitting you against fearsome foes like Pinkies, Astaroths, and Cacodemons. Thanks to the Nether Extended mod, all the 1.16 nether biomes have been integrated, allowing you to frolic through forests of netherwart, (slowly) run across soul sand valleys, and climb basalt mountains. There also seems to be some long forgotten debris hidden within the netherrack for you to find and refine.
 
