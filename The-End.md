@@ -1,3 +1,4 @@
+![banner_end1](https://i.imgur.com/WmKJaF8.png?1)
 # Level 26 – 30
 The end is as dangerous as ever, infested with endermen, moloch pinkies, and of course, the Ender Dragon. Your first obstacle will be to defeat the dragon and claim one of its scales. If the dragon has already been defeated and you’d like to refight her, she can be resummoned by placing four end crystals on the activated obsidian altars that surround the exit portal.
 
