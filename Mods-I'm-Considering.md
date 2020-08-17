@@ -5,6 +5,8 @@
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je) <-- CustomQuests Update
 * [Miner's Helmet](https://www.curseforge.com/minecraft/mc-mods/miners-helmet)
 * [Ageing Spawners](https://www.curseforge.com/minecraft/mc-mods/ageing-spawners)
+* [Food Pouches](https://www.curseforge.com/minecraft/mc-mods/food-pouches)
+* [TelePass](https://www.curseforge.com/minecraft/mc-mods/telepass)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
