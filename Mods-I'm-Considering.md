@@ -7,6 +7,7 @@
 * [Ageing Spawners](https://www.curseforge.com/minecraft/mc-mods/ageing-spawners)
 * [Food Pouches](https://www.curseforge.com/minecraft/mc-mods/food-pouches)
 * [TelePass](https://www.curseforge.com/minecraft/mc-mods/telepass)
+* [Drawers Tooltip](https://www.curseforge.com/minecraft/mc-mods/drawers-tooltip)
 
 ## Keeping An Eye Out
 * [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
