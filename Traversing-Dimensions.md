@@ -6,7 +6,7 @@ Craft to Exile follows a loose progression system that can be followed using the
 
 Lv. 1-30  -  Overworld
 
-Lv. 14-18 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
+Lv. 14-18 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) (Optional)
 
 Lv. 18-26 -  Nether
 
