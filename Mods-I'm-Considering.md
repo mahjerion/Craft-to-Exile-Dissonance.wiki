@@ -10,5 +10,4 @@
 * [Drawers Tooltip](https://www.curseforge.com/minecraft/mc-mods/drawers-tooltip)
 
 ## Keeping An Eye Out
-* [Savage to Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage) <-- temporarily removed due to instability
 * [MCMT](https://www.curseforge.com/minecraft/mc-mods/mcmt-multithreading)
