@@ -1,6 +1,6 @@
 ![storage](https://media.forgecdn.net/attachments/32/863/2015-04-19_23.png)
 
-Soon after playing, you'll notice that you have too much loot to hold, much less organize.
+Soon after playing, you'll notice that you have too much loot to spend time organizing.
 
 **Storage Drawers** adds a plethora of aesthetic storage containers. Not only aesthetic, these containers are compact and highly functional.
 
