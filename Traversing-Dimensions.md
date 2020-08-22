@@ -4,26 +4,26 @@ Craft to Exile follows a loose progression system that can be followed using the
 
 ### Main Areas:
 
-Lv. 1-30  -  Overworld
+Lv. 1-30  -  [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld)
 
 Lv. 14-18 -  [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) (Optional)
 
-Lv. 18-26 -  Nether
+Lv. 18-26 -  [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether)
 
-Lv. 26-30 -  The End
+Lv. 26-30 -  [The End](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-End)
 
-Lv. 30-40 -  Atum
+Lv. 30-40 -  [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum)
 
-Lv. 40-45 -  Good Night's Sleep (Good Dream)
+Lv. 40-45 -  [Good Night's Sleep (Good Dream)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep)
 
-Lv. 40-50 -  Good Night's Sleep (Nightmare)
+Lv. 40-50 -  [Good Night's Sleep (Nightmare)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep)
 
-Lv. 50-58 -  Midnight
+Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 
-Lv. 58-66 -  Tofu World
+Lv. 58-66 -  [Tofu World]
 
 Lv. 30+   -  Maps
 
 ### Side Areas:
 
-Lv. 30+   - Mining Dimension
+Lv. 30+   - Mining Dimension(https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
