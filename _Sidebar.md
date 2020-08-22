@@ -36,7 +36,7 @@
 ### Bosses
 * Overworld Bosses
 * Dimension Bosses
-* [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/:ycanites-Mobs-Bosses)
+* [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Lycanites-Mobs-Bosses)
 
 ### Agriculture
 * Fishing
