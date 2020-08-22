@@ -34,7 +34,9 @@
 * Maps (Dimension)
 
 ### Bosses
-* [Amalgalich](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Amalgalich)
+* Overworld Bosses
+* Dimension Bosses
+* [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Amalgalich)
 
 ### Agriculture
 * Fishing
