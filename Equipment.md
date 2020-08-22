@@ -4,7 +4,7 @@ Furthermore, it is possible to enchant weapons and armour, but combat-based ench
 
 ***
 
-# Equipment Types
+## Equipment Types
 
 | Slot | Type | Description |
 | ---- | ---- | ----------- |
@@ -20,7 +20,7 @@ Furthermore, it is possible to enchant weapons and armour, but combat-based ench
 | Offhand | Shield | The shield can be right clicked (held) to reduce damage taken (no audible sound). |
 | Offhand | Torch | Don't mistake these for vanilla torches, they can be right clicked (held) to restore energy and mana at a cost. |
 
-# Special Types
+## Special Types
 In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
 
 ### Set Items
