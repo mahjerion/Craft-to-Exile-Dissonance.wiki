@@ -20,7 +20,7 @@ Lv. 40-50 -  [Good Night's Sleep (Nightmare)](https://github.com/mahjerion/Craft
 
 Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 
-Lv. 58-66 -  [Tofu World]
+Lv. 58-66 -  Tofu World
 
 Lv. 30+   -  Maps
 
