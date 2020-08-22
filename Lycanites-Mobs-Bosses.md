@@ -1,4 +1,4 @@
-# Amalgalich
+## Amalgalich
 
 The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take this boss on alone! And beware, the Amalgalich has a one-shot succ move.
 
