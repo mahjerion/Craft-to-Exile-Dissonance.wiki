@@ -1,4 +1,6 @@
-In Craft to Exile [Dissonance], it is possible to craft your equipment till end game. It's not recommended, but it's possible. Crafted gear will be limited in the tiers of power they can achieve, until approximately level 40. Up until then, you cannot craft legendary equipment (except for gold). Additionally, crafted gear will scale to your level within limits (below). Also, by crafting your equipment, you limit your play-style to basically ranged or melee. To see what kind of equipment is available in Craft to Exile, click [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Equipment).
+In Craft to Exile [Dissonance], it is possible to craft your equipment till end game. It's not recommended, but it's possible. Crafted gear will be limited in the tiers of power they can achieve, until approximately level 40. Up until then, you cannot craft legendary equipment (except for gold). Additionally, crafted gear will scale to your level within limits.
+> Crafting a gold sword at level 9 will result in a level 9 gold sword since it can scale from 1-30. But crafting a stone sword at level 9 will result in a level 8 sword since the max level for stone swords is 8.
+Also, by crafting your equipment, you limit your play-style to basically ranged or melee. To see what kind of equipment is available in Craft to Exile, click [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Equipment).
 
 _Note: crafted equipment cannot be salvaged!_
 
