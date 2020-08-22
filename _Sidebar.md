@@ -23,7 +23,7 @@
 
 ### Dimensions
 * [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld)
-* [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
+* [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
 * [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether)
 * [The End](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-End)
 * [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
