@@ -9,6 +9,7 @@
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/First-Steps)
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Crafting-Equipment)
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Traversing-Dimensions)
+* [Example Character Builds](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Example-Character-Builds)
 
 ### Mine and Slash
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Equipment)
