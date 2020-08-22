@@ -26,4 +26,4 @@ Lv. 30+   -  Maps
 
 ### Side Areas:
 
-Lv. 30+   - Mining Dimension(https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
+Lv. 30+   - [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
