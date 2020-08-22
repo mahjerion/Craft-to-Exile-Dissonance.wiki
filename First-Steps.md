@@ -7,7 +7,7 @@ However, it is highly recommended that you use the in-game progression/quest log
 Craft to Exile [Dissonance] was intended for group play. Luckily, partying is implemented (albeit dodgy). Use '/slash party' and '/team' in conjunction to enable complete functionality of parties. Note that quest progression is currently not shared and will be implemented in the future.
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
-There are a few other things you can do as well, such as setting up a **MineColonies** base, or playing with cooking and **Immersive Engineering**. The associated quests for these are located in the 'crafting' section of the quest log.
+There are a few other things you can do as well, such as setting up a **MineColonies** base, or playing with cooking and **Immersive Engineering**. The associated quests for these are located in the 'Homestead' and 'Technology' chapters of the quest log.
 
 Also,
 ### PLEASE PRESS H OR YOU'RE MISSING OUT!
