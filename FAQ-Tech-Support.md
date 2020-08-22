@@ -20,6 +20,15 @@
 > Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason (it should be enabled by ThutPerms), you need to have permissions at least level 2 (just OP yourself/enable cheats).
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
+**My quest log isn't completing when my teammate finishes the quest, how do I enable this?**
+> Unfortunately, quest progress is not synced at the moment and is a feature that is coming soon.
+
+**The quest log isn't detecting that I've traveled to ____ dimension. Is it broken?**
+> Chances are you aren't close enough to X:0, Y:0, Z:0 (within 1000 blocks). Due to how **Custom Quests** is coded, it is not possible (currently) to check for travel to a dimension at any point. If you're playing on a server and you are near X:0, Y:0, Z:0 but it still isn't registering, it may just take a while (few minutes sometimes). You could also try relogging.
+
+**The quest log isn't detecting ____, why?**
+> If you're playing on a server then it might take a few minutes to register. Alternatively, you could try relogging.
+
 **Help! I died and my corpse didn't spawn. How do I get my stuff back?**
 > This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled. Alternatively, you can have an admin use '/deathhistory'.
 
