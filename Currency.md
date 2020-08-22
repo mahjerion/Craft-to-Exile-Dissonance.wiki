@@ -8,7 +8,7 @@ All currencies can also be turned into ore by putting them through the [equipmen
 
 ***
 
-# Currently Available Currencies
+## Currently Available Currencies
 
 | Image | Currency | Tier | Instability | Description |
 | -------- | ---- | ----------- | ----------- | ----- |
