@@ -1,5 +1,7 @@
 ## Installing with Twitch App
 
+_Coming soon!_
+
 ## Installing with MultiMC
 1. Download and install [MultiMC here](https://multimc.org/).
 1. Head to the files tab of Craft to Exile [Dissonance] on CurseForge [here](https://www.curseforge.com/minecraft/modpacks/crafttoexiledissonance/files) (see image below for steps 2 and 3).
