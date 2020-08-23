@@ -4,3 +4,4 @@
 * Linking a runeword in chat with shift+T will cause a crash.
 * Using Custom Quest's party command will cause crashes unless you delete the QuestingParties.json in the world save.
 * Quest progress is not shared and is coming soon.
+* Opening the quest book in a LAN server will not work properly. Set up a dedicated host and join that as an alternative.
