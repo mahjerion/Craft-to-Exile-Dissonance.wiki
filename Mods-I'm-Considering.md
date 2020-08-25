@@ -7,7 +7,6 @@
 * [Miner's Helmet](https://www.curseforge.com/minecraft/mc-mods/miners-helmet)
 * [Food Pouches](https://www.curseforge.com/minecraft/mc-mods/food-pouches)
 * [TelePass](https://www.curseforge.com/minecraft/mc-mods/telepass)
-* [Drawers Tooltip](https://www.curseforge.com/minecraft/mc-mods/drawers-tooltip)
 * [Uncharted](https://www.curseforge.com/minecraft/mc-mods/uncharted)
 
 ## Keeping An Eye Out
