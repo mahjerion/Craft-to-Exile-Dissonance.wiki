@@ -8,4 +8,4 @@ The end goal of this dimension is to take on the pharaohs hidden within the pyra
 
 ## How To Get There
 
-To get the the Atum you will need to create a “bowl” of sandstone. This is made by placing down a 5x5 area of sandstone followed by 16 more place along the very edge of the 5x5. Next you will need to create 4 towers of sandstone, 2 blocks high at each corner and then fill in the middle 3x3 hole with water. Lastly throw in a golden scarab to create the portal.
+To get the the Atum you will need to create a “bowl” of sandstone. The first layer of the portal is a solid 5x5 base of sandstone. The second is another 5x5 with the inner 3x3 empty. You will need to create 4 towers of sandstone, 2 blocks high at each corner and then fill in the middle 3x3 hole with water. Lastly throw in a golden scarab to create the portal.
