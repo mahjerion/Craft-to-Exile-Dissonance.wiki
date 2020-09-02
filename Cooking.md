@@ -1,5 +1,7 @@
 Cooking in Craft to Exile [Dissonance] is upgraded with Cooking for Blockheads.
 
+***
+
 Cooking for Blockheads gives you three different recipe books to help you create various Minecraft dishes. The first book is a basic book that only provides the recipes for what is currently in your inventory. You’ll see the available dishes and if you click them then the recipe shows up in the left column.
 
 ![](https://www.minecraftmods.com/wp-content/uploads/2018/02/basic-Book-625x352.png)
