@@ -41,7 +41,7 @@
 
 ### Agriculture
 * Fishing
-* Farming & Seasons
+* [Farming & Seasons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Farming-and-Seasons)
 * Cooking
 * Kitchen
 * Spice of Life: Carrot Edition
