@@ -1,3 +1,6 @@
+## Coming Soon
+* [Refined Storage](https://www.curseforge.com/minecraft/mc-mods/refined-storage)
+
 ## Potential
 * [Chance Cubes](https://www.curseforge.com/minecraft/mc-mods/chance-cubes) <-- CustomQuests Update
 * [Coins JE](https://www.curseforge.com/minecraft/mc-mods/coins-je) <-- CustomQuests Update
