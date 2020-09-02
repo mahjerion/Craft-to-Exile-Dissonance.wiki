@@ -39,16 +39,14 @@
 * Dimension Bosses
 * [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Lycanites-Mobs-Bosses)
 
-### Agriculture
+### Homestead
 * [Fishing](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Fishing)
 * [Farming & Seasons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Farming-and-Seasons)
 * [Cooking](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Cooking)
 * [Spice of Life: Carrot Edition](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Spice-of-Life:-Carrot-Edition)
-
-### MineColonies
 * [Getting Started With MineColonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
 
-### Tech
+### Technology
 * [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Storage-Drawers)
 * Getting Started With Create
 * Transitioning Into Immersive Engineering
