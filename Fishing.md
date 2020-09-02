@@ -1,6 +1,6 @@
-raft to Exile utilizes the Aquaculture 2 mod by Team Metallurgy.
+Craft to Exile [Dissonance] utilizes the Aquaculture 2 mod by Team Metallurgy.
 
-Aquaculture introduces tons of brand new fish, fishing gear, and a new metal and equpiment to go with it.
+Aquaculture introduces tons of brand new fish, fishing gear, and a new metal and equipment to go with it.
 
 ## Fish
 
@@ -66,7 +66,7 @@ Bait includes:
 ![Nether Star Hook](https://imgur.com/4dvRWzk.png)<br>
 [Hooks](https://imgur.com/a/ISmLvEa)
 
-# Cosmetics
+## Cosmetics
 The mods also adds various cosmetic items into the game to customize your fishing rods.
 ### Bobber
 A dyeable bobber that can be dyed like leather armor.<br>
@@ -75,9 +75,9 @@ A dyeable bobber that can be dyed like leather armor.<br>
 A dyeable fishing line that can be dyed like leather armor.<br>
 ![Fishing Line](https://imgur.com/i2kcZQd.png)
 
-# Tackle Box
+## Tackle Box
 Aquaculture also adds a Tackle Box. In it, you can store all of these items and fish bait.<br>
-*The top corner items can be either, Green Dye, Algae or Kelp<br>
+_The top corner items can be either, Green Dye, Algae or Kelp_<br>
 ![Tackle Box](https://imgur.com/qbJFNNA.png)<br>
 ![Tackle Box GUI](https://imgur.com/BiEPpDa.png)<br>
 [Link](https://imgur.com/a/9vRaqor)
