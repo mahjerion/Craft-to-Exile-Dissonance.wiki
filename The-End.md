@@ -5,5 +5,5 @@ The End is as dangerous as ever, infested with endermen, moloch pinkies, and of 
 After the Ender Dragon’s timely demise, you are free to use the ender gateway that spawns to travel out to the end islands and find an end city to ransack. Be careful not to fall, as the Lycanite’s mobs that spawn here do their best to knock you into the void. If this does happen not all is lost! Your corpse will be preserved at the very top of the void, so you will be able to retrieve your hard earned items.
 The next quests in The End will guide you to defeat certain mobs and make items that allow you to travel to your next two destinations, the mining dimension and Atum.
 
-## How to get there
+## How To Get There
 Use eyes of ender to lead you to the location of a stronghold and fill in the missing eyes in the portal frame to activate the end portal.
