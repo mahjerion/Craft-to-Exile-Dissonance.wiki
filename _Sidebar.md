@@ -40,7 +40,7 @@
 * [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Lycanites-Mobs-Bosses)
 
 ### Agriculture
-* Fishing
+* [Fishing](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Fishing)
 * [Farming & Seasons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Farming-and-Seasons)
 * Cooking
 * Kitchen
