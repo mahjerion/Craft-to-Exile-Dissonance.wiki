@@ -1,5 +1,7 @@
 Craft to Exile [Dissonance] utilizes the Aquaculture 2 mod by Team Metallurgy.
 
+***
+
 Aquaculture introduces tons of brand new fish, fishing gear, and a new metal and equipment to go with it.
 
 ## Fish
