@@ -21,10 +21,7 @@
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
 **My quest log isn't completing when my teammate finishes the quest, how do I enable this?**
-> Unfortunately, quest progress is not synced at the moment and is a feature that is coming soon.
-
-**The quest log isn't detecting that I've traveled to ____ dimension. Is it broken?**
-> Chances are you aren't close enough to X:0, Y:0, Z:0 (within 1000 blocks). Due to how **Custom Quests** is coded, it is not possible (currently) to check for travel to a dimension at any point. If you're playing on a server and you are near X:0, Y:0, Z:0 but it still isn't registering, it may just take a while (few minutes sometimes). You could also try relogging.
+> To create a team, use "/ftbteams create Name here". To change it's settings, use "/ftbteams settings <key> <value>", use tab to cycle through them
 
 **The quest log isn't detecting ____, why?**
 > If you're playing on a server then it might take a few minutes to register. Alternatively, you could try relogging.
@@ -37,12 +34,6 @@
 
 **I can't access my Storage Drawer interface but I could before?**
 > Make sure that you have nothing in your offhand.
-
-**Why is my quest log all bugged?**
-> There can be many reasons for this to happen, but to fix it, delete the QuestingProgress.json in your world save folder, and restart your client. Note: this will erase questing progress.
-
-**Can you make an in-game wiki?**
-> I hope to accomplish a basal level of understanding through the quest log, while having this wiki function as a more in-depth guide.
 
 **Where can I contact you if I need help or suggestions?**
 > Drop by my [Discord](https://discord.gg/cJS6ZHs) if you want to contact me!
