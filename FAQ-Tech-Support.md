@@ -21,7 +21,7 @@
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
 **My quest log isn't completing when my teammate finishes the quest, how do I enable this?**
-> To create a team, use "/ftbteams create Name here". To change it's settings, use "/ftbteams settings <key> <value>", use tab to cycle through them
+> Unfortunately, this functionality is not yet supported in FTB Quest 1.15.2.
 
 **The quest log isn't detecting ____, why?**
 > If you're playing on a server then it might take a few minutes to register. Alternatively, you could try relogging.
