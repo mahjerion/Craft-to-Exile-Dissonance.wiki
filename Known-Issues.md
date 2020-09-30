@@ -3,4 +3,5 @@
 * JEI usage button has issues with displaying Arc Furnace recipes sometimes.
 * Linking a runeword in chat with shift+T will cause a crash.
 * Quest GUI can be finnicky and unreadable due to masking.
+* No quest progress sync yet.
 * Memory usage can be high on servers - restart and back up your server often.
