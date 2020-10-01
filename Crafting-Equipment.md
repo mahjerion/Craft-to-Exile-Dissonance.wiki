@@ -25,10 +25,14 @@ _Note: crafted equipment cannot be salvaged!_
 * 47-49: Zitrite/Positite
 * 49-50: Negatite
 * 50-51: Shadowroot
+* 50-52: Dagger + Bamboo Spear
 * 52-53: Nightstone
+* 53-55: Zircon
 * 54-55: Ebonite
 * 56-57: Nagrilite
+* 56-58: Zirconium
 * 58-60: Tenebrum
+* 59-60: Eudialyte
 * 58-60: Kinu Tofu\**
 * 61-62: Momen Tofu\**
 * 63-64: Solid Tofu\**
@@ -61,7 +65,10 @@ _Note: crafted equipment cannot be salvaged!_
 * 47-49: Zitrite/Positite
 * 49-50: Negatite
 * 51-54: Rockshroom
+* 51-54: Tropicraft Scuba Gear
+* 51-58: Ashen Masks\***
 * 55-58: Tenebrum
+* 55-58: Fire Leggings + Scale Leggings
 * 58: Kinu Tofu\**
 * 59-60: Momen Tofu\**
 * 61-62: Solid Tofu\**
@@ -79,3 +86,4 @@ _Note: crafted equipment cannot be salvaged!_
 
 \* - can be crafted into a unique (at least 1% chance).
 \** - tofu equipment can be runed.
+\*** - Ashen masks are mostly cosmetic and as such they are of lower tier.
