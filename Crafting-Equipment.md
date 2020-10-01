@@ -68,7 +68,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 51-54: Tropicraft Scuba Gear
 * 51-58: Ashen Masks\***
 * 55-58: Tenebrum
-* 55-58: Fire Leggings + Scale Leggings
+* 55-58: Scale
 * 58: Kinu Tofu\**
 * 59-60: Momen Tofu\**
 * 61-62: Solid Tofu\**
