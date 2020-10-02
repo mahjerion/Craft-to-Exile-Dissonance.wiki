@@ -10,7 +10,7 @@ If you're lost on how to build your character, check out the [example character 
 
 ***
 
-Craft to Exile [Dissonance] was intended for group play. Luckily, partying is implemented (albeit dodgy). Use '/slash party' and '/team' in conjunction to enable complete functionality of parties. Quests cannot be synced yet.
+Craft to Exile [Dissonance] was intended for group play. Luckily, partying is implemented (albeit dodgy). Use '/slash party' and '/team' in conjunction to enable complete functionality of parties. Quests cannot be team-synced yet.
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
 There are a few other things you can do as well, such as setting up a **MineColonies** base, or playing with cooking and **Immersive Engineering**. The associated quests for these are located in the 'Homestead' and 'Technology' chapters of the quest log.
