@@ -2,6 +2,8 @@ Craft to Exile [Dissonance] adds many different weapon types that have unique pr
 
 Furthermore, it is possible to enchant weapons and armour, but combat-based enchantments such as _Power_ and _Sharpness_ will not have any effect. A popular enchantment, however, is _Unbreaking_!
 
+Brief explanation of different defense options: magic shield acts as an additional health pool but does not reduce damage. Armor reduces damage by a percentage based on your amount of armor, your level, and the enemy level. For example, at level 10 with 1000 armor against level 10 mobs, I might reduce 75% damage, but at level 20 with 1000 armor against level 20 mobs, I'll only reduce 40% damage. The same goes for dodge rating, but instead of reducing damage you have a chance to dodge the attack.
+
 ***
 
 ## Equipment Types
