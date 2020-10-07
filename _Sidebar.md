@@ -32,7 +32,6 @@
 * [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum)
 * [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep)
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
-* [Tropics](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Tropics)
 * Tofu World
 * Maps (Dimension)
 
