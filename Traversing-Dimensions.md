@@ -18,6 +18,8 @@ Lv. 40-45 -  [Good Night's Sleep (Good Dream)](https://github.com/mahjerion/Craf
 
 Lv. 40-50 -  [Good Night's Sleep (Nightmare)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep)
 
+Lv. 50-58 -  [Tropics](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Tropics)
+
 Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 
 Lv. 58-66 -  Tofu World
