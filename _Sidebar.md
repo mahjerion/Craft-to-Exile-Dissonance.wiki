@@ -31,6 +31,7 @@
 * [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
 * [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum)
 * [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep)
+* [Tropics](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Tropics)
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 * Tofu World
 * Maps (Dimension)
