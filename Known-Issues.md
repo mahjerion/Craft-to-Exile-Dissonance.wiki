@@ -6,3 +6,4 @@
 * No quest progress sync yet.
 * Memory usage can be high on servers - restart and back up your server often.
 * Tofuworld advancement is sometimes granted when entering other dimensions.
+* The Homecoming item from Atum will cause crashes.
