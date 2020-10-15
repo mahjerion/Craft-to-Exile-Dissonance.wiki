@@ -22,8 +22,6 @@ Lv. 50-58 -  [Tropics](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wi
 
 Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 
-Lv. 58-66 -  Tofu World
-
 Lv. 30+   -  Maps
 
 ### Side Areas:
