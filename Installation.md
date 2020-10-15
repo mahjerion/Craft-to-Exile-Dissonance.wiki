@@ -20,7 +20,7 @@ I recommend the pasting the following arguments into your launcher:
 1. Click 'Twitch' at the top of the window and search for Craft to Exile.
 1. Download the latest version. GD Launcher will automatically set everything up for you.
 1. After that, just click on the pack and you're ready to play!
-![](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructions.png)
+![](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png)
 
 ## Installing with MultiMC
 1. Download and install [MultiMC here](https://multimc.org/).
