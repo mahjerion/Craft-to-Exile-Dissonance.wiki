@@ -1,5 +1,5 @@
 **The modpack isn't installing properly, it's missing mod(s) when using the Twitch App.**
-> Honestly, just use [GD Launcher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up.
+> Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up.
 
 **Why does starting up the modpack immediately crash? Or, I can't seem to start the modpack after downloading it.**
 > If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Make sure that it's the correct version (31.2.36) and to install it in the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java. Please install Java 8.
