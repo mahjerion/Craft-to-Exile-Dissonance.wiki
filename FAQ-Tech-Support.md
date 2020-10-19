@@ -4,6 +4,9 @@
 **Why does starting up the modpack immediately crash? Or, I can't seem to start the modpack after downloading it.**
 > If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Make sure that it's the correct version (31.2.36) and to install it in the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java. Please install Java 8.
 
+**Why can't I read the tasks in my quest log?**
+> Known issue with FTB Quests at the moment. Just pin your quests to see the task.
+
 **I spawned in and nothing loaded in, what happened?**
 > This is a known issue and I suspect it should be mostly fixed. If you're still encountering this check a few things:
 > 1. Try making a new world.
