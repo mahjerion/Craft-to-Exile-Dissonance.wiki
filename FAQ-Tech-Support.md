@@ -13,6 +13,9 @@
 > 1. _Delete_ and reinstall Craft to Exile [Dissonance].
 > 1. Check that there's about 4-6 GB allocated to Minecraft in the launcher options.
 
+**Is it possible to reset my stats/skills/talents?**
+> Yes, you can reset via reset potions. The potions are craftable and are also obtained via the quest book.
+
 **What is common ore and what do I do with it?!**
 > Click [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Ores).
 
