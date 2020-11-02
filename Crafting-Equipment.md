@@ -2,7 +2,7 @@ In Craft to Exile [Dissonance], it is possible to craft your equipment till end 
 > Crafting a gold sword at level 9 will result in a level 9 gold sword since it can scale from 1-30. But crafting a stone sword at level 9 will result in a level 8 sword since the max level for stone swords is 8.
 Also, by crafting your equipment, you limit your play-style to basically ranged or melee. To see what kind of equipment is available in Craft to Exile, click [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Equipment).
 
-_Note: crafted equipment cannot be salvaged!_
+_Note: non-Mine & Slash equipment cannot be salvaged!_
 
 ***
 
@@ -83,5 +83,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 51-60: Rockshroom Shield
 
 \* - can be crafted into a unique (at least 1% chance).
+
 \** - Ashen masks are mostly cosmetic and as such they are of lower tier.
+
 \** - Gaia equipment can be runed.
