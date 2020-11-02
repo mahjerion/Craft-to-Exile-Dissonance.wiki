@@ -13,7 +13,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 9-20: Iron
 * 21-25: Diamond
 * 21-30: Netherite (higher rarity than diamond)
-* 21-40: Neptunium*
+* 21-60: Neptunium*
 * 26-30: End Stone
 * 26-30: Tungsten
 * 26-30: Limestone
@@ -33,17 +33,17 @@ _Note: crafted equipment cannot be salvaged!_
 * 56-58: Zirconium
 * 58-60: Tenebrum
 * 59-60: Eudialyte
-* 58-60: Kinu Tofu\**
-* 61-62: Momen Tofu\**
-* 63-64: Solid Tofu\**
-* 65-66: Metal Tofu\**
-* 67-68: Diamond Tofu\**
+* 61-63: Agate\***
+* 64-66: Sugilite\***
+* 67-69: Ixiolite/Euclase\***
+* 70-72: Carnelian/Benitoite\***
+* 73-75: Chalcedony\***
 
 ### Bows (Levels)
-* 1-10: Bow
-* 11-20: Crossbow
-* 21-40: Neptunium Bow*
-* 58-70: Zunda Bow*
+* 1-30: Bow
+* 11-45: Crossbow
+* 21-60: Neptunium Bow*
+* 58-75: Old Bow\***
 
 ### Armours (Levels)
 * 1-10: Leather
@@ -52,7 +52,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 11-20: Iron
 * 21-25: Diamond
 * 21-30: Netherite (stonger than diamond)
-* 21-40: Neptunium*
+* 21-60: Neptunium*
 * 26-30: Tungsten
 * 31-33: Mummy/Wanderer
 * 31-35: Ender Boots*
@@ -66,14 +66,14 @@ _Note: crafted equipment cannot be salvaged!_
 * 49-50: Negatite
 * 51-54: Rockshroom
 * 51-54: Tropicraft Scuba Gear
-* 51-58: Ashen Masks\***
+* 51-58: Ashen Masks\**
 * 55-58: Tenebrum
 * 55-58: Scale
-* 58: Kinu Tofu\**
-* 59-60: Momen Tofu\**
-* 61-62: Solid Tofu\**
-* 63-64: Metal Tofu\**
-* 65-66: Diamond Tofu\**
+* 59-61: Proustite/Sugilite\***
+* 62-64: Leucite\***
+* 65-67: Diopside\***
+* 68-70: Carnelian\***
+* 71-74: Chalcedony\***
 
 ### Shields (Levels)
 * 1-10: Shield
@@ -81,9 +81,7 @@ _Note: crafted equipment cannot be salvaged!_
 * 21-60: Heavy Plated Shield
 * 31-35: Stoneguard Shield
 * 51-60: Rockshroom Shield
-* 61-65: Ishi Tofu Shield\**
-* 66-70: Metal Tofu Shield\**
 
 \* - can be crafted into a unique (at least 1% chance).
-\** - tofu equipment can be runed.
-\*** - Ashen masks are mostly cosmetic and as such they are of lower tier.
+\** - Ashen masks are mostly cosmetic and as such they are of lower tier.
+\** - Gaia equipment can be runed.
