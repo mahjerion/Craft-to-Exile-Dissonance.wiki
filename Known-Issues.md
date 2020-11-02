@@ -6,3 +6,5 @@
 * No quest progress sync yet.
 * Memory usage can be high on servers - restart and back up your server often.
 * The Homecoming item from Atum will cause crashes (but is now unobtainable).
+* Using a splitting anvil in a hole causes crashes.
+* Maps above tier 2 seem to bug out.
