@@ -86,4 +86,4 @@ _Note: non-Mine & Slash equipment cannot be salvaged!_
 
 \** - Ashen masks are mostly cosmetic and as such they are of lower tier.
 
-\** - Gaia equipment can be runed.
+\*** - Gaia equipment can be runed.
