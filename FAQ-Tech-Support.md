@@ -7,11 +7,8 @@
 **Why can't I read the tasks in my quest log?**
 > Known issue with FTB Quests at the moment. Just pin your quests to see the task.
 
-**I spawned in and nothing loaded in, what happened?**
-> This is a known issue and I suspect it should be mostly fixed. If you're still encountering this check a few things:
-> 1. Try making a new world.
-> 1. _Delete_ and reinstall Craft to Exile [Dissonance].
-> 1. Check that there's about 4-6 GB allocated to Minecraft in the launcher options.
+**Why does my game lag every few seconds?**
+> Allocate more RAM to the modpack. I suggest at least 4 GB.
 
 **Is it possible to reset my stats/skills/talents?**
 > Yes, you can reset via reset potions. The potions are craftable and are also obtained via the quest book.
