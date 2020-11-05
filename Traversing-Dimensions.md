@@ -22,7 +22,7 @@ Lv. 50-58 -  [Tropics (Singleplayer Only)](https://github.com/mahjerion/Craft-to
 
 Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 
-Lv. 50-58 -  [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
+Lv. 58-74 -  [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
 
 Lv. 30+   -  Maps
 
