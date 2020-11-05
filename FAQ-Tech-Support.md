@@ -2,7 +2,7 @@
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on Twitch then reinstall the pack and try again.
 
 **Why does starting up the modpack immediately crash? Or, I can't seem to start the modpack after downloading it.**
-> If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Make sure that it's the correct version (31.2.36) and to install it in the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java. Please install Java 8.
+> If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Make sure that it's the correct version (31.2.45) and to install it in the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java. Please install Java 8.
 
 **Why can't I read the tasks in my quest log?**
 > Known issue with FTB Quests at the moment. Just pin your quests to see the task.
