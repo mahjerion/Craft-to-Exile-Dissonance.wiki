@@ -34,6 +34,7 @@
 * [Tropics (SP Only)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Tropics)
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 * [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
+* [Dimensional Dungeons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons)
 * Maps (Dimension)
 
 ### Bosses
