@@ -30,7 +30,7 @@
 > If you're playing on a server then it might take a few minutes to register. Alternatively, you could try relogging.
 
 **Help! I died and my corpse didn't spawn. How do I get my stuff back?**
-> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U'). This will let you restore your items. However, you must be OP or have cheats enabled. Alternatively, you can have an admin use '/deathhistory'.
+> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U', you may need to rebind this key). This will let you restore your items. However, you must be in creative mode. Alternatively, you can have an admin use '/deathhistory'.
 
 **What is the drop rate of Wither Skeleton Skulls?**
 > 2.5%, but I've included wither skeleton tweaks which makes wither skeletons have a 100% chance of dropping skull fragments. Craft 9 fragments into a skull!
