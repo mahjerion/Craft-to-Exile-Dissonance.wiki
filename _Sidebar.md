@@ -35,7 +35,7 @@
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 * [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
 * [Dimensional Dungeons (Side Area)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons)
-* [Maps (Dimension)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Map)
+* [Maps (Dimension)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
 
 ### Bosses
 * Overworld Bosses
