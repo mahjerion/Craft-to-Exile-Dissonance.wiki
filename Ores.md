@@ -1,5 +1,7 @@
 ![Ores](https://i.imgur.com/BILLPh4.png)
 
+***
+
 In Craft to Exile [Dissonance], you might find various ores from **Mine and Slash**. These have rarities associated with them: common, uncommon, rare, epic, legendary. The rarer ores are found deeper in the caves.
 
 Ores have a few uses in Craft to Exile [Dissonance]:
