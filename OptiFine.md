@@ -1,4 +1,4 @@
-Optifine is **not** officially supported by Craft to Exile [Dissonance]. However, members of the community have worked hard to find working versions. It'd be wasteful to not share them here!
+OptiFine is **not** officially supported by Craft to Exile [Dissonance]. However, members of the community have worked hard to find working versions. It'd be wasteful to not share them here! _USE AT YOUR OWN RISK!_
 
 ## Without Shaders
 
