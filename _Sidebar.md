@@ -19,7 +19,7 @@
 * [Ores](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Ores)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Currency)
 * [Runes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes)
-* Maps (Item)
+* [Maps (Item)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Stations)
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Summoning)
 
@@ -35,7 +35,7 @@
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 * [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
 * [Dimensional Dungeons (Side Area)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons)
-* Maps (Dimension)
+* [Maps (Dimension)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Map-Dimension)
 
 ### Bosses
 * Overworld Bosses
