@@ -3,6 +3,7 @@
 ### Installation & Support
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/FAQ-Tech-Support)
+* [Optifine](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Optifine)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Known-Issues)
 
 ### Starting Out
