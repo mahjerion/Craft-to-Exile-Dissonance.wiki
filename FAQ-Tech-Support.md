@@ -8,7 +8,7 @@
 > Known issue with FTB Quests at the moment. Just pin your quests to see the task.
 
 **Why does my game lag every few seconds?**
-> Allocate more RAM to the modpack. I suggest at least 4 GB.
+> Allocate more RAM to the modpack. I suggest at least 4 GB. Also take a look at the recommended [launcher arguments](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation).
 
 **Is it possible to reset my stats/skills/talents?**
 > Yes, you can reset via reset potions. The potions are craftable and are also obtained via the quest book.
@@ -26,11 +26,8 @@
 **My quest log isn't completing when my teammate finishes the quest, how do I enable this?**
 > Unfortunately, this functionality is not yet supported in FTB Quest 1.15.2.
 
-**The quest log isn't detecting ____, why?**
-> If you're playing on a server then it might take a few minutes to register. Alternatively, you could try relogging.
-
 **Help! I died and my corpse didn't spawn. How do I get my stuff back?**
-> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U', you may need to rebind this key). This will let you restore your items. However, you must be in creative mode. Alternatively, you can have an admin use '/deathhistory'.
+> This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U', you may need to rebind this key). This will let you restore your items. However, you must be in creative mode. Alternatively, you can have an admin use '/deathhistory'. If clicking on 'inventory' in the death history doesn't bring anything up, then your corpse actually didn't spawn and you've lost your items.
 
 **What is the drop rate of Wither Skeleton Skulls?**
 > 2.5%, but I've included wither skeleton tweaks which makes wither skeletons have a 100% chance of dropping skull fragments. Craft 9 fragments into a skull!
