@@ -1,4 +1,4 @@
-# Amalgalich
+## Amalgalich
 
 The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take this boss on alone! And beware, the Amalgalich has a one-shot succ move.
 
@@ -23,6 +23,6 @@ The Amalgalich is a massive undead that will constantly bombard targets with gia
 
 **Phase 3**: The Amalgalich is hungry again, so you better run! This time giant balls of Darklings are lobbed around the arena, it is best to keep the Darklings at bay and just damage down the boss without getting eaten. If there are too many Geists or Epions left from Phase 2, the boss can and will eat these to regain health possibly putting it back into Phase 2, so keep those minions at bay!
 
-# Asmodeus
+## Asmodeus
 
-# Rahovart
+## Rahovart
