@@ -1,5 +1,5 @@
 ## Dead Beard
-Argh, a pirate's life is for me! Dead Beard is a zombie boss mob found rarely in the Overworld.
+Argh, a pirate's life is for me! Dead Beard is a zombie boss mob found rarely in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld).
 
 <p align="center">
 <img width=50% height=50% src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/676c38c7-45cb-40f9-8735-dc1d8489106c/ddt8fzn-4aecaa99-df27-460c-bd40-de35de0d9391.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzY3NmMzOGM3LTQ1Y2ItNDBmOS04NzM1LWRjMWQ4NDg5MTA2Y1wvZGR0OGZ6bi00YWVjYWE5OS1kZjI3LTQ2MGMtYmQ0MC1kZTM1ZGUwZDkzOTEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Q9dQBAUeNsuBeRWafQaFFRySTsIIPEKdAN16aszduOk">
