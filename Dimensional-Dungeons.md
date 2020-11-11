@@ -30,3 +30,5 @@ Here is what your mighty new portal frame should look like:
 <p align="center">
 <img width=50% height=50% src="https://raw.githubusercontent.com/AllenSeitz/DimDungeons/master/wiki/advanced_portal_build.png">
 </p>
+
+_Copied from [**Dimensional Dungeons** wiki](https://github.com/AllenSeitz/DimDungeons/wiki/Advice-About-Advanced-Dungeons)._
