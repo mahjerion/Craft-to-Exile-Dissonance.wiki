@@ -6,6 +6,27 @@ Unlock access to Dimensional Dungeons once you've reached [Gaia](https://github.
 
 To access instanced dungeons, you will first need to craft a portal. The portal consists of 'gilded portal blocks', 'chiseled stone bricks', and a 'portal keystone'. The schematic can be viewed below.
 
+<p align="center">
+<img width=50% height=50% src="https://raw.githubusercontent.com/AllenSeitz/DimDungeons/master/wiki/build_basic_1.png">
+</p>
 
+Secondly, you will need a 'blank portal key'. Activate this key in a stronghold by using it on the top of an End portal frame to give it a unique identifier. You can now insert this key into the 'portal keystone' to activate the dungeon, and voila!
 
-Secondly, you will need a 'blank portal key'. Activate this key in a stronghold portal block (End portal frame) to give it a unique identifier. You can now insert this key into the 'portal keystone' to activate the dungeon, and voila!
+## Advanced Dimensional Dungeons
+Advanced dungeons are exactly what they sound like. Bigger layouts, tougher monsters, and improved loot!
+
+### Finding Keys To Advanced Dungeons
+While exploring basic dungeons you might find a Portal Keystone Block with an item in it. Take it! The item inside should be an advanced key, with a different naming convention and a different color. This is the only way to obtain advanced dungeon keys. They must be found!
+
+### Travelling To Advanced Dungeons
+Your basic portal frame is not powerful enough to handle these legendary new portal keys. You must enhance your basic portal with additional blocks.
+
+First, you must hang two colorful banners, one on each spire. The banners should be white/purple with either color as the base. For reference, match the filled keyhole itself.
+
+Second you must place two Portal Crown Blocks on top of your portal frame. These Portal Crown Blocks are crafted from Gold Block Walls surrounding one Ruby. Haha I'm just kidding! Mojang added many new walls in 1.15, but no golden walls. And there are no Rubies in Minecraft either, only Emeralds. So instead you're going to have to rely on finding Portal Crown Blocks as loot in basic dungeon chests.
+
+Here is what your mighty new portal frame should look like:
+
+<p align="center">
+<img width=50% height=50% src="https://raw.githubusercontent.com/AllenSeitz/DimDungeons/master/wiki/advanced_portal_build.png">
+</p>
