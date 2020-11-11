@@ -4,4 +4,4 @@ Your dream getaway destination... A tropical paradise! Or so you think. Explore 
 Note: Due to some multiplayer issues, the Tropics is a singleplayer-only dimension. To reach the [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia) on a server, please go through the [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight).
 
 ## How To Get There
-Drink a 'pina colada' while sitting on a bamboo beach chair in an [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld) beach biome during sundown!
+Drink a 'pina colada' while sitting on a 'bamboo beach chair' in an [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld) beach biome during sundown!
