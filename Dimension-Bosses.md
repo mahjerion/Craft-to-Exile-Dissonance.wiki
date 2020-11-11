@@ -1,7 +1,7 @@
-# Wither
+## Wither
 
-# Ender Dragon
+## Ender Dragon
 
-# Pharaoh
+## Pharaoh
 
-# Malachite Guard
+## Malachite Guard
