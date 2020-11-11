@@ -2,12 +2,16 @@
 
 The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take this boss on alone! And beware, the Amalgalich has a one-shot succ move.
 
-![amalgalich](https://wiki.lycanitesmobs.com/_media/creatures:amalgalich.png?w=300&tok=0ac35d)
+<p align="center">
+<img width="150" height="150" src="https://wiki.lycanitesmobs.com/_media/creatures:amalgalich.png?w=300&tok=0ac35d">
+</p>
 
 ### To Summon
 Create an altar in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld). It's made of 5 obsidian pillars in which the 4 outside pillars are 4 blocks tall and topped with a diamond block. The middle pillar is 5 blocks tall with an undead soulcube in the center (see below)
 
-![altar](https://i.imgur.com/xpai6va.png)
+<p align="center">
+<img width="200" height="200" src="https://i.imgur.com/xpai6va.png">
+</p>
 
 ### Combat (from [Lyca wiki](https://wiki.lycanitesmobs.com/creatures:Amalgalich))
 
