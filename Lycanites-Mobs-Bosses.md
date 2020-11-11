@@ -6,8 +6,8 @@ The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take
 <img width="150" height="150" src="https://wiki.lycanitesmobs.com/_media/creatures:amalgalich.png?w=300&tok=0ac35d">
 </p>
 
-### To Summon
-Create an altar in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld). It's made of 5 obsidian pillars in which the 4 outside pillars are 4 blocks tall and topped with a diamond block. The middle pillar is 5 blocks tall with an undead soulcube in the center (see below). Be careful where you summon this, as it spawns an arena that destroys the area (don't summon this by your base!).
+### Spawn Location
+The Amalgalich must be summoned. Create an altar in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld). It's made of 5 obsidian pillars in which the 4 outside pillars are 4 blocks tall and topped with a diamond block. The middle pillar is 5 blocks tall with an undead soulcube in the center (see below). Be careful where you summon this, as it spawns an arena that destroys the area (don't summon this by your base!).
 
 <p align="center">
 <img width="200" height="200" src="https://i.imgur.com/xpai6va.png">
@@ -25,4 +25,14 @@ The Amalgalich is a massive undead that will constantly bombard targets with gia
 
 ## Asmodeus
 
+### Spawn Location
+Asmodeus must be summoned.
+
+### Combat
+
 ## Rahovart
+
+### Spawn Location
+Rahovart must be summoned.
+
+### Combat
