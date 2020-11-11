@@ -7,5 +7,4 @@ Craft the mining dimension teleporter block, place it, and interact with it! If 
 
 <p align="center">
 <img width="480" height="270" src="https://github.com/mahjerion/Craft-to-Exile-Dissonance-Server/blob/master/images/gameplay/mining_dim.png?raw=true">
-
 </p>
