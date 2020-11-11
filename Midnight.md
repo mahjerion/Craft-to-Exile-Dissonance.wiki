@@ -1,4 +1,5 @@
 ## Level 50 - 58
+You've just unlocked the secrets of the [Nightmare](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep) realm... which led you here. Midnight, where dreams escalate. Venture forth in this dark dimension filled with custom mobs such as the Rifter, which will drag your live body through a portal, or experience hardships as you succumb to darkness in caverns. What secrets could this dark, yet vibrant landscape hold?
 
 ## How To Get There
 To access the Midnight, you'll need to find a red malignant plant structure in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld).
