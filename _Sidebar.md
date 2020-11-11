@@ -39,7 +39,7 @@
 
 ### Bosses
 * [Overworld Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-Bosses)
-* Dimension Bosses
+* [Dimension Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimension-Bosses)
 * [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Lycanites-Mobs-Bosses)
 
 ### Homestead
