@@ -5,9 +5,10 @@
 </p>
 
 ### Spawn Location
-The Wither must be summoned.
+The Wither must be summoned. The wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 wither skeleton skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
 
 ### Combat
+Refer to the [Official wiki](https://minecraft.gamepedia.com/Wither).
 
 ## Ender Dragon
 
@@ -16,8 +17,10 @@ The Wither must be summoned.
 </p>
 
 ### Spawn Location
+You can find the Ender Dragon in [The End](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-End). It will automatically appear if it is the first time The End has been accessed. Players can re-summon the Ender dragon once the fight is over by placing four end crystals on the edges of the exit portal, one on each side. When the dragon is re-summoned, a series of explosions resets the obsidian pillars, iron bars, and end crystals. The top of each pillar appears to explode, destroying any player-placed blocks. If the player does not pick up the dragon egg and starts to re-summon the dragon, the dragon egg disappears.
 
 ### Combat
+Refer to the [Official wiki](https://minecraft.gamepedia.com/Ender_Dragon).
 
 ## Pharaoh
 
@@ -26,6 +29,7 @@ The Wither must be summoned.
 </p>
 
 ### Spawn Location
+The Pharaoh can be found in [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum) pyramids. You must activate the sarcophagus containing the Pharaoh by placing gold torches around it.
 
 ### Combat
 
@@ -36,5 +40,6 @@ The Wither must be summoned.
 </p>
 
 ### Spawn Location
+Malachite Guards can be found on the top of malachite towers in [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia). You will find these tall green structures in most biomes in the Gaia. The Malachite Guard spawns on the very top.
 
 ### Combat
