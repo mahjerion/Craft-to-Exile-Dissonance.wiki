@@ -38,7 +38,7 @@
 * [Maps (Dimension)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
 
 ### Bosses
-* Overworld Bosses
+* [Overworld Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-Bosses)
 * Dimension Bosses
 * [Lycanites Mobs Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Lycanites-Mobs-Bosses)
 
