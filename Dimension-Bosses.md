@@ -22,6 +22,9 @@ You can find the Ender Dragon in [The End](https://github.com/mahjerion/Craft-to
 ### Combat
 Refer to the [Official wiki](https://minecraft.gamepedia.com/Ender_Dragon).
 
+### Milestones
+Upon killing the Ender Dragon, you will unlock some potentially useful content. The [mining dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) is not gated, but is introduced upon killing the Ender Dragon. Additionally, you will now be able to craft a 'map device' which will grant you access to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps). Congratulations!
+
 ## Pharaoh
 
 <p align="center">
@@ -32,6 +35,7 @@ Refer to the [Official wiki](https://minecraft.gamepedia.com/Ender_Dragon).
 The Pharaoh can be found in [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum) pyramids. You must activate the sarcophagus containing the Pharaoh by placing gold torches around it.
 
 ### Combat
+WIP
 
 ## Malachite Guard
 
@@ -43,3 +47,4 @@ The Pharaoh can be found in [Atum](https://github.com/mahjerion/Craft-to-Exile-D
 Malachite Guards can be found on the top of malachite towers in [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia). You will find these tall green structures in most biomes in the Gaia. The Malachite Guard spawns on the very top.
 
 ### Combat
+WIP
