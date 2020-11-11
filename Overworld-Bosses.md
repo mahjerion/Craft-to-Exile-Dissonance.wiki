@@ -28,5 +28,5 @@ Anywhere in the Overworld during a thunderstorm except in Desert, Badlands, and 
 * The Immortal moves randomly when hit.
 * The Immortal can perform a dash attack which restores his health upon usage.
 * When the Immortal has low health, lightning will strike from the skies and increase his speed.
-* If lightning strikes the Immortal, health will be restored.
+* If lightning strikes the Immortal, his health will be restored.
 * The Immortal can convert nearby zombies into Zaps - Immortal-specific spawns.
