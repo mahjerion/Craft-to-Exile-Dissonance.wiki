@@ -51,5 +51,5 @@
 
 ### Technology
 * [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Storage-Drawers)
-* Getting Started With Create
+* [Getting Started With Create](https://github.com/Creators-of-Create/Create/wiki)
 * Transitioning Into Immersive Engineering
