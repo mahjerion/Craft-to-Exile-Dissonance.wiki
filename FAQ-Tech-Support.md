@@ -20,7 +20,7 @@
 > Common ore is _awful_ at repairing - it's super inefficient. Please use at least uncommon ore.
 
 **How do I party in Craft to Exile [Dissonance]?**
-> Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason (it should be enabled by ThutPerms), you need to have permissions at least level 2 (just OP yourself/enable cheats).
+> Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason, you're probably trying to play LAN (it is enabled by ThutPerms which is only available on servers), you need to have permissions at least level 2 (just OP yourself/enable cheats).
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
 **My quest log isn't completing when my teammate finishes the quest, how do I enable this?**
