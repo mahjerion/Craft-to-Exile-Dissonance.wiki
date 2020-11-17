@@ -10,7 +10,7 @@ If you're lost on how to build your character, just experiment! Don't worry abou
 
 ***
 
-Craft to Exile [Dissonance] was intended for group play. Luckily, partying is implemented (albeit dodgy). Use '/slash party' and '/team' in conjunction to enable complete functionality of parties. Quests cannot be team-synced yet.
+Craft to Exile [Dissonance] was intended for group play. Luckily, partying is implemented (albeit dodgy). Use '/slash party' and '/team' in conjunction to enable complete functionality of parties. _Note: Quests cannot be team-synced yet._
 
 1. First of all you need to create a team with this command:
 /team add YourTeamName
