@@ -45,7 +45,7 @@ _Note: non-Mine & Slash equipment cannot be salvaged!_
 * 21-60: Neptunium Bow*
 * 58-75: Old Bow\***
 
-### Armours (Levels)
+### Armour (Levels)
 * 1-10: Leather
 * 1-30: Gold*
 * 11-20: Chainmail/Faraday
