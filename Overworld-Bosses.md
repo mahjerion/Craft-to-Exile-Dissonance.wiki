@@ -1,4 +1,4 @@
-## Dead Beard
+## Dead Beard (Level 1-30)
 Argh, a pirate's life is for me! Dead Beard is a zombie boss mob found rarely in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld).
 
 <p align="center">
@@ -13,7 +13,7 @@ Overworld Beach Biome
 * When Dead Beard reaches low health, he will attempt to commit seppuku by blowing himself up with TNT. If he dies from his own TNT blast, he will not drop anything.
 * Dead Beard has knockback resistance.
 
-## Immortal
+## Immortal (Level 1-30)
 This ghastly zombie seems to have life breathed into him via lightning... Frankenstein style!
 
 <p align="center">
