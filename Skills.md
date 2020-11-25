@@ -1,6 +1,8 @@
 <p align="center">
-<img width=35% height=35% src="https://i.imgur.com/vvYkDza.png">
+<img width=50% height=50% src="https://i.imgur.com/vvYkDza.png">
 </p>
+
+***
 
 In Craft to Exile [Dissonance], there are 6 different skill trees to choose from. You can access the skill menu through the **Mine and Slash** hub (press H).
 
