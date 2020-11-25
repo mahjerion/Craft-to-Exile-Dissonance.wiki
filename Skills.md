@@ -1,19 +1,25 @@
-![skills](https://i.imgur.com/vvYkDza.png)
+<p align="center">
+<img width=35% height=35% src="https://i.imgur.com/vvYkDza.png">
+</p>
 
 In Craft to Exile [Dissonance], there are 6 different skill trees to choose from. You can access the skill menu through the **Mine and Slash** hub (press H).
 
 Note: you get to choose from an additional skill tree at level 10. Be careful allocating your first point as you cannot take back the point. However, it is possible to craft reset potions later on.
 
-**Water**: Utility & Healing
-**Fire**: Damage
-**Thunder**: Damage & Utility
-**Nature**: Damage Over Time & Healing
-**Hunting**: Damage & Utility (Bow Specialization)
-**Divine**: Healing & Damage
+| Element | Specialization|
+| ---- | ---- |
+|Water | Utility & Healing
+|Fire | Damage
+|Thunder | Damage & Utility
+|Nature | Damage Over Time & Healing
+|Hunting | Damage & Utility (Bow Specialization)
+|Divine | Healing & Physical Damage
 
 Let's take a look at the water skill tree:
 
-![water](https://i.imgur.com/3BPt3UA.png)
+<p align="center">
+<img width=35% height=35% src="https://i.imgur.com/3BPt3UA.png">
+</p>
 
 The active skills are highlighted in yellow. Generally, the bottom-most skill in a 'chain' is the active skill, whilst the dependents (attached above) are synergies to the skills. You can equip skills by accessing the spellbar in the main hub (press H). Default keybinds have shift + 1...5 as the method of casting skills from your hotbar.
 
