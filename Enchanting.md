@@ -1,6 +1,6 @@
 Apotheosis brings to [Dissonance] an overhaul to the enchantment system. It will allow you to become much more powerful than previously imposed limitations would have ever allowed, as well as introduce exciting new enchantments that help you adventure and conquer the world.
 
-_Note: in [Dissonance] many vanilla and mod enchantments that have no function have been disabled. This includes but is not limited to: Sharpness, Protection, Smite, Bane of Illagers, etc._
+_Note: many vanilla and mod enchantments that have no function have been disabled. This includes but is not limited to: Sharpness, Protection, Smite, Bane of Illagers, etc._
 
 ***
 
