@@ -16,8 +16,8 @@
 **What is common ore and what do I do with it?!**
 > Click [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Ores).
 
-**Common ore doesn't seem to repair my gear, why?**
-> Common ore is _awful_ at repairing - it's super inefficient. Please use at least uncommon ore.
+**Common Ore doesn't seem to repair my gear, why?**
+> Common Ore is _awful_ at repairing - it's super inefficient. Please use at least Uncommon Ore.
 
 **How do I party in Craft to Exile [Dissonance]?**
 > Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason, you're probably trying to play LAN (it's enabled by ThutPerms which is only available on servers), you need to have permissions at least level 2 (just OP yourself/enable cheats).
@@ -30,7 +30,7 @@
 > This may happen. If it does and you can't find your corpse, then the only way to recover your stuff is to view your death history (default: 'U', you may need to rebind this key). This will let you restore your items. However, you must be in creative mode. Alternatively, you can have an admin use '/deathhistory'. If clicking on 'inventory' in the death history doesn't bring anything up, then your corpse actually didn't spawn and you've lost your items.
 
 **What is the drop rate of Wither Skeleton Skulls?**
-> 2.5%, but I've included wither skeleton tweaks which makes wither skeletons have a 100% chance of dropping skull fragments. Craft 9 fragments into a skull!
+> 2.5%, but I've included Wither Skeleton Tweaks which makes wither skeletons have a 100% chance of dropping Skull Fragments. Craft 9 fragments into a skull!
 
 **I can't access my Storage Drawer interface but I could before?**
 > Make sure that you have nothing in your offhand.
