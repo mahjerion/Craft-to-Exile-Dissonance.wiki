@@ -1,8 +1,8 @@
 Generally, the beginning of Craft to Exile [Dissonance] is very similar to vanilla Minecraft.
 1. Punch trees for wood.
-1. Craft a crafting table to complete the first quest and obtain some beginner equipment.
+1. Craft a Crafting Table to complete the first quest and obtain some beginner equipment.
 1. Establish a base.
-1. Follow the quest book!
+1. Follow the quest guide (default hotkey: 'P')!
 
 It is highly recommended that you use the in-game progression/quest log provided to you at the beginning of the game. In Craft to Exile [Dissonance], you are constantly on the move (with a base) in search of better loot and stronger mobs. You will progress from [dimension to dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Traversing-Dimensions) until you reach the 'end game'.
 
