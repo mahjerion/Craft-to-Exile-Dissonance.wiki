@@ -1,5 +1,6 @@
 Apotheosis brings to [Dissonance] an overhaul to the enchantment system. It will allow you to become much more powerful than previously imposed limitations would have ever allowed, as well as introduce exciting new enchantments that help you adventure and conquer the world.
 
+_Note: in [Dissonance] many vanilla and mod enchantments that have no function have been disabled. This includes but is not limited to: Sharpness, Protection, Smite, Bane of Illagers, etc._
 
 ***
 
@@ -43,8 +44,6 @@ The following new enchantments have been added:
 |Crescendo of Bolts | Your crossbows gain an additional shot per charge.  Extra shots use no ammo. |
 
 There have also been a couple changes to vanilla enchantments.  Sharpness is no longer exclusive with Bane of Arthropods, Smite, and Bane of Illagers.  Protection is no longer exclusive with Magic Protection, Fire Protection, and Blast Protection.  This means you can always benefit from the general purpose enchantment and still pick up a specialized enchantment.  To compensate for the high levels of protection, protection math has been scaled such that any protection points
-
-Note: in [Dissonance] many enchantments that have no function have been disabled. This includes but is not limited to: Sharpness, Protection, Smite, Bane of Illagers, etc.
 
 ### Bookshelves And More
 
