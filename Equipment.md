@@ -28,7 +28,9 @@ In Craft to Exile [Dissonance], there are three alternative types that gear can 
 ### Set Items
 Likely the first type of equipment you'll encounter, set gear will provide bonus stats when more than one piece of the same set is equipped at the same time.
 
-![tal rasha set](https://i.imgur.com/bx1hhxZ.png)
+<p align="center">
+<img width=20% height=20% src="https://i.imgur.com/bx1hhxZ.png">
+</p>
 
 ### Runewords
 Runewords are powerful but require 3 things:
@@ -37,9 +39,13 @@ Runewords are powerful but require 3 things:
 1. The correct runes (musn't be greater than the level of the gear).
 Using the runes on the gear at a modify station in the correct order will let you use the awakened runeword (also at the modify station) on that runed gear.
 
-![ancient's pledge](https://i.imgur.com/cMcgIZA.png)
+<p align="center">
+<img width=20% height=20% src="https://i.imgur.com/cMcgIZA.png">
+</p>
 
 ### Uniques
 Uniques are very powerful, and very rare. Stronger uniques are gated behind stronger dimensions, and in some cases, maps.
 
-![uniques](https://i.imgur.com/x3XI0ln.png)
+<p align="center">
+<img width=20% height=20% src="https://i.imgur.com/x3XI0ln.png">
+</p>
