@@ -1,4 +1,4 @@
-## Wither
+## Wither (Level 26)
 
 <p align="center">
 <img width=20% height=20% src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/aa/Wither.png/revision/latest/scale-to-width-down/250?cb=20191229161710">
@@ -10,7 +10,7 @@ The Wither must be summoned. The wither is spawned by placing 4 blocks of Soul S
 ### Combat
 Refer to the [Official wiki](https://minecraft.gamepedia.com/Wither).
 
-## Ender Dragon
+## Ender Dragon (Level 30)
 
 <p align="center">
 <img width=20% height=20% src="https://static.wikia.nocookie.net/minecraft/images/5/5a/Ender_Dragon.png/revision/latest?cb=20191024013821">
@@ -25,7 +25,7 @@ Refer to the [Official wiki](https://minecraft.gamepedia.com/Ender_Dragon).
 ### Milestones
 Upon killing the Ender Dragon, you will unlock some potentially useful content. The [mining dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) is not gated, but is introduced upon killing the Ender Dragon. Additionally, you will now be able to craft a 'map device' which will grant you access to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps). Congratulations!
 
-## Pharaoh
+## Pharaoh (Level 40)
 
 <p align="center">
 <img width=20% height=20% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/pharaoh.png">
@@ -37,7 +37,7 @@ The Pharaoh can be found in [Atum](https://github.com/mahjerion/Craft-to-Exile-D
 ### Combat
 WIP
 
-## Malachite Guard
+## Malachite Guard (Level 74)
 
 <p align="center">
 <img width=20% height=20% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/malachite_gurad.png">
