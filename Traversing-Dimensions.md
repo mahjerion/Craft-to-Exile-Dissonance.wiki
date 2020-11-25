@@ -24,7 +24,7 @@ Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/w
 
 Lv. 58-74 -  [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
 
-Lv. 30+   -  Maps
+Lv. 30+   -  [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
 
 ### Side Areas:
 
