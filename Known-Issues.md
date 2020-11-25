@@ -1,4 +1,4 @@
-* Optifine is not officially supported and may cause issues with Mine and Slash, but click on the guide [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Optifine) to get started.
+* OptiFine is not officially supported and may cause issues with Mine and Slash, but click on the guide [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/OptiFine) to get started.
 * Teleporting back from maps will sometimes cause you teleport very far from where you're supposed to (bring TP scrolls), or rarely, even crash your game.
 * JEI usage button has issues with displaying Arc Furnace recipes sometimes.
 * Linking a runeword in chat with shift+T will cause a crash.
