@@ -34,4 +34,4 @@ Suffix is after your name
 
 /team modify YourTeamName prefix/suffix ["",{"text":"YourPrefix/Suffix(Part 1)","color":"YourColour(Part 1)"},{"text":"YourPrefix/Suffix(Part 2)","color":"Your Colour(Part 2)"}]
 
-There are a few other things you can do as well, such as setting up a **MineColonies** base, or playing with cooking and **Immersive Engineering**. The associated quests for these are located in the 'Homestead' and 'Technology' chapters of the quest log.
+There are a few other things you can do as well, such as setting up a MineColonies base, or playing with cooking and Immersive Engineering. The associated quests for these are located in the 'Homestead' and 'Technology' chapters of the quest log.
