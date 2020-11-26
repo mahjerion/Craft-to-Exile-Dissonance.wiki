@@ -6,13 +6,13 @@ It's time to party! Dimensional Dungeons are instanced dungeons similar to [maps
 ## How To Get There
 Unlock access to Dimensional Dungeons once you've reached [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia).
 
-To access instanced dungeons, you will first need to craft a portal. The portal consists of 'gilded portal blocks', 'chiseled stone bricks', and a 'portal keystone'. The schematic can be viewed below.
+To access instanced dungeons, you will first need to craft a portal. The portal consists of Gilded Portal Blocks, Chiseled Stone Bricks, and a Portal Keystone. The schematic can be viewed below.
 
 <p align="center">
 <img width=50% height=50% src="https://raw.githubusercontent.com/AllenSeitz/DimDungeons/master/wiki/build_basic_1.png">
 </p>
 
-Secondly, you will need a 'blank portal key'. Activate this key in a stronghold by using it on the top of an End portal frame to give it a unique identifier. You can now insert this key into the 'portal keystone' to activate the dungeon, and voila!
+Secondly, you will need a Blank Portal Key. Activate this key in a stronghold by using it on the top of an End Portal Frame to give it a unique identifier. You can now insert this key into the Portal Keystone to activate the dungeon!
 
 ## Advanced Dimensional Dungeons
 Advanced dungeons are exactly what they sound like. Bigger layouts, tougher monsters, and improved loot!
