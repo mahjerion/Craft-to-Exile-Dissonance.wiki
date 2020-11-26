@@ -1,4 +1,6 @@
-![Stations](https://i.imgur.com/pz1WKOp.png)
+<p align="center">
+<img width=50% height=50% src="https://i.imgur.com/pz1WKOp.png">
+</p>
 
 Stations allow the player to interact with **Mine and Slash** equipment in a variety of ways.
 
@@ -22,7 +24,9 @@ The better the ore, the better the output!
 
 ## Equipment Modify Station
 
-![modify station](https://i.imgur.com/Iuc47TJ.png)
+<p align="center">
+<img width=35% height=35% src="https://i.imgur.com/Iuc47TJ.png">
+</p>
 
 This station allows you to modify equipment or maps with [currency](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Currency) or [runes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes).
 
