@@ -5,7 +5,7 @@
 </p>
 
 ### Spawn Location
-The Wither must be summoned. The wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 wither skeleton skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
+The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 Wither Skeleton Skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
 
 ### Combat
 Refer to the [Official wiki](https://minecraft.gamepedia.com/Wither).
@@ -23,7 +23,7 @@ You can find the Ender Dragon in [The End](https://github.com/mahjerion/Craft-to
 Refer to the [Official wiki](https://minecraft.gamepedia.com/Ender_Dragon).
 
 ### Milestones
-Upon killing the Ender Dragon, you will unlock some potentially useful content. The [mining dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) is not gated, but is introduced upon killing the Ender Dragon. Additionally, you will now be able to craft a 'map device' which will grant you access to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps). Congratulations!
+Upon killing the Ender Dragon, you will unlock some potentially useful content. The [mining dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) is not gated, but is introduced upon killing the Ender Dragon. Additionally, you will now be able to craft a Map Device which will grant you access to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps). Congratulations!
 
 ## Pharaoh (Level 40)
 
@@ -32,7 +32,7 @@ Upon killing the Ender Dragon, you will unlock some potentially useful content. 
 </p>
 
 ### Spawn Location
-The Pharaoh can be found in [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum) pyramids. You must activate the sarcophagus containing the Pharaoh by placing gold torches around it.
+The Pharaoh can be found in [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum) pyramids. You must activate the sarcophagus containing the Pharaoh by placing Gold Torches around it.
 
 ### Combat
 WIP
