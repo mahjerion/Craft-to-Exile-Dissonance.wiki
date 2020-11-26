@@ -1,4 +1,6 @@
-![Ores](https://i.imgur.com/BILLPh4.png)
+<p align="center">
+<img width=50% height=50% src="https://i.imgur.com/BILLPh4.png">
+</p>
 
 ***
 
