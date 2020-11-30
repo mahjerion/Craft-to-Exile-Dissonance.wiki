@@ -8,3 +8,4 @@
 * The Homecoming item from Atum will cause crashes (but is now unobtainable).
 * Redeeming command rewards on a full inventory will lose the item.
 * Tropicraft sifter causes crashes.
+* Shooting out a Storage Drawer from the Create Schematicannon will crash the game.
