@@ -4,6 +4,9 @@
 **Why does starting up the modpack immediately crash? Or, I can't seem to start the modpack after downloading it.**
 > If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Download the 'installer' for Forge. Make sure that it's the correct version (31.2.45) and to install the client to the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java or you've incorrectly set the PATH. Please install Java 8. If all else fails, try reinstalling the pack!
 
+**Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
+> This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version!
+
 **Why can't I read the tasks in my quest log?**
 > Known issue with FTB Quests at the moment. Just pin your quests to see the task.
 
