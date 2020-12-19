@@ -2,7 +2,7 @@
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on Twitch then reinstall the pack and try again.
 
 **Why does starting up the modpack immediately crash? Or, I can't seem to start the modpack after downloading it.**
-> If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Download the 'installer' for Forge. Make sure that it's the correct version (31.2.45) and to install the client to the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java or you've incorrectly set the PATH. Please install Java 8. If all else fails, try reinstalling the pack!
+> If you're using the Twitch launcher, chances are you need to reinstall [Forge.](http://files.minecraftforge.net/) Download the 'installer' for Forge. Make sure that it's the correct version (31.2.47) and to install the client to the correct location (default: C:\Users\your name\Twitch\Minecraft\Install\). If double clicking the .jar isn't doing anything, then you likely don't have Java or you've incorrectly set the PATH. Please install Java 8. If all else fails, try reinstalling the pack, or using GDLauncher.
 
 **Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
 > This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version!
