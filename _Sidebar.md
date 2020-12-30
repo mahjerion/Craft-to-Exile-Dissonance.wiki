@@ -2,6 +2,7 @@
 
 ### Installation & Support
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation)
+* [Server Setup](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Server-Setup)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/FAQ-Tech-Support)
 * [OptiFine](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/OptiFine)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Known-Issues)
