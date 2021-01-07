@@ -20,11 +20,11 @@ Note: you get to choose from an additional skill tree at level 10. Be careful al
 Let's take a look at the water skill tree:
 
 <p align="center">
-<img width=35% height=35% src="https://i.imgur.com/3BPt3UA.png">
+<img width=35% height=35% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/Skill%20Tree.png">
 </p>
 
 The active skills are highlighted in yellow. Generally, the bottom-most skill in a 'chain' is the active skill, whilst the dependents (attached above) are synergies to the skills. You can equip skills by accessing the spellbar in the main hub (press H). Default keybinds have shift + 1...5 as the method of casting skills from your hotbar.
 
-You'll also notice on the bottom left (highlighted in green) there is a 'skill mastery level'. This is represents your proficiency in the skill. You will notice that some skills require a minimum mastery before you can unlock it. For example, the first active skill on the bottom right, frost ball, requires a mastery of at least level 1 before you can learn it. Leveling your mastery will increase your stats as well, but is capped by your current level. Thus, it is pointless to dump all of your points into the mastery first before getting any other skills.
+You'll also notice on the bottom left (highlighted in green) there is a 'skill mastery level'. This is represents your proficiency in the skill. You will notice that some skills require a minimum mastery before you can unlock it. For example, the first active skill on the bottom right, frost ball, requires a mastery of at least level 1 before you can learn it. **Leveling your mastery will increase your stats as well, but is capped by your half of your current level**. Thus, it is pointless to dump all of your points into the mastery first before getting any other skills.
 
 The bottom row, highlighted in red, consists of passive abilities/buffs that can be applied (usually by the active skills). For example, later on, frost ball is able to consume shiver stacks to deal more damage, and it is possible to level up the effectiveness of shiver by allocating skill points to it.
