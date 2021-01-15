@@ -1,6 +1,6 @@
 _Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
 
-### I highly recommend the pasting the following arguments into your launcher:
+### I highly recommend the pasting the following arguments into your launcher, after the default args that come with your launcher, if any (make sure there are spaces between each argument):
 > -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 ## Installing with GDLauncher
