@@ -7,7 +7,7 @@ The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take
 </p>
 
 ### Spawn Location
-The Amalgalich must be summoned. Create an altar in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld). It's made of 5 obsidian pillars in which the 4 outside pillars are 4 blocks tall and topped with a Diamond Block. The middle pillar is 5 blocks tall with an Undead Soulcube in the center (see below). Be careful where you summon this, as it spawns an arena that destroys the area (don't summon this by your base).
+The Amalgalich must be summoned. Create an altar in the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether). It's made of 5 obsidian pillars in which the 4 outside pillars are 4 blocks tall and topped with a Diamond Block. The middle pillar is 5 blocks tall with an Undead Soulcube in the center (see below). Be careful where you summon this, as it spawns an arena that destroys the area (don't summon this by your base).
 
 <p align="center">
 <img width="200" height="200" src="https://i.imgur.com/xpai6va.png">
@@ -26,13 +26,13 @@ The Amalgalich is a massive undead that will constantly bombard targets with gia
 ## Asmodeus (Level 1-100)
 
 ### Spawn Location
-Asmodeus must be summoned.
+Asmodeus must be summoned. Create an altar in the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether).
 
 ### Combat
 
 ## Rahovart (Level 1-100)
 
 ### Spawn Location
-Rahovart must be summoned.
+Rahovart must be summoned. Create an altar in the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether).
 
 ### Combat
