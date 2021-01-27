@@ -5,4 +5,4 @@ OptiFine is **not** officially supported by Craft to Exile [Dissonance]. However
 Use [Optiforge-MC1.15.2-0.1.32](https://www.curseforge.com/minecraft/mc-mods/optiforge/files/3123819) with OptiFine 1.15.2 HD U G1 pre30 or you can also try Optifine 1.15.2 HD U G6.
 
 ## With Shaders
-Use OptiFine 1.15.2 HD G2 pre18 or pre23 or you can also try Optifine 1.15.2 HD U G6.. You do not need OptiForge.
+Use OptiFine 1.15.2 HD G2 pre18 or pre23 or you can also try Optifine 1.15.2 HD U G6. You do not need OptiForge.
