@@ -19,8 +19,8 @@ Brief explanation of different defense options: magic shield acts as an addition
 | Weapon | Staff | Not suited for close combat, the staff uses mana to augment it's melee attacks. |
 | Weapon | Crossbow | A ranged weapon that is energy efficient. |
 | Weapon | Bow | The bow requires a lot of energy to be used, but is very powerful. |
-| Offhand | Shield | The shield can be right clicked (held) to reduce damage taken (no audible sound). |
-| Offhand | Torch | Don't mistake these for vanilla torches, they can be right clicked (held) to restore energy and mana at a cost. |
+| Off-hand | Shield | The shield can be right clicked (held) to reduce damage taken. |
+| Off-hand | Torch | Don't mistake these for vanilla torches. These provide stats when held in the off-hand |
 
 ## Special Types
 In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
