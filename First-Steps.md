@@ -22,3 +22,4 @@ Craft to Exile [Dissonance] was intended for group play. Luckily, partying is im
 **/slash party invite \<player\>**
 1. For your friend to join your party, they need to use:
 **/slash party join \<player\>**
+1. You will need to recreate your party every time you all relog.
