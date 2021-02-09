@@ -26,7 +26,7 @@
 > Common Ore is _awful_ at repairing - it's super inefficient. You can actually use vanilla ingots, or higher tier ores.
 
 **How do I party in Craft to Exile [Dissonance]?**
-> Use '/slash party' _and_ '/team' to enable full party functionality (it's split between the two). If you can't use '/team' for some reason, you're probably trying to play LAN (it's enabled by ThutPerms which is only available on servers), you need to have permissions at least level 2 (just OP yourself/enable cheats).
+> Use '/slash party'!
 > Example: '/slash party create', then have other players use '/slash party join YOURNAME'
 
 **Is there a way to give experience or levels?**
