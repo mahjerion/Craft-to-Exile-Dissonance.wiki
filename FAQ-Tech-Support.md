@@ -26,8 +26,7 @@
 > Common Ore is _awful_ at repairing - it's super inefficient. You can actually use vanilla ingots, or higher tier ores.
 
 **How do I party in Craft to Exile [Dissonance]?**
-> Use '/slash party'!
-> Example: '/slash party create', then have other players use '/slash party join YOURNAME'
+> '/slash party create', '/slash party invite <player>', then have other players use '/slash party join <player>'
 
 **Is there a way to give experience or levels?**
 > To give experience, use '/slash give exp <name> <value>'. To set a player's level, use '/slash set level <name> <level>'.
