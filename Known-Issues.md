@@ -10,3 +10,4 @@
 * Shooting out a Storage Drawer from the Create Schematicannon will crash the game.
 * Bucketing a jellyfish from Upgrade Aquatic will crash the game.
 * Memory usage can be high on servers - restart and back up your server often.
+* Lightning Totem and Mummies seem to crash servers.
