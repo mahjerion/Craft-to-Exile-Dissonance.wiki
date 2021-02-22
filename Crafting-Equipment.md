@@ -78,6 +78,7 @@ _Note: non-Mine & Slash equipment cannot be salvaged!_
 ### Shields (Levels)
 * 1-10: Shield
 * 11-20: Honey Crystal Shield*
+* 21-30: Inferno Shield*
 * 21-60: Heavy Plated Shield
 * 31-35: Stoneguard Shield
 * 51-60: Rockshroom Shield
