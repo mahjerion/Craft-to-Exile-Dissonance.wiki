@@ -13,14 +13,14 @@ Brief explanation of different defense options: magic shield acts as an addition
 | Armour | Cloth | Typically for spell casters, these armours grant bonuses to magic shield. |
 | Armour | Leather | Defensive yet nimble, these armours grant bonuses to dodge. |
 | Armour | Plate | Heavy and sturdy, these armours grant bonuses to health and armour. |
-| Weapon | Sword | The sword is easy to use and provides a standard amount of damage. |
-| Weapon | Axe | The axe is slower and requires more energy, but does twice as much damage. |
+| Weapon | Sword | The sword is easy to use, provides a standard amount of damage, and provides life stealing properties. |
+| Weapon | Axe | The axe is slower and requires more energy, but tends to be more critical hit oriented. |
 | Weapon | Hammer | The hammer is heavy but hits with an area of effect. |
-| Weapon | Staff | Not suited for close combat, the staff uses mana to augment it's melee attacks. |
-| Weapon | Crossbow | A ranged weapon that is energy efficient. |
+| Weapon | Staff | Not suited for close combat, the staff provides bonuses to spell power and/or healing. |
+| Weapon | Crossbow | A ranged weapon that is energy efficient, but is outclassed by the bow in terms of raw damage. |
 | Weapon | Bow | The bow requires a lot of energy to be used, but is very powerful. |
 | Off-hand | Shield | The shield can be right clicked (held) to reduce damage taken. |
-| Off-hand | Torch | Don't mistake these for vanilla torches. These provide stats when held in the off-hand |
+| Off-hand | Torch | Don't mistake these for vanilla torches. These provide stats when held in the off-hand. |
 
 ## Special Types
 In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
