@@ -10,5 +10,4 @@
 * Bucketing a jellyfish from Upgrade Aquatic will crash the game.
 * Memory usage can be high on servers - restart and back up your server often.
 * Currently, Create Mechanical Saw's can crash dedicated servers.
-* switch back your staff will be constantly trying to charge and summon once it has enough focus, again and again, spending focus but not summoning anything
 * When summoning, if you charge your summoning staff and switch to another weapon, then switch *back*, the staff will continue to charge and expend focus while not summoning anything.
