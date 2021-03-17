@@ -2,7 +2,7 @@ In Craft to Exile [Dissonance], it is possible to craft your equipment until end
 > Crafting a Gold Sword at level 9 will result in a level 9 Gold Sword since it can scale from 1-30. But crafting a Stone Sword at level 9 will result in a level 8 sword since the max level for Stone Swords is 8.
 To see what kind of equipment is available in Craft to Exile, click [here](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Equipment).
 
-_Note: non-Mine & Slash equipment cannot be salvaged!_
+_Note: wooden and stone equipment cannot be salvaged!_
 
 ***
 
