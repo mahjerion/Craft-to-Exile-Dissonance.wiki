@@ -4,8 +4,11 @@
 **Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
 > This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version! Also, you can try reinstalling the modpack. You may also need to ensure that the mods themselves have all been downloaded properly. Curseforge App and even GDLauncher have been known to install the modpack incorrectly, often not updating mods or outright not installing them. You may need to reinstall the modpack, or try another launcher.
 
+**My spell points and/or talent points are all messed up. How do I fix this?**
+> First, try using spell and talent reset potions. If you notice you're getting more points than expected, it is a problem with the update. Copy the files from config/copy/serverconfig into your world save's serverconfig folder to manually update these files.
+
 **Why can't I break spawners? Or, why does it take so long to break spawners?**
-> Spawners were made unbreakable in 2.8.6, but the change was reverted in 2.8.7. They are no long unbreakable, but have obsidian toughness. This has a few purposes: to encourage leaving spawners for other players (you can disable them with torches), and to make dungeoneering harder. I had to make them harder to break rather than unbreakable because some events require you to break spawners (such as the MineColonies pirate invasion).
+> Spawners were made unbreakable in 2.8.6, but the change was reverted in 2.8.7. They are no long unbreakable, but have increased toughness. This has a few purposes: to encourage leaving spawners for other players (you can disable them with torches), and to make dungeoneering harder. I had to make them harder to break rather than unbreakable because some events require you to break spawners (such as the MineColonies pirate invasion).
 
 **I can't seem to allocate and spell/talent points. Why?**
 > First, make sure you've used a reset potion for the respective tree. Then, if you still can't, that means the version of Mine and Slash on the server and the client are not the same.
