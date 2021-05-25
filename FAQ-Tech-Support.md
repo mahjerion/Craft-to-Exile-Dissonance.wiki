@@ -1,6 +1,9 @@
 **The modpack isn't installing properly, it's missing mod(s) when using the CurseForge App.**
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on CurseForge then reinstall the pack and try again.
 
+**Why does my game stutter? I've already allocated lots of RAM!**
+> Check [this page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) and add the custom Java arguments. They will reduce and in almost all cases, get rid of the stuttering. Also, be wary of adding too much RAM. Because of how Java's garbage collector works, adding more RAM can actually inhibit your performance.
+
 **Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
 > This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version! Also, you can try reinstalling the modpack. You may also need to ensure that the mods themselves have all been downloaded properly. Curseforge App and even GDLauncher have been known to install the modpack incorrectly, often not updating mods or outright not installing them. You may need to reinstall the modpack, or try another launcher.
 
