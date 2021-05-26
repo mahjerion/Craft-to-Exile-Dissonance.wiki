@@ -25,7 +25,7 @@
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Summoning)
 
 ### Dimensions
-* [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld)
+* [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror)
 * [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
 * [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether)
 * [The End](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-End)
