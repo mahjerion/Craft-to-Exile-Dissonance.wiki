@@ -9,3 +9,6 @@ Mobs in the Overworld will spawn between levels 1 and 30, depending on your dist
 
 Between exploring dungeons, making machines with Create, mining for ores, and completing bounties at Bountiful boards, there is a lot to do in the Overworld before moving onto other dimensions such as [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) and the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether)!
 
+## The Overworld Mirror and How To Get There
+The Overworld Mirror is a replica dimension of the Overworld. This dimension was added to help newer players on populated servers find dungeons. The only difference with this dimension is that **colonies are unable to be started here**.
+
