@@ -4,7 +4,7 @@ Craft to Exile follows a progression system that can be followed using the quest
 
 ### Main Areas:
 
-Lv. 1-30  -  [Overworld](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld)
+Lv. 1-30  -  [Overworld/Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld)
 
 Lv. 14-18 -  [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
 
