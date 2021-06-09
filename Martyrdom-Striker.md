@@ -4,7 +4,7 @@ This build revolves around a spell called Martyrdom, which scales in damage base
 
 ### From Level 1-10 (Pre-Martyrdom)
 
-Put one point into Purifying Fires to help with damage. You can weave the spell in between your basic attacks. Levels 1-10 shouldn't be too difficult, it's highly suggested you follow the quest book (Hotkey: P)! You'll even get to level 20 easily just from following the Prelude quests.
+Put one point into Purifying Fires to help with damage. You can weave the spell in between your basic attacks. Levels 1-10 shouldn't be too difficult, you can reach level 15-20 with ease just by following the Prelude (Overworld Chapter) in the quest book (Hotkey: P).
 
 ### Primary Damage Source
 
@@ -21,9 +21,10 @@ Put one point into Purifying Fires to help with damage. You can weave the spell 
 * Primary: Divine
 * Secondary: Nature (Tank) or Ocean (Support)
 
-Obviously, you want to specialize in Divine for Martyrdom. You'll want to max Martyrdom, Anger/Enrage, and Bravery first. The rest is up to you - you can choose to grab Defend for extra Armor, or grab some heal spells. It's better to max Anger/Enrage before Bravery because the armor reduction will help out with Martyrdom damage much more than the Health boost from Bravery.
+Obviously, you want to specialize in Divine for Martyrdom. Start with a single point in Purifying Fires to help with leveling from 1-10. After, you'll want to save points to max Martyrdom ASAP, followed by a single point into Anger. Then max Enrage, Anger, then Bravery. The rest is up to you - you can choose to grab Defend for extra Armor, or grab some heal spells. It's better to max Anger/Enrage before Bravery because the armor reduction will help out with Martyrdom damage much more than the Health boost from Bravery.
 
-### Level 20 Divine Tree
+### Level 31 Divine Tree
+![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
 
 ## Talent Tree
 
@@ -33,6 +34,12 @@ Obviously, you want to specialize in Divine for Martyrdom. You'll want to max Ma
 * Vampire is dependent on your second tree. I would take it if you go Nature, just because Nature's Balm applies a regen that is _not_ affected by the -1000% Health Regen Multi, but Ocean's Nourishment buff _is_ (so I wouldn't take it with Ocean as a second tree).
 * I actually _don't_ like grabbing Overflowing Vitality except for the Ender Dragon fight. The reason for this is because Overflowing Vitality has a whopping -20% Multi on Health. But realistically, it's probably still good as you can weave basic attacks between Martyrdom casts. It's up to you!
 * Other possible nodes: Stout Defender, Steady Hand, Power Overwhelming.
+
+### Level 40 Talent Tree
+![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2040.png)
+
+### Level 80 Talent Tree
+![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2080.png)
 
 ## Gear
 
