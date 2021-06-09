@@ -1,0 +1,44 @@
+## Table of Contents
+1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#primer)
+1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#masteries)
+1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#talent-tree)
+1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#equipment)
+1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#what-to-do-after)
+
+## Primer
+
+This build revolves around the Mana Battery talent, which converts a percentage of damage taken into damage against Mana. Innately, Storm and Ocean have synergies with Mana - Ocean can apply Cold Essence stacks which give us Mana Regen, and both trees have spells that scale off of Mana. However, access to Storm's spell, Battery Fusillade, is only available at level 40, earliest, which makes this unfeasible for a starter build. As such, this build relies on Chilling Field and Lightning Totems for AOE damage, and Lightning Spear for single target damage. The Static effect applied by Lightning Totems synergizes well with Lightning Spear and can carry you from level 1-50!
+
+### From Level 1-10 (Pre-Static)
+
+Put one point into Lightning Spear. Save your points and unlock Lightning Totem _and_ Chilling Field at level 10. At level 15 you will be able to put points into Totem Static, Static (effect), and Spear Lightning. This is when the build starts to take off. Levels 1-10 shouldn't be too difficult, you can reach level 15-20 with ease just by following the Prelude (Overworld Chapter) in the quest book (Hotkey: P).
+
+### Primary Damage Source
+
+* Early: Lightning Totem + Chilling Field, and Lightning Spear
+* Late: (Early) + Battery Fusillade + Storm Spells
+
+### Defensive Mechanism
+
+* Mana Battery (reduces damage by expending mana)
+* Health _or_ Magic Shield
+
+## Masteries
+
+* Primary: Storm
+* Secondary: Ocean
+
+### Level 30 Storm + Ocean Trees
+![30 mastery](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2030.png)
+
+## Talent Tree
+
+### Level 40 Talent Tree
+![40 talent](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2040.png)
+
+### Level 80 Talent Tree
+![80 talent](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2080.png)
+
+## Equipment
+
+## What To Do After
