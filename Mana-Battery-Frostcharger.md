@@ -55,6 +55,7 @@ Once you reach about level 55, you will be able to unlock Battery Fusillade + Ov
 * Early on, you'll want to find equipment with lots of Health or Magic Shield. Survivability is key in the early stages since you shouldn't have too much trouble with Chilling Field + Lightning Totem doing damage.
 * Eventually you'll want equipment with lots of Mana and Spell Damage. You can also find Lightning Spell Damage and Frost Spell Damage.
 * If you can find good item bases, Radiance [Ita + Mos + Rah] and Static [Cen, Ano, Goh] are decent [Runewords](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes).
+* Later on, good uniques to keep an eye out for are: Stone of Jordan Ring (provides a large boost to Mana, Spell Damage, and + All Skills), Lidless Wall Torch (provides CDR, and + All Skills). You could also try to find the Tal Rasha's Wrappings set which would synergize well with this build, while also providing some Magic Find.
 
 ## What To Do After
 
