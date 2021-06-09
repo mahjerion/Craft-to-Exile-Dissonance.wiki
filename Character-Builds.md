@@ -15,9 +15,12 @@ In each of the build guides you'll find the following:
 ## Starter Builds
 
 ### Melee DPS
+
 [Mahj's Martyrdom Striker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker) - this bruiser-style melee build scales off of HP and is a great way to start the game without worrying about defenses. The main skill of the build is Martyrdom, and the secondary tree is up to you.
 
 ### Spellcaster DPS
+
+[Mahj's Mana Battery Frostcharger](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger) - this build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
 
 ### Ranger DPS
 
