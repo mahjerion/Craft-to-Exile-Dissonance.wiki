@@ -2,7 +2,7 @@
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#primer)
 1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#masteries)
 1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#talent-tree)
-1. [Gear](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#gear)
+1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#equipment)
 
 ## Primer
 
@@ -47,7 +47,7 @@ Obviously, you want to specialize in Divine for Martyrdom. Start with a single p
 ### Level 80 Talent Tree
 ![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2080.png)
 
-## Gear
+## Equipment
 
 * Try to craft an _Arachnon Hammer_ early on. It'll be helpful with mining, but more importantly, the guaranteed unique will provide a huge boost to Health **and** all Divine spells (including Martyrdom)!.
 * Some other notable early-game uniques that help with this build: Stormclash and Shaftstop. They both provide huge bonuses to Health, and Stormclash even provides bonuses to all Divine Spells.
