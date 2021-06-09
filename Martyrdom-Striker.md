@@ -1,8 +1,8 @@
 ## Table of Contents
-1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#primer)
-1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#masteries)
-1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#talent_tree)
-1. [Gear](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#gear)
+1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/#primer)
+1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/#masteries)
+1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/#talent_tree)
+1. [Gear](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/#gear)
 
 ## Primer
 
