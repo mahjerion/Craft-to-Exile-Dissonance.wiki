@@ -11,7 +11,7 @@ This build revolves around the Mana Battery talent, which converts a percentage 
 
 ### From Level 1-10 (Pre-Static)
 
-Put one point into Lightning Spear. Save your points and unlock Lightning Totem _and_ Chilling Field at level 10. At level 15 you will be able to put points into Totem Static, Static (effect), and Spear Lightning. This is when the build starts to take off. Levels 1-10 shouldn't be too difficult, you can reach level 15-20 with ease just by following the Prelude (Overworld Chapter) in the quest book (Hotkey: P).
+Put one point into Lightning Spear and save your points until level 10. Levels 1-10 shouldn't be too difficult, you can reach level 15-20 with ease just by following the Prelude (Overworld Chapter) in the quest book (Hotkey: P).
 
 ### Primary Damage Source
 
@@ -28,10 +28,21 @@ Put one point into Lightning Spear. Save your points and unlock Lightning Totem 
 * Primary: Storm
 * Secondary: Ocean
 
+Save your points and unlock Lightning Totem _and_ Chilling Field at level 10. At level 15 you will be able to put points into Totem Static, Static (effect), and Spear Lightning. This is when the build starts to take off. Slow enemies with Chilling Field, apply Static using Lightning Totem, and finish off stragglers with Lightning Spear + Spear Lightning. Eventually unlock Power Surge. We don't want Critical Surge because we're using the Power Overwhelming Talent Tree node.
+
+Once you reach about level 55, you will be able to unlock Battery Fusillade + Overcharge. This spell will usually melt small groups of enemies and is fantastic for maps.
+
 ### Level 30 Storm + Ocean Trees
 ![30 mastery](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2030.png)
 
 ## Talent Tree
+
+* Starting at the top is a no-brainer since we're going Mana Battery early.
+* Start by grabbing the Spell Damage clusters, Power Overwhelming, and Magical Life near the start on the left side, then slowly move towards Mana Battery, grabbing Mana nodes along the way.
+* We take Magical Life because chances are we'll be wearing cloth armor which provides Magic Shield. This will make gearing a little easier and beef up our Health pool at the same time.
+* Don't skimp out on Health nodes, as Mana Battery doesn't prevent all damage from going through.
+* Eventually, you will want to get Spell Lifesteal to upkeep your health pool.
+* Other possible nodes: Arcane Devotion + Harmony if you're going Magic Shield.
 
 ### Level 40 Talent Tree
 ![40 talent](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2040.png)
@@ -41,4 +52,10 @@ Put one point into Lightning Spear. Save your points and unlock Lightning Totem 
 
 ## Equipment
 
+* Early on, you'll want to find equipment with lots of Health or Magic Shield. Survivability is key in the early stages since you shouldn't have too much trouble with Chilling Field + Lightning Totem doing damage.
+* Eventually you'll want equipment with lots of Mana and Spell Damage. You can also find Lightning Spell Damage and Frost Spell Damage.
+* If you can find good item bases, Radiance [Ita + Mos + Rah] and Static [Cen, Ano, Goh] are decent [Runewords](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes).
+
 ## What To Do After
+
+To be honest, Battery Fusillade is a pretty powerful end-game spell already. And this build provides plenty of defenses for mapping. You could opt to go for Magic Shield at this point to have a more eHP, and/or start building towards crit.
