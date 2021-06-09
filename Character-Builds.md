@@ -3,7 +3,13 @@
 * Starting at level 10, you gain access to a second Mastery tree. You can only choose two!
 * Keep your total Mastery level equal to your level. Putting points into Mastery provides raw stats such as Mana, Health, Regeneration, etc. By putting one point into the Mastery tree per level, you'll be left with one point per level to spend on spells.
 
-If you're first starting out, I recommend checking out the [Starter Builds](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Character-Builds#starter-builds). Next to the author and the build name, you'll find a short description of the build. In each of the build guides you'll find a rough outline of how to build your character, the primary offensive skill(s), and the defensive mechanism of the build.
+If you're first starting out, I recommend checking out the [Starter Builds](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Character-Builds#starter-builds). Next to the author and the build name, you'll find a short description of the build.
+
+In each of the build guides you'll find the following:
+1. A **Primer** - showcasing the build and outlining the primary damage source and the defensive mechanism of the build.
+1. **Masteries** Guide - showing you what spells to prioritize and which secondary tree to get.
+1. **Talent Tree** Guide - giving you a rough outline of paths to take and which Gamechanger nodes are key to the build.
+1. **Equipment** Guide - Not necessarily the exact gears to wear, but the types of stats to look out for, and possibly key uniques to making the build work.
 
 ## Starter Builds
 
