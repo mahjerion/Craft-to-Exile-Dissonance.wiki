@@ -53,6 +53,7 @@ Obviously, you want to specialize in Divine for Martyrdom. Start with a single p
 * Try to craft an _Arachnon Hammer_ early on. It'll be helpful with mining, but more importantly, the guaranteed unique will provide a huge boost to Health **and** all Divine spells (including Martyrdom)!
 * Some other notable early-game uniques that help with this build: Stormclash and Shaftstop. They both provide huge bonuses to Health, and Stormclash even provides bonuses to all Divine Spells.
 * Generally, you want your other pieces to provide large bonuses to Health.
+* If you can find a good item base, Bloom [Ano + Goh] is a great [Runeword](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes) that provides plenty of Health.
 * Be wary not to get too many physical attack damage modifiers as Martyrdom is **technically** a physical **spell**. You would want modifiers to all physical damage. Similarly, you'd want Spell Lifesteal and not Lifesteal to gain health from Martyrdom.
 
 ## What To Do After
