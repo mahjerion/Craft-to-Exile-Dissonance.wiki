@@ -1,3 +1,9 @@
+## Table of Contents
+1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#primer)
+1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#masteries)
+1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#talent_tree)
+1. [Gear](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker/_edit#gear)
+
 ## Primer
 
 This build revolves around a spell called Martyrdom, which scales in damage based on your total Health pool. See where this is going? This build will easily bring you from level 10 to level 60! It can easily beat dimensions up to late game, and you won't have too much trouble with the spell-immune Ender Dragon since putting a point into Overflowing Vitality will make the fight a breeze.
