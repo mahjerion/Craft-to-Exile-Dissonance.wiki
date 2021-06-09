@@ -3,6 +3,7 @@
 1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#masteries)
 1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#talent-tree)
 1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#equipment)
+1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#what-to-do-after)
 
 ## Primer
 
@@ -53,3 +54,7 @@ Obviously, you want to specialize in Divine for Martyrdom. Start with a single p
 * Some other notable early-game uniques that help with this build: Stormclash and Shaftstop. They both provide huge bonuses to Health, and Stormclash even provides bonuses to all Divine Spells.
 * Generally, you want your other pieces to provide large bonuses to Health.
 * Be wary not to get too many physical attack damage modifiers as Martyrdom is **technically** a physical **spell**. You would want modifiers to all physical damage. Similarly, you'd want Spell Lifesteal and not Lifesteal to gain health from Martyrdom.
+
+## What To Do After
+
+It's up to you really, you can choose to completely respec. as this build is relatively low budget. If you're enjoying the melee playstyle, you could transition into an Overflowing Vitality build and utilize Whirlwind, or transition into a Retribution build. If you're looking for something new, check out the [builds page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Character-Builds)!
