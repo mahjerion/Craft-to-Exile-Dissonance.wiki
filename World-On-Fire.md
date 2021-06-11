@@ -37,6 +37,7 @@ Put one point into Fireball and a few into Flame Blitz. These spells scale with 
 1. Fireball: basic spam spell, 1 or 2 points are enough since this spell scales off your Mastery level.
 1. Flame Blitz: a low cooldown spammable AOE that scales off your weapon damage. Good at keeping enemies at bay.
 1. Burn: a _required_ passive as the DoT reduces resists and also deals damage.
+1. Spell Blade: this active buff lasts 15 seconds and provides 50% physical damage gained as fire damage, and an additional 50% Fire Infusion. Combine this with Flame Blitz and watch the mobs burrrrn. Also, the synergy Flame Blade further enhances this ability by giving your attacks a small AOE!
 1. Fire Bombs: just 1 "value" point is enough. Helps you to keep mobs away for a bit while retreating. It deals moderate damage, so you can weave them in between other spells to increase your overall DPS.
 1. Magma Flower: Poor man’s World on fire. Spawns a flower at the location you throw the “seed”, and it constantly deals fire damage around it at a certain rate. Really good AOE DPS spell - combine them with your Fire Bombs and Flame blitz and see a whole bunch of mobs just get incinerated. Plus, its second upgrade allows you to heal off it (synergises with Harmony to help you recover your Magic Shields in a pinch)!
 1. Volcano: Not satisfied with the damage output from the other spells? Add more AOE Burn! Although it has a higher cooldown and a 3 second cast time, it's an absolute beast of a spell with also scales off of your attack damage. The perfect time to cast this is always after a Magma Flower and Flame Blitz while the mobs are staggered. By the time your cast is done, you can cast Fire Bombs and a second set of Flame Blitz, all while casting Fire Balls in between.
@@ -45,17 +46,19 @@ Put one point into Fireball and a few into Flame Blitz. These spells scale with 
 Mobs Rarely have a chance to catch up to you, so unless you are extremely ill-positioned or it's one of those stupid Champions Strays (I'm warning you, they have aim-bot), you are pretty much safe from everything else. I didn't include meteor in this build because I had a very hard time landing meteors properly in between spell casts, so I skipped it.
 
 ### Level ~45 Fire Tree
+![spells](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/world%20on%20fire%2045%20spells.png)
 
 ## Talent Tree
 
 * Grab all the Spell Damage and Fire Damage clusters early-on.
+* Power Overwhelming for a large damage boost.
 * You want to prioritize getting Mana Battery, then Harmony once you have sufficient Magic Shield.
 * If you can find a good Elemental Damage staff, then Staff Damage and Staff Elemental Damage nodes are really good since they scale with Flame Blitz.
-* Grab some Cooldown nodes too!
 * Optionally, you can get Magical Life instead of Harmony. User-preference.
-* Not shown here, but you could also grab Power Overwhelming for a large damage boost.
+* Other notable picks: 25% physical damage gained as fire damage and bonus elemental damage benefit Flame Blitz greatly. Cooldown nodes are also optional but recommended.
 
 ### Level ~45 Talent Tree
+![talent](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/world%20on%20fire%2045.png)
 
 ## Equipment
 
