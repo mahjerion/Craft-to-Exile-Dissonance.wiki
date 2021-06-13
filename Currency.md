@@ -1,6 +1,6 @@
 Currencies in Craft to Exile [Dissonance] are used to augment your weapons and armor inside the [equipment modify station](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Stations). Prefixes and suffixes can be added as well as new stats and sets. Some currencies even allow you to change the rarity of an item or increase its level.
 
-Using these currencies comes at a cost though, as every currency will increase the instability of the equipment it is used on. Instability increases the chance your equipment will be destroyed when used in the equipment modify station. When destroyed, a loud explosion will be heard and a piece of gunpowder will left in the output slot of the modify station, so be careful!
+Using these currencies comes at a cost though, as every currency will increase the instability of the equipment it is used on. More on instability below! 
 
 Currencies will also drop from mobs, with the level and rarity of the mob determining the rarity of the currency dropped. They can also be crafted, or dropped from currency boxes obtained through quests. These can be either epic or legendary rarity, though both can drop all currencies at different rates. Small boxes drop 6 items, medium boxes drop 8 items, and large boxes drop 10 items.
 
@@ -8,9 +8,9 @@ All currencies can also be turned into ore by putting them through the [equipmen
 
 ### Instability
 
-Instability is a mechanic that makes it harder for players to roll perfect gear. Essentially, the higher an item's instability is, the more likely it is for the item to break upon the next modification. Instability does not apply to actual usage of the item, just crafting. For example, having 1500/3000 instability would mean a 50% chance of the item breaking upon using the next currency orb on it.
+Instability is a mechanic that makes it harder for players to roll perfect gear. Essentially, the higher an item's instability is, the more likely it is for the item to break upon the next modification. Instability does not apply to actual usage of the item, just currency crafting. For example, having 1500/3000 instability would mean a 50% chance of the item breaking upon using the next currency orb on it. When destroyed, a loud explosion will be heard and a piece of gunpowder will left in the output slot of the modify station, so be careful!
 
-In Craft to Exile [Dissonance], the max instability is 3000. Each currency will add a set amount of instability.
+In Craft to Exile [Dissonance], the max instability is 3000, and each currency will add a set amount of instability.
 
 ***
 
