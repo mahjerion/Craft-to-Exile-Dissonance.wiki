@@ -6,6 +6,12 @@ Currencies will also drop from mobs, with the level and rarity of the mob determ
 
 All currencies can also be turned into ore by putting them through the [equipment salvage station](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Stations).
 
+### Instability
+
+Instability is a mechanic that makes it harder for players to roll perfect gear. Essentially, the higher an item's instability is, the more likely it is for the item to break upon the next modification. Instability does not apply to actual usage of the item, just crafting. For example, having 1500/3000 instability would mean a 50% chance of the item breaking upon using the next currency orb on it.
+
+In Craft to Exile [Dissonance], the max instability is 3000. Each currency will add a set amount of instability.
+
 ***
 
 ## Currently Available Currencies
@@ -15,7 +21,7 @@ All currencies can also be turned into ore by putting them through the [equipmen
 | ![orb1](https://i.imgur.com/q8LWmRj.png) | Orb of Ever-Changing Prefix | 0 | 25 | Re-rolls the prefix of an item.
 | ![orb2](https://i.imgur.com/KEYnROZ.png) | Orb of Ever-Changing Suffix | 0 | 25 | Re-rolls the suffix of an item.
 | ![orb3](https://i.imgur.com/C5Jr1d6.png) | Orb of Transmutation | 0 | 0 | Transforms a common item.
-| ![orb4](https://i.imgur.com/DIua471.png) | Orb of Blessing | o | 25 | Re-rolls all numbers on an item
+| ![orb4](https://i.imgur.com/DIua471.png) | Orb of Blessing | 0 | 25 | Re-rolls all numbers on an item
 | ![crystal1](https://i.imgur.com/F0RTPDz.png) | Crystal of Legend | 0 | 10 | Adds another secondary stat.
 | ![stone1](https://i.imgur.com/tPgwNQ3.png) | Stone of Corruption | 1 | 500 | Increases an items level by 2.
 | ![jar1](https://i.imgur.com/K4FHkWf.png) | Endless Road | 2 | 0 | Increases map tier.
