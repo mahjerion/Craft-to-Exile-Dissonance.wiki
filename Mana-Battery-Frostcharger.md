@@ -7,6 +7,8 @@
 
 ## Primer
 
+*Author: Mahj*
+
 This build revolves around the Mana Battery talent, which converts a percentage of damage taken into damage against Mana. Innately, Storm and Ocean have synergies with Mana - Ocean can apply Cold Essence stacks which give us Mana Regen, and both trees have spells that scale off of Mana. However, access to Storm's spell, Battery Fusillade, is only available at level 40, earliest, which makes this unfeasible for a starter build. As such, this build relies on Chilling Field and Lightning Totems for AOE damage, and Lightning Spear for single target damage. The Static effect applied by Lightning Totems synergizes well with Lightning Spear and can carry you from level 1-50!
 
 ### From Level 1-10 (Pre-Static)
