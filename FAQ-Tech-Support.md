@@ -23,7 +23,7 @@
 > Allocate more RAM to the modpack. I suggest at least 4 GB. Also it is HIGHLY ENCOURAGED that you take a look at the recommended [launcher arguments](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation).
 
 **Why is my ping really high all of the sudden/why do I lag when getting hit?**
-> It's also possible that your character has too much "NBT" data and is causing them to lag (especially noticeable if you get hit). You may need to reduce the number of backpacks you have, including those in your Ender Chest. Also, you can reset your character by putting your items in a chest, logging off, deleting your character data in the world save, and setting your level back to what you were at before with '/slash set level'.
+> It's possible that your character has too much "NBT" data and is causing them to lag (especially noticeable if you get hit). You may need to reduce the number of backpacks you have, including those in your Ender Chest. Also, you can reset your character by putting your items in a chest, logging off, deleting your character data in the world save, and setting your level back to what you were at before with '/slash set level'.
 
 **Is it possible to reset my stats/spells/talents?**
 > Yes, you can reset via reset potions. The potions are craftable and are also obtained via the quest book.
