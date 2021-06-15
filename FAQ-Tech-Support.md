@@ -22,7 +22,7 @@
 **Why does my game lag every few seconds?**
 > Allocate more RAM to the modpack. I suggest at least 4 GB. Also it is HIGHLY ENCOURAGED that you take a look at the recommended [launcher arguments](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation).
 
-**Is it possible to reset my stats/skills/talents?**
+**Is it possible to reset my stats/spells/talents?**
 > Yes, you can reset via reset potions. The potions are craftable and are also obtained via the quest book.
 
 **What is common ore and what do I do with it?!**
