@@ -21,6 +21,7 @@ You can find the Ender Dragon in [The End](https://github.com/mahjerion/Craft-to
 
 ### Combat
 Refer to the [Official wiki](https://minecraft.gamepedia.com/Ender_Dragon).
+Note that the Ender Dragon in Craft to Exile [Dissonance] cannot be affected by spells.
 
 ### Milestones
 Upon killing the Ender Dragon, you will unlock some potentially useful content. The [mining dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) is not gated, but is introduced upon killing the Ender Dragon. Additionally, you will now be able to craft a Map Device which will grant you access to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps). Congratulations!
