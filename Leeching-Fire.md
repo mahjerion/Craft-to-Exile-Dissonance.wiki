@@ -81,7 +81,7 @@ Stats to focus on items are the following:
 - % Increased Attack Lifesteal
 - Energy/Energy Regen
 - % Physical Attack Damage
-- x to x Attack Damage (Eg. 50 - 150 Physical Attack Damage as a prefix)
+- x to x Attack Damage (eg. 50 - 150 Physical Attack Damage as a prefix)
 - % Spell Lifesteal
 
 Focus on swords primarily due to them being able to roll Lifesteal, flat physical attack damage, and Fire Infusion. If you get a perfectly rolled sword, it will almost always beat any other weapon for this build!
