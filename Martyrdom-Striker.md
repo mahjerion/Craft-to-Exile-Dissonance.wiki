@@ -7,6 +7,8 @@
 
 ## Primer
 
+*Author: Mahj*
+
 This build revolves around a spell called Martyrdom, which scales in damage based on your total Health pool. See where this is going? This build will easily bring you from level 10 to level 60! It can easily beat dimensions up to late game, and you won't have too much trouble with the spell-immune Ender Dragon since putting a point into Overflowing Vitality will make the fight a breeze. Not to mention, the synergy between this build and the powerful early-game Arachnon Hammer for mining makes this a shoe-in for a prime starter build!
 
 ### From Level 1-10 (Pre-Martyrdom)
