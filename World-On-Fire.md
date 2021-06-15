@@ -7,6 +7,8 @@
 
 ## Primer
 
+*Author: MystiqNova*
+
 In this build, we complement the innate strength of the Fire tree by allocating our points towards defense. We rely on the massive AOE abilities of the Fire tree to deal extensive damage, but the Fire tree alone is a good example of a "glass-cannon" build. Thus, before level 50, Gamechanger nodes Harmony and Mana Battery are taken to offset this imbalance. We take Harmony for two reasons:
 1. As a spell caster, you will mostly be going for cloth armor which grants Magic Shield (in my case, my Magic Shield is double my Health). We take Harmony to help with the slow regeneration of Magic Shield.
 1. Magma Flower (level 40) has an upgrade which allows you to heal based off the spell’s level. This in combination with other potential heals from teammates will recover your Energy Shield!
