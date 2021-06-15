@@ -16,7 +16,7 @@
 
 ### Mine and Slash
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Equipment)
-* [Skills](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Skills)
+* [Spells](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Spells)
 * [Talents](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Talents)
 * [Ores](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Ores)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Currency)
