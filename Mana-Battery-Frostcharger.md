@@ -39,7 +39,7 @@ Once you reach about level 55, you will be able to unlock Battery Fusillade + Ov
 
 ## Talent Tree
 
-* Starting at the top is a no-brainer since we're going Mana Battery early.
+* Starting on the top side of the tree is a no-brainer since we're going Mana Battery early.
 * Start by grabbing the Spell Damage clusters, Power Overwhelming, and Magical Life near the start on the left side, then slowly move towards Mana Battery, grabbing Mana nodes along the way.
 * We take Magical Life because chances are we'll be wearing cloth armor which provides Magic Shield. This will make gearing a little easier and beef up our Health pool at the same time.
 * Don't skimp out on Health nodes, as Mana Battery doesn't prevent all damage from going through.
