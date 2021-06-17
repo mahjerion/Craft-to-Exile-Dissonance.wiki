@@ -69,8 +69,8 @@ Once you have access to the Bleed node, you want to start transitioning your sta
 
 Item stats to focus on are the following:
 
-- Dodge Rating (Early)
-- Health/Armor (Mid-Late)
+- Dodge Rating (early)
+- Health/Armor (mid-late)
 - Energy/Energy Regen (Harmony suffix give both!)
 - Mana/Mana Regen (Harmony suffix give both!)
 - % Physical Attack Damage
