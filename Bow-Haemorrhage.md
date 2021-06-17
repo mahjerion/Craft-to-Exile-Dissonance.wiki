@@ -71,8 +71,8 @@ Item stats to focus on are the following:
 
 - Dodge Rating (early)
 - Health/Armor (mid-late)
-- Energy/Energy Regen (Harmony suffix give both!)
-- Mana/Mana Regen (Harmony suffix give both!)
+- Energy/Energy Regen (Harmony suffix gives both!)
+- Mana/Mana Regen (Harmony suffix gives both!)
 - % Physical Attack Damage
 - x to x Attack Damage (eg. 50 - 150 Physical Attack Damage as a prefix)
 - x to stats (Eg. Vitality/Wisdom/Strength)
