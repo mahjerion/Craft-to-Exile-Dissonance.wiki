@@ -56,13 +56,13 @@ Once you have access to the Bleed node, you want to start transitioning your sta
 
 ## Talent Tree
 
-**Level 55 Talent Tree**
+### Level 55 Talent Tree
 ![55 tal](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%20t%2050.png)
 
-### Level 80 Talent Tree (Without Overwhelming Vitality)
+### Level 80 Talent Tree (_without _Overwhelming Vitality)
 ![80 tal withou](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%20t%2080%20without.png)
 
-### Level 80 Talent Tree (With Overwhelming Vitality)
+### Level 80 Talent Tree (_with _Overwhelming Vitality)
 ![80 tal with](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%20t%2080%20with.png)
 
 ## Equipment
@@ -79,5 +79,5 @@ Item stats to focus on are the following:
 
 Focus on using bows since the Talent tree has a lot of nice bow clusters on our path. 
 
-### **What To Do After**
+## What To Do After
 Scale your Health/Armor for the off chance that you get the unique: Sentience Puller, which grants you Overflowing Vitality. If you end up getting enough Talent points before getting one, just allocate into Overwhelming Vitality manually until you find one. Once you get one, un-allocate the point.
