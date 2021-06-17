@@ -59,10 +59,10 @@ Once you have access to the Bleed node, you want to start transitioning your sta
 ### Level 55 Talent Tree
 ![55 tal](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%20t%2050.png)
 
-### Level 80 Talent Tree (_without _Overwhelming Vitality)
+### Level 80 Talent Tree (_without_ Overwhelming Vitality)
 ![80 tal withou](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%20t%2080%20without.png)
 
-### Level 80 Talent Tree (_with _Overwhelming Vitality)
+### Level 80 Talent Tree (_with_ Overwhelming Vitality)
 ![80 tal with](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%20t%2080%20with.png)
 
 ## Equipment
