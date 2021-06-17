@@ -10,7 +10,7 @@ It is highly recommended that you use the in-game progression/quest log provided
 
 If you're lost on how to build your character, just experiment! Don't worry about 'messing' up your spells and stats, as there are relatively cheap ways to respecialize. Otherwise, feel free to check out the [Character Builds](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Character-Builds) page!
 
-There are a few other things you can do as well, such as setting up a MineColonies base, or playing with cooking and Immersive Engineering. The associated quests for these are located in the 'Homestead' and 'Technology' chapters of the quest log.
+There are a few other things you can do as well, such as setting up a MineColonies base, or cooking and exploring Create and Immersive Engineering. The associated quests for these are located in the 'Homestead' and 'Technology' chapters of the quest log.
 
 ## Party Play
 
