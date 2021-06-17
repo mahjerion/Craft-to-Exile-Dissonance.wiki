@@ -34,7 +34,7 @@ Cons:
 - Health and Armor
 - Dodge Rating (early-game)
 
-### Stats
+## Stats
 Your stats are going to be dependent on what playstyle you're able to fit at the time. Early on, you're more than okay with adding a few points into Vit/Sta and then pumping the rest into Dex. Once you start needing Wisdom requirements for Torches, allocate points into that as well. Later on (or if you get Steady Hand), you want to focus on Vitality due to Righteous Sentience Puller, or Strength if you do not.
 
 ## Masteries
