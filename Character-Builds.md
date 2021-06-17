@@ -29,6 +29,7 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 [MystiqNova's World On Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire) - ever want to just burn everything in the world? Do you have pyromantic-tendencies? Focused primarily on Fire Mastery, this build utilizes the great AOE effects and high single-target damage output of the Fire Mastery tree. "Clearing groups of enemies swiftly, like setting the whole world on fire."
 
 ### Ranger DPS
+[Cinder's Bow Haemorrhage](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Bow-Haemorrhage) - if you're looking to bleed your enemies out from a distance while healing from their suffering, this is the build for you. This build takes advantage of quick hitting Hunting spells like Arrow Barrage to quickly apply stacks of bleed from Bleed Mastery, and relies on the Warlock node to quickly recuperate health.
 
 ### Support/Utility
 
