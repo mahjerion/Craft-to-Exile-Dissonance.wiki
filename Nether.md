@@ -6,3 +6,6 @@ Most of The Nether quests revolve around defeating certain enemies or collecting
 
 ## How To Get There
 Getting to The Nether hasn’t changed. Find a minimum of 10 Obsidian, make your portal, and set fire within it with Flint and Steel to activate it.
+
+## Tips
+If you find yourself having trouble with the environmental fire damage, consider putting the Fire Protection enchantment on your gear, as it'll reduce the damage by a hefty amount.
