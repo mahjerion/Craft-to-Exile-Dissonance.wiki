@@ -11,3 +11,4 @@
 * Memory usage can be high on servers - restart and back up your server often.
 * Currently, Create Mechanical Saw's can crash dedicated servers.
 * When summoning, if you charge your summoning staff and switch to another weapon, then switch *back*, the staff will continue to charge and expend focus while not summoning anything.
+* Don't play this pack on LAN it won't really work.
