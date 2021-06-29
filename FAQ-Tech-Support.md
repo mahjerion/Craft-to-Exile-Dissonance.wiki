@@ -1,6 +1,9 @@
 **The modpack isn't installing properly, it's missing mod(s) when using the CurseForge App.**
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on CurseForge then reinstall the pack and try again.
 
+**Can I play this pack on LAN?**
+> No, it won't work very well and will probably crash.
+
 **Why does my game stutter? I've already allocated lots of RAM!**
 > Check [this page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) and add the custom Java arguments. They will reduce and in almost all cases, get rid of the stuttering. Also, be wary of adding too much RAM. Because of how Java's garbage collector works, adding more RAM can actually inhibit your performance.
 
