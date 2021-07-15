@@ -30,6 +30,7 @@
 * [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
 * [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether)
 * [The End](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-End)
+* [Maps (Dimension)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
 * [Mining Dimension (Side Area)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
 * [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum)
 * [Good Night's Sleep](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep)
@@ -37,7 +38,6 @@
 * [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 * [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
 * [Dimensional Dungeons (Side Area)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons)
-* [Maps (Dimension)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
 
 ### Bosses
 * [Overworld Bosses](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-Bosses)
