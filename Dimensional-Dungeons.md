@@ -1,7 +1,10 @@
 ![dun_banner](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/dim_dun_banner.png)
 
 ## Level 60+
-It's time to party! Dimensional Dungeons are instanced dungeons similar to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps), but are intended for group play. Monsters in these dimensions are extremely tough, but give much better loot and experience (8.0x mob strength, 10.0x loot drops).
+It's time to party! Dimensional Dungeons are instanced dungeons similar to [maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps), but are intended for group play. Monsters in these dimensions are extremely tough, but give much better loot and experience.
+
+### Tier
+Dimensional Dungeons are always considered to be Tier 5 maps. You can find the best uniques in these dungeons!
 
 ## How To Get There
 Unlock access to Dimensional Dungeons once you've reached [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia).
