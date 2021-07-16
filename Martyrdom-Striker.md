@@ -25,6 +25,19 @@ Put one point into Purifying Fires to help with damage. You can weave the spell 
 * Primarily Health
 * Some Armor & Block Chance
 
+## Stats
+You pretty much just want a ton of the following:
+
+* Health
+* Vitality
+
+And to a lesser extent:
+
+* Stamina
+* Health Regen
+* Cooldown Reduction
+* Spell Damage
+
 ## Masteries
 
 * Primary: Divine
