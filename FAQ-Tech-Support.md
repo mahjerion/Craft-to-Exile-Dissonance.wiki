@@ -1,5 +1,5 @@
 **Is there a list of known issues?**
-> [Yes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Known-Issues)
+> [Yes.](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Known-Issues)
 
 **The modpack isn't installing properly, it's missing mod(s) when using the CurseForge App.**
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on CurseForge then reinstall the pack and try again.
