@@ -42,9 +42,11 @@ And to a lesser extent:
 ## Masteries
 
 * Primary: Divine
-* Secondary: Nature (Tank) or Ocean (Support)
+* Secondary: Unholy (Health Synergies), Nature (Tank), or Ocean (Support)
 
 Obviously, you want to specialize in Divine for Martyrdom. Start with a single point in Purifying Fires to help with leveling from 1-10. After, you'll want to save points to max Martyrdom ASAP, followed by a single point into Anger. Then max Enrage, Anger, then Bravery. The rest is up to you - you can choose to grab Defend for extra Armor, or grab some heal spells. It's better to max Anger/Enrage before Bravery because the armor reduction will help out with Martyrdom damage much more than the Health boost from Bravery.
+
+Secondary choice for your mastery is really up to you. But the Unholy mastery is fantastic for health-based build.
 
 ### Level 31 Divine Tree
 ![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
