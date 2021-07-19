@@ -1,5 +1,6 @@
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#primer)
+1. [Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#stats)
 1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#masteries)
 1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#talent-tree)
 1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#equipment)
