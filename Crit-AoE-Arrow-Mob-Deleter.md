@@ -62,7 +62,7 @@ Start allocating points into Storm. Notable spells to learn are: Critical Surge 
 * Go for the defensive nodes at the beginning, the damage nodes are not as valuable and you'll be grabbing some of them later anyway. You'll do enough damage already!
 * Stats to grab are basically Health, Dodge, Critical Hit/Damage, and some Lightning Damage.
 * Do NOT grab True Hit too early. You want at least ~40% Critical Hit before grabbing it.
-* it's up to you if you want to use a bow or crossbow.
+* It's up to you if you want to use a bow or crossbow.
 
 ### Level 40 Talent Tree
 ![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/crit%20aoe%20bow/talent%2040.png)
