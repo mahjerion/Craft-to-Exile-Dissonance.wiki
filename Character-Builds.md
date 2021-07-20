@@ -36,4 +36,4 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 ### Summoner
 
-[Mahj's Icy Burst Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner) - summon zombies, and scale your damage with magic shield while applying plenty of DoTs and crowd controls. This build takes advantage of summons triggering on-attack effects with zombies, Arctic Breath and Soul Shred!
+[Mahj's Icy Burst Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner) - summon zombies, and scale your damage with magic shield while applying plenty of DoTs and crowd controls. This build takes advantage of summons triggering on-attack effects such as Arctic Breath and Soul Shred!
