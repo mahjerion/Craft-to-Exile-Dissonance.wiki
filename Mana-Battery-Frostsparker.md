@@ -1,9 +1,9 @@
 ## Table of Contents
-1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#primer)
-1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#masteries)
-1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#talent-tree)
-1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#equipment)
-1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger#what-to-do-after)
+1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#primer)
+1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#masteries)
+1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#talent-tree)
+1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#equipment)
+1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#what-to-do-after)
 
 ## Primer
 
