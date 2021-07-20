@@ -16,13 +16,13 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 ## Builds
 
-### Melee DPS
+### Melee
 
 [Mahj's Martyrdom Striker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker) - this bruiser-style melee build scales off of HP and is a great way to start the game without worrying about defenses. The main spell of the build is Martyrdom, and the secondary tree is up to you.
 
 [Cinder's Leeching Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Leeching-Fire) - this face-tanking, melee-slapping, fire-stick build is a sure*fire* way to light up your day. This build scales defenses with damage by focusing on Lifesteal and its ability to be extremely bursty.
 
-### Spellcaster DPS
+### Spellcaster
 
 [Mahj's Mana Battery Frostsparker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker) - this spell-slinging build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
 
@@ -30,8 +30,6 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 [MystiqNova's World On Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire) - ever want to just burn everything in the world? Do you have pyromantic-tendencies? Focused primarily on Fire Mastery, this build utilizes the great AOE effects and high single-target damage output of the Fire Mastery tree. "Clearing groups of enemies swiftly, like setting the whole world on fire."
 
-### Ranger DPS
+### Ranger
 [(Outdated) Cinder's Bow Haemorrhage](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Bow-Haemorrhage) - if you're looking to bleed your enemies out from a distance while healing from their suffering, this is the build for you. This build takes advantage of quick hitting Hunting spells like Arrow Barrage to quickly apply stacks of bleed from Bleed Mastery, and relies on the Warlock node to quickly recuperate health.
-
-### Support/Utility
 
