@@ -5,6 +5,8 @@ OptiFine is **not** officially supported by Craft to Exile [Dissonance]. However
 Use [Optiforge-MC1.15.2-0.1.33](https://www.curseforge.com/minecraft/mc-mods/optiforge/files/3248292) with **OptiFine 1.15.2 HD U G6**. If it doesn't work you can try other OptiFine version until it does, I guess.
 
 ## With Shaders
-You do _not_ want OptiForge. Use **Preview OptiFine 1.15.2 HD G1 pre18** and **Sildur's Vibrant shaders v1.283 Extreme-Volumetric lighting**. Don't bother with other combinations, extensive testing has been done and this is literally the best shader for Craft to Exile [Dissonance] with minimal issues.
+You do _not_ want OptiForge. Use **Preview OptiFine 1.15.2 HD G1 pre18** and **Sildur's Vibrant shaders v1.283 Extreme-Volumetric lighting**. You can find these files pinned in **#dissonance-general** on the Discord server.
+
+Don't bother with other combinations, extensive testing has been done and this is literally the best shader for Craft to Exile [Dissonance] with minimal issues.
 
 _Note that some of this info may be outdated. You might need to fiddle around with version until you get one that works._
