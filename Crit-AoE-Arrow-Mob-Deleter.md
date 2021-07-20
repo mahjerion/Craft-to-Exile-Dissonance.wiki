@@ -10,11 +10,13 @@
 
 *Author: Mahj*
 
-This build abuses your summons' ability to trigger on-attack effects such as Arctic Breath and Soul Shred. Frozen (Ocean) and Chilled (Unholy) effects scale off of Frost damage, Chilled and Soul Shred scale off DoT, and Soul Shred and Magic Burst (Ocean) scale off of Magic Shield. As such, this build utilizes a lot of Frost Damage, DoT Damage, and Magic Shield.
+This build takes advantage of the power of the Exert ability, which gives your Hunting spell arrows an AoE, and _obliterates_ clusters of mobs. At level 90, you can unlock Critical Surge's synergy, which does the same thing as Exert but on critical hits.
+
+You can use either a bow or crossbow in this build.
 
 ### From Level 1-20
 
-Put one point into Chilling Touch, you'll only be using this for the second synergy to control your summons. You'll get zombies at level 5, and everything will become smooth sailing from here. Summons are great for tanking for you, and can even apply a slowing DoT and heal you.
+In general, archers have it pretty easy early game. You can use double shot for single-target DPS, Blast Trap + synergy for groups of enemies, and Summon Hunting Wolf to tank for you. Make sure to follow the quest book!
 
 ### Primary Damage Source
 
@@ -30,60 +32,49 @@ Put one point into Chilling Touch, you'll only be using this for the second syne
 ## Stats
 You want the following core stats:
 
-* Intelligence
-* Wisdom
+* Dexterity
+* Strength + Stamina
 
-I usually do a ~2:1 ratio. You may need to adjust for equipment stat requirements.
-
-And you'll want to look for:
-
-* Magic Shield
-* Spell Damage
-* Frost Damage/Penetration (Spell or All)
-* Cooldown/Faster Cast
-* Magic Shield Regen
-* DoT Damage
+I usually do a ~4:1:1 ratio. You may need to adjust for equipment stat requirements. You may also find yourself lacking Energy often, in which case, allocate more points towards stamina.
 
 ## Masteries
 
-* Primary: Unholy
-* Secondary: Ocean
+* Primary: Hunting
+* Secondary: Storm
 
-You want to specialize in Unholy for Summon Zombies. Start with a single point in Chilling Touch. We only want this spell for the second synergy which upon dealing damage, makes our summons target the enemy that was hit. You will want at least one point in Unholy Meditation as it helps tremendously with sustain. Once you hit 5-6, put a point into Summon Zombies and Chilled (passive), then when you can, max out its synergies.
+Hunting and Storm as a combo is critical strike heaven. However, we don't actually start allocating points into Storm until level 50. To start, you want to put a single point into Double Shot. You don't need the synergy for it as you're not going to be doing DoT damage. You'll want at least a point in: Craft Arrows, Blast Trap + Synergy, Summon Hunting Wolf, and Hunter's Potion.
 
-Grab Soul Shred and max it out ASAP when you can. This is your bread and butter. From this point on, you will want to pour your points into the Ocean Mastery to grab Frost Blade (affects your summons) and Arctic Breath (the second half of the bread and butter).
+The first spells you want to max out are Imbue and its synergy, the Hunter Instinct passive, and Arrow Barrage.
 
-Any spare points should go into Spirit Shroud and Summon Zombies. You'll want to prioritize Spirit Shroud > Frost Shield > Summon Zombies. You'll be relying on Spirit Shroud and Frost Shield for a very hefty boost to Magic Shield. Try to get enough cooldown to have Frost Shield up almost 100% of the time. Once the first two are maxed and Summon Zombies is close to max level, start pumping points into Magic Burst. This is a low cooldown spell that does a ton of damage, but you can really only grab it once you have enough Magic Shield sustain.
+Once you can, max out Silent Wind and Exert. You can also grab Arrow Storm now - this will melt groups.
 
-After level 80, you'll probably want to grab Summon Skeletal Army!
+Start allocating points into Storm. Notable spells to learn are: Critical Surge + Voltaic Blast, Quick Charge. That's pretty much it. You could reset your points to regain some spell points (such as dropping Craft Arrows).
 
-### Level 50 Unholy + Ocean Trees
-![50 trees](https://github.com/mahjerion/Craft-to-Exile-Dissonance-Server/blob/master/images/builds/frost%20summoner/spells%2050.png?raw=true)
+### Level 40 Hunting Tree
+![40 trees](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/crit%20aoe%20bow/spell%2040.png)
 
-### Level 80 Unholy + Ocean Trees
-![80 trees](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/frost%20summoner/spells%2080.png)
+### Level 90 Hunting + Storm Trees
+![90 trees](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/crit%20aoe%20bow/spell%2090.png)
 
 ## Talent Tree
 
-* We start with the left side instead of the top because routing around the top left is easier from this position. You could also start on the top and take the spell damage branch too.
-* We want to take advantage of the Frost perk clusters, Spell Damage clusters, and Magic Shield clusters.
-* If you're not going for crits, Power Overwhelming is a must-have.
-* Don't grab Arcane Devotion until you have a solid amount of Magic Shield to make it worth it.
-* You can optionally take Mana Battery if you feel you have enough Mana. This would increase your eHP **greatly** if you have the resources to do so.
-* If you're having trouble with survivability early on, you could grab Magical Life instead of Harmony which will make healing easier.
+* As this is a crit + bow build, the right side is the obvious choice.
+* Go for the defensive nodes at the beginning, the damage nodes are not as valuable and you'll be grabbing some of them later anyway. You'll do enough damage already!
+* Stats to grab are basically Health, Dodge, Critical Hit/Damage, and some Lightning Damage.
+* Do NOT grab True Hit too early. You want at least ~40% Critical Hit before grabbing it.
+* it's up to you if you want to use a bow or crossbow.
 
-### Level 50 Talent Tree
-![50 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/frost%20summoner/talents%2050.png)
+### Level 40 Talent Tree
+![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/crit%20aoe%20bow/talent%2040.png)
 
-### Level 80 Talent Tree
-![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/frost%20summoner/talents%2080.png)
+### Level 90 Talent Tree
+![90 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/crit%20aoe%20bow/talent%2090.png)
 
 ## Equipment
 
-* You basically just want to look for Magic Shield stats, Mana, and Spell/Frost Damage stats. You can also try to find Cooldown Reduction, Faster Cast Rate, and DoT stats!
-* Some notable early-game uniques that help with this build (if you can get your hands on them): Amulet of Mental Fortitude and Bated Breath.
-* If you can find a good item base, Magic [Ano + Mos] is a great [Runeword](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes) that provides Spell Damage and Magic Shield.
+* You basically just want to look for Health, Dodge, and Elemental Resists for defensive stats, and Physical Attack Damage, Critical Hit/Damage, Bow or Crossbow Damage, and to some extent, Lightning Spell Damage.
+* If you can find a good item base, Melody [Ber + Cen + Mos] is a decent [Runeword](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes) that provides a bit of everything.
 
 ## What To Do After
 
-This build does really well in the late game. Don't skimp out on resistances and keep stacking the same stats. In the late game, you definitely want a lot of Cooldown Reduction for your zombies.
+This build does really well in the late game because it excels against groups of monsters, but still does great single-target DPS. Try to get as close to 100% Critical Hit and get as much Critical Damage as possible.
