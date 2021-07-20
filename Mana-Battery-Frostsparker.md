@@ -47,8 +47,13 @@ Eventually unlock Power Surge at level 30. We don't want Critical Surge because 
 
 Once you reach about level 55, you will be able to unlock Battery Fusillade + Overcharge. This spell will usually melt small groups of enemies and is fantastic for maps. You may also want to grab Electrical Discharge if you find yourself having trouble with single target DPS.
 
+After maxing Battery Fusillade and its synergy, you can slowly work on maxing out the other spells. Feel free to experiment from that point on!
+
 ### Level 30 Storm + Ocean Trees
 ![30 mastery](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2030.png)
+
+### Level 60 Storm + Ocean Trees
+![60 mastery](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2060.png)
 
 ## Talent Tree
 
