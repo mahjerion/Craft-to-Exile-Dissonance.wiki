@@ -1,20 +1,20 @@
 ## Table of Contents
-1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Frost-on-Hit-Summoner#primer)
-1. [Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Frost-on-Hit-Summoner#stats)
-1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Frost-on-Hit-Summoner#masteries)
-1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Frost-on-Hit-Summoner#talent-tree)
-1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Frost-on-Hit-Summoner#equipment)
-1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Frost-on-Hit-Summoner#what-to-do-after)
+1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#primer)
+1. [Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#stats)
+1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#masteries)
+1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#talent-tree)
+1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#equipment)
+1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#what-to-do-after)
 
 ## Primer
 
 *Author: Mahj*
 
-This build revolves around a spell called Martyrdom, which scales in damage based on your total Health pool. See where this is going? This build will easily bring you from level 10 to level 60! It can easily beat dimensions up to late game, and you won't have too much trouble with the spell-immune Ender Dragon since putting a point into Overflowing Vitality will make the fight a breeze. Not to mention, the synergy between this build and the powerful early-game Arachnon Hammer for mining makes this a shoe-in for a prime starter build!
+This build abuses your summons' ability to trigger on-attack effects such as Arctic Breath and Soul Shred. Frozen (Ocean) and Chilled (Unholy) effects scale off of Frost damage, Chilled and Soul Shred scale off DoT, and Soul Shred and Magic Burst (Ocean) scale off of Magic Shield. As such, this build utilizes a lot of Frost Damage, DoT Damage, and Magic Shield.
 
-### From Level 1-10 (Pre-Martyrdom)
+### From Level 1-20 (Pre-Soul Shred)
 
-Put one point into Purifying Fires to help with damage. You can weave the spell in between your basic attacks. Levels 1-10 shouldn't be too difficult, you can reach level 15-20 with ease just by following the Prelude (Overworld Chapter) in the quest book (Hotkey: P).
+Put one point into Chilling Touch, you'll only be using this for the second synergy to control your summons. You'll get zombies at level 5, and everything will become smooth sailing from here. Summons are great for tanking for you, and can even apply a slowing DoT and heal you.
 
 ### Primary Damage Source
 
