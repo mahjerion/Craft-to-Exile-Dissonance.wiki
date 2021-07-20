@@ -25,14 +25,27 @@ Put one point into Lightning Spear and save your points until level 10. Levels 1
 * Mana Battery (reduces damage by expending mana)
 * Health _or_ Magic Shield
 
+## Stats
+You want the following core stats:
+
+* Intelligence
+* Wisdom
+* More Intelligence
+
+I usually do a 2:1 or 3:1 ratio. You may need to adjust for equipment stat requirements.
+
 ## Masteries
 
 * Primary: Storm
 * Secondary: Ocean
 
-Save your points and unlock Lightning Totem _and_ Chilling Field at level 10. At level 15 you will be able to put points into Totem Static, Static (effect), and Spear Lightning. This is when the build starts to take off. Slow enemies with Chilling Field, apply Static using Lightning Totem, and finish off stragglers with Lightning Spear + Spear Lightning. Eventually unlock Power Surge. We don't want Critical Surge because we're using the Power Overwhelming Talent Tree node.
+Save your points and unlock Lightning Totem _and_ Chilling Field at level 10. At level 15 you will be able to put points into Totem Static, Static (effect), and Galvanic Arc. This is when the build starts to take off. Make sure to max out Galvanic Arc before Lightning Spear! Slow enemies with Chilling Field, apply Static using Lightning Totem, and finish off stragglers with Lightning Spear + Galvanic Arc. You can also grab Electric Prowess (Lightning Spear Synergy) to help with sustain.
 
-Once you reach about level 55, you will be able to unlock Battery Fusillade + Overcharge. This spell will usually melt small groups of enemies and is fantastic for maps.
+You will want to grab Quick Charge and Recharge. Have at least a single point in Recharge, and put many points into Quick Charge!
+
+Eventually unlock Power Surge at level 30. We don't want Critical Surge because we're using the Power Overwhelming Talent Tree node.
+
+Once you reach about level 55, you will be able to unlock Battery Fusillade + Overcharge. This spell will usually melt small groups of enemies and is fantastic for maps. You may also want to grab Electrical Discharge if you find yourself having trouble with single target DPS.
 
 ### Level 30 Storm + Ocean Trees
 ![30 mastery](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2030.png)
