@@ -24,7 +24,7 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 ### Spellcaster DPS
 
-[Mahj's Mana Battery Frostcharger](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostcharger) - this spell-slinging build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
+[Mahj's Mana Battery Frostsparker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker) - this spell-slinging build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
 
 [Mahj's Icy Burst Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner) - summon zombies, and scale your damage with magic shield while applying plenty of DoTs and crowd controls. This build takes advantage of summons triggering on-attack effects with zombies, Arctic Breath and Soul Shred!
 
