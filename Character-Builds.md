@@ -26,10 +26,11 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 [Mahj's Mana Battery Frostsparker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker) - this spell-slinging build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
 
-[Mahj's Icy Burst Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner) - summon zombies, and scale your damage with magic shield while applying plenty of DoTs and crowd controls. This build takes advantage of summons triggering on-attack effects with zombies, Arctic Breath and Soul Shred!
-
 [MystiqNova's World On Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire) - ever want to just burn everything in the world? Do you have pyromantic-tendencies? Focused primarily on Fire Mastery, this build utilizes the great AOE effects and high single-target damage output of the Fire Mastery tree. "Clearing groups of enemies swiftly, like setting the whole world on fire."
 
 ### Ranger
 [(Outdated) Cinder's Bow Haemorrhage](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Bow-Haemorrhage) - if you're looking to bleed your enemies out from a distance while healing from their suffering, this is the build for you. This build takes advantage of quick hitting Hunting spells like Arrow Barrage to quickly apply stacks of bleed from Bleed Mastery, and relies on the Warlock node to quickly recuperate health.
 
+### Summoner
+
+[Mahj's Icy Burst Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner) - summon zombies, and scale your damage with magic shield while applying plenty of DoTs and crowd controls. This build takes advantage of summons triggering on-attack effects with zombies, Arctic Breath and Soul Shred!
