@@ -79,4 +79,4 @@ After maxing Battery Fusillade and its synergy, you can slowly work on maxing ou
 
 ## What To Do After
 
-To be honest, Battery Fusillade is a pretty powerful end-game spell already. And this build provides plenty of defenses for mapping. You could opt to go for Magic Shield at this point to have a more eHP, and/or start building towards crit.
+To be honest, Battery Fusillade is a pretty powerful end-game spell already. And this build provides plenty of defenses for mapping. You could opt to go for Magic Shield at this point to have more eHP, and/or start building towards crit.
