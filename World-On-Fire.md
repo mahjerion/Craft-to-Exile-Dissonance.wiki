@@ -57,7 +57,7 @@ Mobs Rarely have a chance to catch up to you, so unless you are extremely ill-po
 * You want to prioritize getting Mana Battery, then Harmony once you have sufficient Magic Shield.
 * If you can find a good Elemental Damage staff, then Staff Damage and Staff Elemental Damage nodes are really good since they scale with Flame Blitz.
 * Optionally, you can get Magical Life instead of Harmony. User-preference.
-* Other notable picks: 25% physical damage gained as fire damage and bonus elemental damage benefit Flame Blitz greatly. Cooldown nodes are also optional but recommended.
+* Other notable picks: 25% physical damage gained as fire damage and bonus elemental damage benefit Flame Blitz greatly. Cooldown Reduction nodes are also optional but recommended.
 
 ### Level ~45 Talent Tree
 ![talent](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/world%20on%20fire%2045.png)
