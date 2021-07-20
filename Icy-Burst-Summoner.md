@@ -18,62 +18,73 @@ Put one point into Chilling Touch, you'll only be using this for the second syne
 
 ### Primary Damage Source
 
-* Martyrdom
-* Generating Enrage Stacks
+* Summon Zombies + Soul Shred
+* Eventually Arctic Blast + Magic Burst
+* DoTs
 
 ### Defensive Mechanism
 
-* Primarily Health
-* Some Armor & Block Chance
+* Pure Magic Shield
+* Harmony Talent
+* Magic Shield Healing Abilties
 
 ## Stats
-You pretty much just want a ton of the following:
+You want the following core stats:
 
-* Health
-* Vitality
+* Intelligence
+* Wisdom
 
-And to a lesser extent:
+I usually do a ~2:1 ratio. You may need to adjust for equipment stat requirements.
 
-* Stamina
-* Health Regen
-* Cooldown Reduction
+And you'll want to look for:
+
+* Magic Shield
 * Spell Damage
+* Frost Damage/Penetration (Spell or All)
+* Cooldown/Faster Cast
+* Magic Shield Regen
+* DoT Damage
 
 ## Masteries
 
-* Primary: Divine
-* Secondary: Unholy (Health Synergies), Nature (Tank), or Ocean (Support)
+* Primary: Unholy
+* Secondary: Ocean
 
-Obviously, you want to specialize in Divine for Martyrdom. Start with a single point in Purifying Fires to help with leveling from 1-10. After, you'll want to save points to max Martyrdom ASAP, followed by a single point into Anger. Then max Enrage, Anger, then Bravery. The rest is up to you - you can choose to grab Defend for extra Armor, or grab some heal spells. It's better to max Anger/Enrage before Bravery because the armor reduction will help out with Martyrdom damage much more than the Health boost from Bravery.
+You want to specialize in Unholy for Summon Zombies. Start with a single point in Chilling Touch. We only want this spell for the second synergy which upon dealing damage, makes our summons target the enemy that was hit. You will want at least one point in Unholy Meditation as it helps tremendously with sustain. Once you hit 5-6, put a point into Summon Zombies and Chilled (passive), then when you can, max out its synergies.
 
-Secondary choice for your mastery is really up to you. But the Unholy mastery is fantastic for health-based build.
+Grab Soul Shred and max it out ASAP when you can. This is your bread and butter. From this point on, you will want to pour your points into the Ocean Mastery to grab Frost Blade (affects your summons) and Arctic Breath (the second half of the bread and butter).
 
-### Level 31 Divine Tree
-![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
+Any spare points should go into Spirit Shroud and Summon Zombies. You'll want to prioritize Spirit Shroud > Frost Shield > Summon Zombies. You'll be relying on Spirit Shroud and Frost Shield for a very hefty boost to Magic Shield. Try to get enough cooldown to have Frost Shield up almost 100% of the time. Once the first two are maxed and Summon Zombies is close to max level, start pumping points into Magic Burst. This is a low cooldown spell that does a ton of damage, but you can really only grab it once you have enough Magic Shield sustain.
+
+After level 80, you'll probably want to grab Summon Skeletal Army!
+
+### Level 50 Unholy + Ocean Trees
+![50 trees](https://github.com/mahjerion/Craft-to-Exile-Dissonance-Server/blob/master/images/builds/frost%20summoner/spells%2050.png?raw=true)
+
+### Level 80 Unholy + Ocean Trees
+![80 trees](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/frost%20summoner/spells%2080.png)
 
 ## Talent Tree
 
-* We start with the left side instead of the bottom because it gives us access to Spell Damage nodes in the top while still giving us the same access to the Health Nodes in the bottom!
-* We want to take advantage of the fact that Martyrdom is *spell damage*. So your primary nodes of focus are Spell Damage nodes and Health nodes!
-* We also take advantage of Blood Mage - this way, we don't need to worry about upkeeping mana costs.
-* Vampire is dependent on your second tree. I would take it if you go Nature, just because Nature's Balm applies a regen that is _not_ affected by the -1000% Health Regen Multi, but Ocean's Nourishment buff _is_ (so I wouldn't take it with Ocean as a second tree).
-* I actually _don't_ like grabbing Overflowing Vitality except for the Ender Dragon fight. The reason for this is because Overflowing Vitality has a whopping -20% Multi on Health. But realistically, it's probably still good as you can weave basic attacks between Martyrdom casts. It's up to you!
-* Other possible nodes: Stout Defender, Steady Hand, Power Overwhelming.
+* We start with the left side instead of the top because routing around the top left is easier from this position. You could also start on the top and take the spell damage branch too.
+* We want to take advantage of the Frost perk clusters, Spell Damage clusters, and Magic Shield clusters.
+* If you're not going for crits, Power Overwhelming is a must-have.
+* Don't grab Arcane Devotion until you have a solid amount of Magic Shield to make it worth it.
+* You can optionally take Mana Battery if you feel you have enough Mana. This would increase your eHP **greatly** if you have the resources to do so.
+* If you're having trouble with survivability early on, you could grab Magical Life instead of Harmony which will make healing easier.
 
-### Level 40 Talent Tree
-![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2040.png)
+### Level 50 Talent Tree
+![50 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/frost%20summoner/talents%2050.png)
 
 ### Level 80 Talent Tree
-![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2080.png)
+![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/frost%20summoner/talents%2080.png)
 
 ## Equipment
 
-* Try to craft an _Arachnon Hammer_ early on. It'll be helpful with mining, but more importantly, the guaranteed unique will provide a huge boost to Health **and** all Divine spells (including Martyrdom)!
-* Some other notable early-game uniques that help with this build: Stormclash and Shaftstop. They both provide huge bonuses to Health, and Stormclash even provides bonuses to all Divine Spells.
-* Generally, you want your other pieces to provide large bonuses to Health.
-* If you can find a good item base, Bloom [Ano + Goh] is a great [Runeword](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes) that provides plenty of Health.
-* Be wary not to get too many physical attack damage modifiers as Martyrdom is **technically** a physical **spell**. You would want modifiers to all physical damage. Similarly, you'd want Spell Lifesteal and not Lifesteal to gain health from Martyrdom.
+* You basically just want to look for Magic Shield stats, Mana, and Spell/Frost Damage stats. You can also try to find Cooldown Reduction, Faster Cast Rate, and DoT stats!
+* Some notable early-game uniques that help with this build (if you can get your hands on them): Amulet of Mental Fortitude and Bated Breath.
+* If you can find a good item base, Magic [Ano + Mos] is a great [Runeword](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Runes) that provides Spell Damage and Magic Shield.
 
 ## What To Do After
 
-It's up to you really, you can choose to completely respec. as this build is relatively low budget. If you're enjoying the melee playstyle, you could transition into an Overflowing Vitality build and utilize Whirlwind, or transition into a Retribution build. If you're looking for something new, check out the [builds page](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Character-Builds)!
+This build does really well in the late game. Don't skimp out on resistances and keep stacking the same stats. In the late game, you definitely want a lot of Cooldown Reduction for your zombies.
