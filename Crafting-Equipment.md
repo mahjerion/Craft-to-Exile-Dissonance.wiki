@@ -6,6 +6,12 @@ _Note: wooden and stone equipment cannot be salvaged!_
 
 ***
 
+### Semi-Guaranteed Uniques
+* Lv. 16-40: Arachnon Hammer (15% Chance - Chaber Cairn) [Craftable]
+* Lv. 21-40: Blaze Bow (25% Chance - Blaze Bow) [Dropped from Blazes]
+* Lv. 21-60: Neptunium Bow (20% Chance - Silverbranch) [Craftable]
+* Lv. 31-40: Spire of Lazarus (30% Chance - Spire of Lazarus) [Craftable]
+
 ### Melee Weapons (Levels)
 * 1-3: Wooden
 * 1-30: Gold*
