@@ -19,8 +19,9 @@ Brief explanation of different defense options: magic shield acts as an addition
 | Weapon | Staff | Not suited for close combat, the staff provides bonuses to spell power and/or healing. |
 | Weapon | Crossbow | A ranged weapon that is energy efficient, but is outclassed by the bow in terms of raw damage. |
 | Weapon | Bow | The bow requires a lot of energy to be used, but is very powerful. |
-| Off-hand | Shield | The shield can be right clicked (held) to reduce damage taken. |
-| Off-hand | Torch | Don't mistake these for vanilla torches. These provide stats when held in the off-hand. |
+| Off-hand | Shield | The shield can be right clicked (held) to reduce damage taken. Upon a successful block, damage is reduced by 100%. On an "unsuccessful" block, damage is still reduced by 50%. |
+| Off-hand | Torch | Don't mistake these for vanilla torches. These provide stats when held in the off-hand. These torches are catered for stamina damage-oriented builds. |
+| Off-hand | Orb| These orbs can be held in the offhand to provide stats. Generally, these are meant for mages. |
 
 ## Special Types
 In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
