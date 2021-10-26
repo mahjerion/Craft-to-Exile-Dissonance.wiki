@@ -9,7 +9,7 @@ Some dimensions have an mob health and stat multiplier in **addition** to the [t
 | Level Range | Dimension | Scaling Type | Tier | Drops Uniques? | Mob Health Multiplier | Mob Damage/Stat Multiplier | Loot Multiplier |
 | ----------- | --------- | ------------ | ---- | -------------- | --------------------- | -------------------------- | --------------- |
 | 1-30 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
-| 14-18 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
+| 14-18 | [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 | 18-26 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 | 26-30 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 | 30-40 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
@@ -20,10 +20,10 @@ Some dimensions have an mob health and stat multiplier in **addition** to the [t
 | 58-74 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 
 
-| 30+ | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
-| 30+ | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
+| 30+ | [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
+| 30-50 | [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
+| 60+ | [Dimensional Dungeons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 
-Lv. 1-30  -  [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror)
 
 Lv. 14-18 -  [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
 
@@ -42,11 +42,3 @@ Lv. 50-58 -  [Tropics (Singleplayer Only)](https://github.com/mahjerion/Craft-to
 Lv. 50-58 -  [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight)
 
 Lv. 58-74 -  [Gaia](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Gaia)
-
-Lv. 30+   -  [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps)
-
-### Side Areas:
-
-Lv. 30-50   - [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension)
-
-Lv. 60+   - [Dimensional Dungeons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons)
