@@ -1,8 +1,14 @@
 Craft to Exile follows a progression system that can be followed using the quest log. Click the dimension to find out more (such as how to get there).
 
+Some dimensions have an mob health and stat multiplier in **addition** to the (tier)[https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers#tiers] multipliers!
+
 ***
 
 ### Main Areas:
+
+| Level Range | Dimension | Scaling Type | Tier | Drops Uniques? | Mob Health Multiplier | Mob Damage/Stat Multiplier | Loot Multiplier |
+| ----------- | --------- | ------------ | ---- | -------------- | --------------------- | -------------------------- | --------------- |
+| 1-30 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 
 Lv. 1-30  -  [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror)
 
