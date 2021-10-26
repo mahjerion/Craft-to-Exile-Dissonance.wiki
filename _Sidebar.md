@@ -56,7 +56,7 @@
 * [Farming & Seasons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Farming-and-Seasons)
 * [Cooking](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Cooking)
 * [Spice of Life: Carrot Edition](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Spice-of-Life:-Carrot-Edition)
-* [Getting Started With MineColonies](https://ldtteam.github.io/MinecoloniesWiki/source/tutorials/tutorial)
+* [Getting Started With MineColonies](https://wiki.minecolonies.ldtteam.com/)
 
 ### Technology
 * [Storage Drawers](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Storage-Drawers)
