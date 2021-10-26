@@ -10,7 +10,7 @@ The way affix chance works is the mob will roll for both affixes first, and if i
 | ------ | ---- | ------ | -------- | --------- | ---------- | ---------- | --------- | ----------------------- | --------------------- |
 | Common | Weak | 68.0 | 0.9 | 1.0 | 0.9 | 0.7 | 1.0 | 0 | 0 |
 | Uncommon | Adept | 22.7 | 1.35 | 1.3 | 1.4 | 1.25 | 2.5 | 10 | 0 |
-| Rare | Veteran | 7.9 | 2.0 | 2.1 | 2.0 | 6.0 | 25 | 10 |
+| Rare | Veteran | 7.9 | 2.0 | 2.0 | 2.1 | 2.0 | 6.0 | 25 | 10 |
 | Epic | Elite | 1.1 | 4.0 | 2.7 | 3.0 | 4.0 | 12.5 | 25 | 25 |
 | Legendary | Champion | 0.2 | 8.0 | 3.5 | 4.1 | 8.0 | 27.5 | 100 | 50 |
 | Boss | Boss | [Maps Only](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) | 18.0 | 5.0 | 5.5 | 20.0 | 150.0 | 100 | 100 |
