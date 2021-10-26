@@ -18,7 +18,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | Massive | 1000 | + Health |
 | Prismatic | 500 | + Elemental Damage |
 | Regenerative | 1000 | + Health |
-| Resistant | 1000 | + Elemental Resists |
+| Resistant | 1000 | + Armor, + Elemental Resists |
 | Sanguine | 750 | + Armor Penetration , + Life on Hit |
 | Venomous | 750 | + Nature Damage, + Nature Resist |
 
