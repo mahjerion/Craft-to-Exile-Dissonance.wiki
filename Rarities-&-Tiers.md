@@ -8,7 +8,7 @@
 
 Tiers also determine the unique drop pool. Some uniques are only available at higher tiers!
 
-| Tier | Mob Health Multiplier | Mob Damage Multiplier | Mob Stat Multiplier | Loot Multiplier | Increased Rarity Chance (%) |
+| Tier | Mob Health Multiplier | Mob Damage Multiplier | Mob Stat Multiplier | Loot Multiplier | Increased Loot Rarity Chance (%) |
 | ---- | --------------------- | --------------------- | ------------------- | --------------- | --------------------------- |
 | 0 | 1.0 | 1.0 | 1.0 | 1.0 | 0 |
 | 1 | 1.5 | 1.4 | 1.3 | 1.05 | 5 |
