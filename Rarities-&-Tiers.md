@@ -6,6 +6,8 @@
 
 [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) and [dimensions](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Traversing-Dimensions) have a tier associated with them, increasing the strength of mobs and loot bonus, depending on their tier.
 
+Tiers also determine the unique drop pool. Some uniques are only available at higher tiers!
+
 | Tier | Mob Health Multiplier | Mob Damage Multiplier | Mob Stat Multiplier | Loot Multiplier | Increased Rarity Chance (%) |
 | ---- | --------------------- | --------------------- | ------------------- | --------------- | --------------------------- |
 | 0 | 1.0 | 1.0 | 1.0 | 1.0 | 0 |
