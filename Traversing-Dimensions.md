@@ -9,7 +9,7 @@ Some dimensions have an mob health and stat multiplier in **addition** to the [t
 | Level Range | Dimension | Scaling Type | Tier | Drops Uniques? | Mob Health Multiplier | Mob Damage/Stat Multiplier | Loot Multiplier |
 | ----------- | --------- | ------------ | ---- | -------------- | --------------------- | -------------------------- | --------------- |
 | 1-30 | [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
-| 14-18 | [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) | Distance | 1 |  Yes | 1.0 | 1.0 | 1.0 |
+| 14-18 | [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone) | To Player | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 | 18-26 | [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether) | To Player | 1 |  Yes | 1.0 | 1.0 | 1.0 |
 | 26-30 | [The End](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-End) | To Player | 1 |  Yes | 1.0 | 1.25 | 1.0 |
 | 30-40 | [Atum](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Atum) | To Player | 1 |  Yes | 1.0 | 1.0 | 1.0 |
