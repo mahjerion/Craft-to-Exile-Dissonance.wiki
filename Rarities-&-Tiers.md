@@ -6,14 +6,14 @@ Mobs can spawn at different rarities, where higher rarities give higher bonuses 
 
 The way affix chance works is the mob will roll for both affixes first, and if it fails, will then roll for a single affix.
 
-| Rarity | Name | HP Multi | DMG Multi | Stat Multi | Loot Multi | EXP Multi | Single Affix Chance (%) | Both Affix Chance (%) |
-| ------ | ------ |--------- | --------- | ---------- | ---------- | --------- | ------------------- | ----------------- |
-| Common | Weak | 0.9 | 1.0 | 0.9 | 0.7 | 1.0 | 0 | 0 |
-| Uncommon | Adept | 1.35 | 1.3 | 1.4 | 1.25 | 2.5 | 10 | 0 |
-| Rare | Veteran | 2.0 | 2.0 | 2.1 | 2.0 | 6.0 | 25 | 10 |
-| Epic | Elite | 4.0 | 2.7 | 3.0 | 4.0 | 12.5 | 25 | 25 |
-| Legendary | Champion | 8.0 | 3.5 | 4.1 | 8.0 | 27.5 | 100 | 50 |
-| Boss | Boss | 18.0 | 5.0 | 5.5 | 20.0 | 150.0 | 100 | 100 |
+| Rarity | Name | Weight | HP Multi | DMG Multi | Stat Multi | Loot Multi | EXP Multi | Single Affix Chance (%) | Both Affix Chance (%) |
+| ------ | ---- | ------ | -------- | --------- | ---------- | ---------- | --------- | ----------------------- | --------------------- |
+| Common | Weak | 68.0 | 0.9 | 1.0 | 0.9 | 0.7 | 1.0 | 0 | 0 |
+| Uncommon | Adept | 22.7 | 1.35 | 1.3 | 1.4 | 1.25 | 2.5 | 10 | 0 |
+| Rare | Veteran | 7.9 | 2.0 | 2.1 | 2.0 | 6.0 | 25 | 10 |
+| Epic | Elite | 1.1 | 4.0 | 2.7 | 3.0 | 4.0 | 12.5 | 25 | 25 |
+| Legendary | Champion | 0.2 | 8.0 | 3.5 | 4.1 | 8.0 | 27.5 | 100 | 50 |
+| Boss | Boss | [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) Only | 18.0 | 5.0 | 5.5 | 20.0 | 150.0 | 100 | 100 |
 
 ## Tiers
 
