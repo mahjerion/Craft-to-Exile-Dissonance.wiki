@@ -26,11 +26,11 @@
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Summoning)
 
 ### Mine and Slash Compendium
-* [Equipment Affixes]
+* Equipment Affixes
 * [Mob Affixes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mob-Affixes)
-* [Uniques]
-* [Runewords]
-* [Sets]
+* Uniques
+* Runewords
+* Sets
 
 ### Dimensions
 * [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror)
