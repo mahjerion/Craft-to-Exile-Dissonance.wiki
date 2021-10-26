@@ -2,6 +2,19 @@
 
 ## Mob Rarities
 
+Mobs can spawn at different rarities, where higher rarities give higher bonuses to stats and loot. Mobs at a higher rarity also give more experience, and have a higher chance of spawning with [affixes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mob-Affixes).
+
+The way affix chance works is the mob will roll for both affixes first, and if it fails, will then roll for a single affix.
+
+| Rarity | Name | HP Multi | DMG Multi | Stat Multi | Loot Multi | EXP Multi | Single Affix Chance (%) | Both Affix Chance (%) |
+| ------ | ------ |--------- | --------- | ---------- | ---------- | --------- | ------------------- | ----------------- |
+| Common | Weak | 0.9 | 1.0 | 0.9 | 0.7 | 1.0 | 0 | 0 |
+| Uncommon | Adept | 1.35 | 1.3 | 1.4 | 1.25 | 2.5 | 10 | 0 |
+| Rare | Veteran | 2.0 | 2.0 | 2.1 | 2.0 | 6.0 | 25 | 10 |
+| Epic | Elite | 4.0 | 2.7 | 3.0 | 4.0 | 12.5 | 25 | 25 |
+| Legendary | Champion | 8.0 | 3.5 | 4.1 | 8.0 | 27.5 | 100 | 50 |
+| Boss | Boss | 18.0 | 5.0 | 5.5 | 20.0 | 150.0 | 100 | 100 |
+
 ## Tiers
 
 [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) and [dimensions](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Traversing-Dimensions) have a tier associated with them, increasing the strength of mobs and loot bonus, depending on their tier.
