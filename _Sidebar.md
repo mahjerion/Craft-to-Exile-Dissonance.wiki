@@ -25,6 +25,13 @@
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Stations)
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Summoning)
 
+### Mine and Slash Compendium
+* [Equipment Affixes]
+* [Mob Affixes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mob-Affixes)
+* [Uniques]
+* [Runewords]
+* [Sets]
+
 ### Dimensions
 * [Overworld & Overworld Mirror](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Overworld-&-Overworld-Mirror)
 * [The Bumblezone (Optional)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/The-Bumblezone)
