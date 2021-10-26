@@ -26,8 +26,8 @@ The multipliers (denoted by 1.0x, etc.) is a relative indicator of how much of t
 
 ### Suffixes
 
-| Affix | Weight | Stats |
-| ---- | ---- | ----------- |
+| Affix | Weight | Stat I | Stat II | Stat III |
+| ----- | ------ | ------ | ------- | -------- |
 | of Conductivity | 500 | + Frost Damage (0.25x) | + Lightning Damage (0.25x) |
 | of Elemental Resistance | 1000 | + Elemental Resists (2.0x) |
 | of Harsh Winter | 750 | + Physical Dispersion (1.0x) | + Frost Damage (0.25x) | + Frost Penetration (1.5x) |
