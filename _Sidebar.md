@@ -26,6 +26,7 @@
 * [Summoning](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Summoning)
 
 ### Mine and Slash Compendium
+* [Rarities & Tiers](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers)
 * Equipment Affixes
 * [Mob Affixes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mob-Affixes)
 * Uniques
