@@ -1,6 +1,6 @@
 Craft to Exile follows a progression system that can be followed using the quest log. Click the dimension to find out more (such as how to get there).
 
-Some dimensions have an mob health and stat multiplier in **addition** to the (tier)[https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers#tiers] multipliers!
+Some dimensions have an mob health and stat multiplier in **addition** to the [tier](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers#tiers) multipliers!
 
 ***
 
