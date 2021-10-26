@@ -24,5 +24,5 @@ Some dimensions have an mob health and stat multiplier in **addition** to the [t
 | Level Range | Dimension | Scaling Type | Tier | Drops Uniques? | Mob Health Multiplier | Mob Damage/Stat Multiplier | Loot Multiplier |
 | ----------- | --------- | ------------ | ---- | -------------- | --------------------- | -------------------------- | --------------- |
 | 30+ | [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) | To Player | 1 |  Yes | 1.0 | 1.0 | 1.0 |
-| 30-50 | [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) | To Player | 1 |  No | 1.0 | 1.0 | 1.0 |
-| 60+ | [Dimensional Dungeons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons) | To Player | 1 |  Yes | 1.0 | 1.0 | 1.0 |
+| 30-50 | [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) | To Player | 1 |  No | 1.0 | 1.5 | 1.0 |
+| 60+ | [Dimensional Dungeons](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons) | To Player | 1 |  Yes | 8.0 | 10.0 | 1.5 |
