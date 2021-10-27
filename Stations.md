@@ -40,7 +40,7 @@ Each modification you make will increase the instability of the equipment . Inst
 
 ## Map Device
 
-1. This allows you to activate the maps you have gathered, and sacrifice other maps to increase the Tier or Level of your current map. The maximum tier you can increase your map to is 5.
+1. This allows you to activate the maps you have gathered, and sacrifice other maps to increase the [tier](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers#tiers) or Level of your current map. The maximum tier you can increase your map to is 5.
 1. The map device requires 2500 fuel.
 1. The map device must be in a 13x13 block open space to use a map.
 1. Right click the device with the map to begin.
