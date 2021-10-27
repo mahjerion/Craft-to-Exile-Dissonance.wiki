@@ -1,4 +1,4 @@
-## Amalgalich (Level 1-100)
+## Amalgalich (Level 1-50)
 
 The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take this boss on alone! And beware, the Amalgalich has a one-shot succ move.
 
@@ -23,7 +23,7 @@ The Amalgalich is a massive undead that will constantly bombard targets with gia
 
 > **Phase 3**: The Amalgalich is hungry again, so you better run! This time giant balls of Darklings are lobbed around the arena, it is best to keep the Darklings at bay and just damage down the boss without getting eaten. If there are too many Geists or Epions left from Phase 2, the boss can and will eat these to regain health possibly putting it back into Phase 2, so keep those minions at bay!
 
-## Asmodeus (Level 1-100)
+## Asmodeus (Level 1-50)
 
 Asmodeus is known to be the mastermind behind any form of demonic invasion, sometimes even Rahovart falls in line.
 
@@ -48,7 +48,7 @@ This great demon, or devil, has a wide array of attacks and is capable of jumpin
 
 > **Phase 3:** The Astaroth will instead heal Asmodeus and Cacodemons are also summoned.
 
-## Rahovart (Level 1-100)
+## Rahovart (Level 1-50)
 
 As the lord of the Underworld, Rahovart's name alone strikes fear and terror into the hearts of even the most evil of beings.
 
