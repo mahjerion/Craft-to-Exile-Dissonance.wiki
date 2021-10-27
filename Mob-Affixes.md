@@ -43,3 +43,5 @@ The multipliers (denoted by 1.0x, etc.) is a relative indicator of how much of t
 | **of Thunder Strikes** | 750 | + Physical Dispersion* (1.0x) | + Lightning Damage (0.25x) | + Lightning Penetration (1.5x) |
 | **of Toxic Fumes** | 500 | + Fire Damage (0.25x) | + Nature Damage (0.25x) |
 | **of Venom Shock** | 500 | + Lightning Damage (0.25x) | + Nature Damage (0.25x) |
+
+_\* - Physical Dispersion converts all of the mob's physical damage to the element with the highest damage._
