@@ -1,5 +1,5 @@
 ![banner_gns](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/good_night_sleep.png)
-## Level 40 - 45
+## Level 40 - 45 (Tier 3)
 Options, options... Good Night's Sleep is the first "fork" in the path. Depending on your luck, your first entry into the sleep realm may be a Good Dream, or a Nightmare. The Good Dream dimension is a high fantasy, celestial land filled with positive energy. Here, you'll encounter unicorns, candy, and everything nice. On the other side, we have the Nightmare dimensions - an unholy sanctuary filled with demons and negative energy. It's recommended that you find your way to the Nightmare dimension if playing on a server, as the Good Dream dimension leads you to the [Tropics](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Tropics), which is a singleplayer-only dimension. The Nightmare dimension will bring you to the [Midnight](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Midnight).
 
 ## How To Get There
