@@ -4,7 +4,9 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 
 ***
 
-The multipliers (denoted by 1.0x, etc.) is a relative indicator of how much of the stat the mob is receiving. 1.0x is the standard.
+* The weight determines the chance that an affix is rolled, based against the weight of the other affixes.
+* The stats are the modifiers the mob receives if it rolls the affix.
+* The multipliers (denoted by 1.0x, etc.) are a relative indicator of how much of the stat the mob is receiving. 1.0x is the standard.
 
 ### Prefixes
 
