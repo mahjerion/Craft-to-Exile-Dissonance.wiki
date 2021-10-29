@@ -25,6 +25,6 @@ Some dimensions have an mob health and stat multiplier in **addition** to the [t
 | ----------- | --------- | ------------ | ---- | -------------- | --------------------- | -------------------------- | --------------- | --------------- |
 | 30+ | [Maps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) | Map* | Map* |  Yes | 1.0 | 1.0 | 1.0 |
 | 30-50 | [Mining Dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mining-Dimension) | To Player | 2 |  No | 1.5 | 1.5 | 1.0 |
-| 60+ | [Dimensional Dungeons (Group Zone)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons) | To Player | 5 |  Yes | 12.0 | 8.0 | 8.0 | 4.0 |
+| 60+ | [Dimensional Dungeons (Group Zone)](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Dimensional-Dungeons) | To Player | 5 |  Yes | 12.0 | 6.0 | 8.0 | 4.0 |
 
 _\* - map levels and tiers depend on the type of map rolled._
