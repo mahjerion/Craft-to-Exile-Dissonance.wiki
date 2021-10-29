@@ -10,18 +10,24 @@ Brief explanation of different defense options: magic shield acts as an addition
 
 | Slot | Type | Description |
 | ---- | ---- | ----------- |
-| Armour | Cloth | Typically for spell casters, these armours grant bonuses to magic shield. |
-| Armour | Leather | Defensive yet nimble, these armours grant bonuses to dodge. |
-| Armour | Plate | Heavy and sturdy, these armours grant bonuses to health and armour. |
+| Armour | Cloth | Typically for spell casters, these garments grant bonuses to magic shield. |
+| Armour | Leather | Defensive yet nimble, these grant bonuses to dodge. |
+| Armour | Plate | Heavy and sturdy, these grant bonuses to armour. |
 | Weapon | Sword | The sword is easy to use, provides a standard amount of damage, and provides life stealing properties. |
 | Weapon | Axe | The axe is slower and requires more energy, but tends to be more critical hit oriented. |
-| Weapon | Hammer | The hammer is heavy but hits with an area of effect. |
-| Weapon | Staff | Not suited for close combat, the staff provides bonuses to spell power and/or healing. |
-| Weapon | Crossbow | A ranged weapon that is energy efficient, but is outclassed by the bow in terms of raw damage. |
+| Weapon | Hammer | The hammer is heavy, deals a lot of damage, and hits with an area of effect. |
 | Weapon | Bow | The bow requires a lot of energy to be used, but is very powerful. |
+| Weapon | Crossbow | A ranged weapon that is energy efficient, but is outclassed by the bow in terms of raw damage. |
+| Weapon | Staff | Not suited for close combat, the slow-attacking staff (usually elemental) provides bonuses to spell power. |
+| Weapon | Wand | Unlike the staff, the wand is ideal for close combat and is purely physical. It also provides bonuses to heal power. |
+| Weapon | Dagger | This quick, but low damage weapon boasts the highest attack speed. It is a critical-based, elemental weapon ideal for melee/spell hybrids. |
 | Off-hand | Shield | The shield can be right clicked (held) to reduce damage taken. Upon a successful block, damage is reduced by 100%. On an "unsuccessful" block, damage is still reduced by 50%. |
 | Off-hand | Torch | Don't mistake these for vanilla torches. These provide stats when held in the off-hand. These torches are catered for stamina damage-oriented builds. |
-| Off-hand | Orb| These orbs can be held in the offhand to provide stats. Generally, these are meant for mages. |
+| Off-hand | Orb | These orbs can be held in the offhand to provide stats. Generally, these are meant for mages. |
+| Jewelry | Necklace | Necklaces provide flat bonuses to resource stats, such as health and mana. |
+| Jewelry | Ring | Rings provide resistances to the elements. Since you can wear two of them, their stats provided tend to be a bit lower.  |
+| Jewelry | Bracelet | Bracelets provide bonuses to resource regeneration, such as eenrgy regeneration. |
+| Jewelry | Charm | Charms are tiny adornments that can be worn to provide core stats (STR, DEX, WIS, etc.) |
 
 ## Special Types
 In Craft to Exile [Dissonance], there are three alternative types that gear can roll.
