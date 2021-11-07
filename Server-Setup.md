@@ -10,6 +10,7 @@ _Note: I recommend at least 3 GBs for your server if you're playing with a small
 
 ## Hosting A Server On Your PC
 Hosting a server on your PC is easy! I've set it up to be mostly plug and play.
+1. First, **make sure you have Java 8 or Java 11**. Java 16 will not work.
 1. Download the [server files](https://www.curseforge.com/minecraft/modpacks/crafttoexiledissonance/files).
 1. Extract the contents of the server files into a folder.
 1. If you're on Windows, run the 'start server.bat'. If you're on Linux or Mac, you can either create an .sh or .command file to run similar commands as the .bat (recommended), or you can run the 'forge-1.15.2-31.2.47.jar' (not recommended). For more instructions on how to create an .sh or .command file, see [here](https://docs.spongepowered.org/5.1.0/en/server/getting-started/launch-script.html). I recommend using the arguments included in the .bat file.
