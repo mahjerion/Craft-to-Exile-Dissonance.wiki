@@ -6,9 +6,9 @@ Stations allow the player to interact with **Mine and Slash** equipment in a var
 
 ## Equipment Repair Station
 
-This station allows you to repair your equipment using [ores](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Ores).
+This station allows you to repair your equipment using [ores](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Ores) and vanilla ingots.
 1. The top slot can hold a capacitor to lower the cost of repairing.
-1. The lower slot is the fuel (ore) input. It will consume any ores you place. You can only use the ores from **Mine and Slash**!
+1. The lower slot is the fuel (ore) input. It will consume any ores you place. You can use both ores from **Mine and Slash** AND **vanilla** ingots!
 1. The left area holds the items being repaired (input).
 1. The right area holds the repaired items (output).
 
