@@ -3,16 +3,7 @@ _Note: for any launcher you will need a valid Mojang Minecraft account. I will p
 ### I highly recommend the pasting the following arguments into your launcher, after the default args that come with your launcher, if any (make sure there are spaces between each argument):
 > -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
-## Installing with GDLauncher
-1. Download and install [GDLauncher here](https://gdevs.io/).
-1. Upon starting the launcher, you will be asked to log into your Minecraft account. GDLauncher also ensures that you have the correct version of Java and allocates an appropriate (4 GB) amount of RAM by default.
-1. Click the '+' button in the bottom left to add a new instance.
-1. Click 'Twitch' at the top of the window and search for Craft to Exile.
-1. Download the latest version. GDLauncher will automatically set everything up for you.
-1. After that, just click on the pack and you're ready to play!
-<p align="center">
-<img width=25% height=25% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
-</p>
+###### At this current time, please use CurseForge.
 
 ## Installing with CurseForge
 The CurseForge desktop app is relatively new program on the Overwolf platform. This will be replacing the old Twitch App.
@@ -25,6 +16,17 @@ The CurseForge desktop app is relatively new program on the Overwolf platform. T
 1. The first time you launch the modpack, CurseForge will install all the necessary components for you, then will ask you to log into your Minecraft account.
 <p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png"></p>
 <p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png"></p>
+
+## Installing with GDLauncher
+1. Download and install [GDLauncher here](https://gdevs.io/).
+1. Upon starting the launcher, you will be asked to log into your Minecraft account. GDLauncher also ensures that you have the correct version of Java and allocates an appropriate (4 GB) amount of RAM by default.
+1. Click the '+' button in the bottom left to add a new instance.
+1. Click 'Twitch' at the top of the window and search for Craft to Exile.
+1. Download the latest version. GDLauncher will automatically set everything up for you.
+1. After that, just click on the pack and you're ready to play!
+<p align="center">
+<img width=25% height=25% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
+</p>
 
 ## Installing with MultiMC
 
