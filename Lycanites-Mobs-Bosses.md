@@ -1,4 +1,4 @@
-## Amalgalich (Level 1-50)
+## Amalgalich (Level 30)
 
 The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take this boss on alone! And beware, the Amalgalich has a one-shot succ move.
 
@@ -23,7 +23,7 @@ The Amalgalich is a massive undead that will constantly bombard targets with gia
 
 > **Phase 3**: The Amalgalich is hungry again, so you better run! This time giant balls of Darklings are lobbed around the arena, it is best to keep the Darklings at bay and just damage down the boss without getting eaten. If there are too many Geists or Epions left from Phase 2, the boss can and will eat these to regain health possibly putting it back into Phase 2, so keep those minions at bay!
 
-## Asmodeus (Level 1-50)
+## Asmodeus (Level 45)
 
 Asmodeus is known to be the mastermind behind any form of demonic invasion, sometimes even Rahovart falls in line.
 
@@ -32,7 +32,7 @@ Asmodeus is known to be the mastermind behind any form of demonic invasion, some
 </p>
 
 ### Spawn Location
-Asmodeus must be summoned. Create an altar in the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether). An altar made of 5 Obsidian pillars, the 4 outside pillars are 4 blocks tall topped with Diamond Blocks and at the center, a 5 block tall pillar with an Aberrant Soulcube at its core. Upon activation with a Soulkey, the Asmodeus Boss Event will be activated.
+Asmodeus must be summoned. Create an altar in the [Good Dream dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep). An altar made of 5 Obsidian pillars, the 4 outside pillars are 4 blocks tall topped with Diamond Blocks and at the center, a 5 block tall pillar with an Aberrant Soulcube at its core. Upon activation with a Soulkey, the Asmodeus Boss Event will be activated.
 
 <p align="center">
 <img width="200" height="200" src="https://wiki.lycanitesmobs.com/_media/boss_altar:asmodeus_altar.png?w=200&tok=2704f4">
@@ -48,7 +48,7 @@ This great demon, or devil, has a wide array of attacks and is capable of jumpin
 
 > **Phase 3:** The Astaroth will instead heal Asmodeus and Cacodemons are also summoned.
 
-## Rahovart (Level 1-50)
+## Rahovart (Level 45)
 
 As the lord of the Underworld, Rahovart's name alone strikes fear and terror into the hearts of even the most evil of beings.
 
@@ -57,7 +57,7 @@ As the lord of the Underworld, Rahovart's name alone strikes fear and terror int
 </p>
 
 ### Spawn Location
-Rahovart must be summoned. Create an altar in the [Nether](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Nether).  An altar made of 5 Obsidian pillars, the 4 outside pillars are 4 blocks tall topped with Diamond Blocks and at the center, a 5 block tall pillar with a Demonic Soulcube at its core. Upon activation with a Soulkey, the Rahovart Boss Event will be activated.
+Rahovart must be summoned. Create an altar in the [Nightmare dimension](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Good-Night's-Sleep).  An altar made of 5 Obsidian pillars, the 4 outside pillars are 4 blocks tall topped with Diamond Blocks and at the center, a 5 block tall pillar with a Demonic Soulcube at its core. Upon activation with a Soulkey, the Rahovart Boss Event will be activated.
 
 <p align="center">
 <img width="200" height="200" src="https://wiki.lycanitesmobs.com/_media/boss_altar:rahovert_altar.png?w=200&tok=3665fa">
