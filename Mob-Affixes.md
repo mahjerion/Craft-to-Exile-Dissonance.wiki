@@ -23,7 +23,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **Prismatic** | 500 | + Frost Damage (0.1x) | + Fire Damage (0.1x) | + Lightning Damage (0.1x) | + Nature Damage (0.1x) | + Elemental Resists (0.5x) |
 | **Regenerative** | 1000 | + Health Regeneration (3.0x) | + Dodge (1.0x) |
 | **Resistant** | 1000 | + Armor (1.0x) | + Elemental Resists (1.5x) |
-| **Sanguine** | 750 | + Armor Penetration (3.0x) | + Life on Hit (1.0x) |
+| **Sanguine** | 750 | + Bleed (On Hit) | + Armor Penetration (3.0x) | + Life on Hit (1.0x) |
 | **Venomous** | 750 | + Weaken Curse Spell (On Damage Received)** | + Nature Resist (2.0x) |
 
 ### Suffixes
