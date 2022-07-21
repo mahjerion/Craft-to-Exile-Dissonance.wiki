@@ -13,18 +13,18 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | Affix | Weight | Stat I | Stat II | Stat III | Stat IV | Stat V |
 | ----- | ------ | ------ | ------- | -------- | ------- | ------- |
 | **Accurate** | 1000 | + Critical Hit Chance (2.0x) | + Critical Hit Damage (2.0x) |
-| **Cold** | 750 | + Chilling Recovery (On Damage Dealt) | + Frost Resist (2.0x) |
+| **Cold** | 750 | + Frost Nova Spell (On Damage Dealt)** | + Frost Resist (2.0x) |
 | **Deadly** | 1000 | + Physical Damage Percent (1.5x) | + Armor Penetration (2.0x) |
 | **Deterministic** | 750 | + Armor Penetration (1.0x) | + Critical Hit Chance (3.0x) |
 | **Evasive** | 1000 | + Dodge (3.0x) | + Dodge Percent (1.0x) |
-| **Flaming** | 750 | + Flame Sweep Spell (On Damage Dealt) | + Fire Resist (2.0x) |
-| **Lightning** | 750 | + Lightning Nova Spell (On Hit Received) | + Lightning Resist (2.0x) |
+| **Flaming** | 750 | + Flame Sweep Spell (On Damage Dealt)** | + Fire Resist (2.0x) |
+| **Lightning** | 750 | + Lightning Discharge Spell (On Damage Received)** | + Lightning Resist (2.0x) |
 | **Massive** | 1000 | + Health (1.0x) | + Health Percent (2.0x) | + Armor (1.0x) |
 | **Prismatic** | 500 | + Frost Damage (0.1x) | + Fire Damage (0.1x) | + Lightning Damage (0.1x) | + Nature Damage (0.1x) | + Elemental Resists (0.5x) |
 | **Regenerative** | 1000 | + Health Regeneration (3.0x) | + Dodge (1.0x) |
 | **Resistant** | 1000 | + Armor (1.0x) | + Elemental Resists (1.5x) |
 | **Sanguine** | 750 | + Armor Penetration (3.0x) | + Life on Hit (1.0x) |
-| **Venomous** | 750 | + Spell (On Damage Dealt) | + Nature Resist (2.0x) |
+| **Venomous** | 750 | + Weaken Curse Spell (On Damage Received)** | + Nature Resist (2.0x) |
 
 ### Suffixes
 
@@ -47,3 +47,11 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **of Venom Shock** | 500 | + Lightning Damage (0.25x) | + Nature Damage (0.25x) | + Lightning Resist (1.0x) | + Nature Resist (1.0x) |
 
 _\* - Physical Dispersion converts all of the mob's physical damage to the element with the highest damage._
+_\** - Spells are triggered when mobs deal damage or receive damage. Mob spell information can be found below.
+
+***
+### Mob Spells
+Frost Nova Spell - When mob deals damage, send out a nova of ice that deals damage around them in AOE.
+Flame Sweep Spell - When mob deals damage, spew forth flames in front of them to damage in AOE.
+Lightning Discharge Spell - When mob receives damage, send out a lightning nova that deals damage around them in AOE.
+Weaken Curse Spell - When mob receives damage, weaken the attacker with a curse that reduces physical damage, spell damage, armor, dodge, and resistances.
