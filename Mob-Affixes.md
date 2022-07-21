@@ -13,18 +13,18 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | Affix | Weight | Stat I | Stat II | Stat III | Stat IV | Stat V |
 | ----- | ------ | ------ | ------- | -------- | ------- | ------- |
 | **Accurate** | 1000 | + Critical Hit Chance (2.0x) | + Critical Hit Damage (2.0x) |
-| **Cold** | 750 | + Frost Damage (0.33x) | + Frost Resist (2.0x) |
+| **Cold** | 750 | + Chilling Recovery (On Damage Dealt) | + Frost Resist (2.0x) |
 | **Deadly** | 1000 | + Physical Damage Percent (1.5x) | + Armor Penetration (2.0x) |
 | **Deterministic** | 750 | + Armor Penetration (1.0x) | + Critical Hit Chance (3.0x) |
 | **Evasive** | 1000 | + Dodge (3.0x) | + Dodge Percent (1.0x) |
-| **Flaming** | 750 | + Fire Damage (0.33x) | + Fire Resist (2.0x) |
-| **Lightning** | 750 | + Lightning Damage (0.33x) | + Lightning Resist (2.0x) |
+| **Flaming** | 750 | + Flame Sweep Spell (On Damage Dealt) | + Fire Resist (2.0x) |
+| **Lightning** | 750 | + Lightning Nova Spell (On Hit Received) | + Lightning Resist (2.0x) |
 | **Massive** | 1000 | + Health (1.0x) | + Health Percent (2.0x) | + Armor (1.0x) |
 | **Prismatic** | 500 | + Frost Damage (0.1x) | + Fire Damage (0.1x) | + Lightning Damage (0.1x) | + Nature Damage (0.1x) | + Elemental Resists (0.5x) |
 | **Regenerative** | 1000 | + Health Regeneration (3.0x) | + Dodge (1.0x) |
 | **Resistant** | 1000 | + Armor (1.0x) | + Elemental Resists (1.5x) |
 | **Sanguine** | 750 | + Armor Penetration (3.0x) | + Life on Hit (1.0x) |
-| **Venomous** | 750 | + Nature Damage (0.33x) | + Nature Resist (2.0x) |
+| **Venomous** | 750 | + Spell (On Damage Dealt) | + Nature Resist (2.0x) |
 
 ### Suffixes
 
