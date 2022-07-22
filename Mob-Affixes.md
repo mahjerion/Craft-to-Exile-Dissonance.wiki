@@ -56,7 +56,7 @@ _\** - Spells are triggered when mobs deal damage or receive damage. Mob spell i
 
 **Flame Sweep Spell** - When mob deals damage, spew forth flames in front of them to damage in AOE.
 
-**Lightning Discharge Spell** - When mob deals damage, send out a lightning nova that deals damage around them in large AOE.
+**Lightning Discharge Spell** - When mob receives damage, send out a lightning nova that deals damage around them in large AOE.
 
 **Weaken Curse Spell** - When mob receives damage, weaken the attacker with a curse that reduces spell damage, cooldown reduction, and elemental resistances for about 10 seconds. The curse also applies a small Nature DoT on the attacker.
 
