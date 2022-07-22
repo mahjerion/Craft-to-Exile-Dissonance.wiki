@@ -47,7 +47,8 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **of Venom Shock** | 500 | + Lightning Damage (0.25x) | + Nature Damage (0.25x) | + Lightning Resist (1.0x) | + Nature Resist (1.0x) |
 
 _\* - Physical Dispersion converts all of the mob's physical damage to the element with the highest damage._
-_\** - Spells are triggered when mobs deal damage or receive damage. Mob spell information can be found below.
+
+_\** - Spells are triggered when mobs deal damage or receive damage. Mob spell information can be found below._
 
 ***
 ### Mob Spells
