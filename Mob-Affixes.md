@@ -18,7 +18,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **Deterministic** | 750 | + Armor Penetration (1.0x) | + Critical Hit Chance (3.0x) |
 | **Evasive** | 1000 | + Dodge (3.0x) | + Dodge Percent (1.0x) |
 | **Flame Casting** | 750 | + **Flame Sweep Spell** (On Damage Dealt)** | + Fire Resist (2.0x) |
-| **Lightning Casting** | 750 | + **Lightning Discharge Spell** (On Damage Dealt)** | + Lightning Resist (2.0x) |
+| **Lightning Casting** | 750 | + **Lightning Discharge Spell** (On Damage Received)** | + Lightning Resist (2.0x) |
 | **Massive** | 1000 | + Health (1.0x) | + Health Percent (2.0x) | + Armor (1.0x) |
 | **Prismatic** | 500 | + Frost Damage (0.1x) | + Fire Damage (0.1x) | + Lightning Damage (0.1x) | + Nature Damage (0.1x) | + Elemental Resists (0.5x) |
 | **Regenerative** | 1000 | + Health Regeneration (3.0x) | + Dodge (1.0x) |
