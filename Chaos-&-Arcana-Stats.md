@@ -1,10 +1,12 @@
-In Craft to Exile [Dissonance], mobs have a chance to roll affixes, which modify the mob's stats. The likelihood of receiving an affix depends on the [mobs rarity](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers#mob-rarities). In general, mobs of higher rarity have a higher chance of receiving an affix.
+In Craft to Exile [Dissonance], you can add specialized item traits known as Chaos stats or Major Arcana stats to your equipment using Chaos and Chaotic Wisp [currency](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Currency) orbs, respectively.
 
-The maximum number of affixes a mob can have at any time is 2 (a prefix + a suffix).
+Do note the following:
+* You may only have one Chaos or Major Arcana trait per item.
+* Some of the Chaos stats have **negative** effects such as the Clueless and Clumsy traits.
 
 ### Chaos
-| Affix | Equipment | Stat I | Stat II | Stat III | Stat IV | Stat V |
-| --- | --- | --- | --- | --- | --- | --- |
+| Trait | Equipment | Stat I | Stat II | Stat III | Stat IV |
+| --- | --- | --- | --- | --- | --- |
 | Armored | Any Except Weapons |
 | Assassin | Any Except Weapons |
 | Barbarian | Any Except Weapons |
@@ -32,8 +34,8 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | Weapon Master | Weapons Only |
 
 ### Major Arcana Chaos
-| Affix | Equipment | Stat I | Stat II | Stat III | Stat IV | Stat V |
-| --- | --- | --- | --- | --- | --- | --- |
+| Trait | Equipment | Stat I | Stat II | Stat III | Stat IV |
+| --- | --- | --- | --- | --- | --- |
 | Chariot | Armor Only |
 | Death | Armor Only |
 | Hanged Man | Armor Only |
