@@ -4,6 +4,8 @@ Do note the following:
 * You may only have one Chaos or Major Arcana trait per item.
 * Some of the Chaos stats have **negative** effects such as the Clueless and Clumsy traits.
 
+***
+
 ### Chaos
 | Trait | Equipment | Stat I | Stat II | Stat III | Stat IV |
 | --- | --- | --- | --- | --- | --- |
