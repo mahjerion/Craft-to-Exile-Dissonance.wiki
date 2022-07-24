@@ -28,7 +28,7 @@ In Craft to Exile [Dissonance], the max instability is 3000, and each currency w
 | ![stone2](https://i.imgur.com/oDkSoMT.png) | Stone of Hope | 2 | 0 | Transform any rarity equipment into higher rarity.
 | ![crystal2](https://i.imgur.com/sEYWcIB.png) | Crystal of Ascension | 2 | 5 | Increases item level.
 | ![schoolstuff](https://i.imgur.com/goe9r2K.png) | Painful Lesson | 2 | 0 | Transforms loot into exp bonus, times two.
-| ![orb5](https://i.imgur.com/KqQRmF0.png) | Chaos Orb | 2 | -25 | Permanently adds a [Chaos](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Chaos-&-Arcana-Stats) trait.
+| ![orb5](https://i.imgur.com/KqQRmF0.png) | Chaos Orb | 2 | -25 | Permanently adds a [Chaos](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Chaos-&-Arcana-Stats) stat.
 | ![orb6](https://i.imgur.com/h8migR4.png) | Orb of Forgetfulness | 3 | 10 | Clears runes and runewords from an item.
 | ![dust1](https://i.imgur.com/MZaNnbC.png) | Unearth Prefix | 3 | 25 | Adds a prefix.
 | ![dust2](https://i.imgur.com/rrHEsLW.png) | Unearth Suffix | 3 | 25 | Adds a suffix.
@@ -38,6 +38,6 @@ In Craft to Exile [Dissonance], the max instability is 3000, and each currency w
 | ![orb 7](https://i.imgur.com/yJBDNf5.png) | Orb of Prefix Blessing | 4 | 10 | Re-rolls the numbers of a prefix.
 | ![orb8](https://i.imgur.com/DfyJYzs.png) | Orb of Suffix Blessing | 4 | 10 | Re-rolls the numbers of a suffix.
 | ![orb9](https://i.imgur.com/rhXD482.png) | Orb of Unique Blessing | 4 | 100 | Re-rolls unique stat numbers.
-| ![wisp1](https://i.imgur.com/WPJEKYk.png) | Chaotic Wisp | 4 | 15 | Permanently adds a [Major Arcana](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Chaos-&-Arcana-Stats) trait.
+| ![wisp1](https://i.imgur.com/WPJEKYk.png) | Chaotic Wisp | 4 | 15 | Permanently adds a [Major Arcana](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Chaos-&-Arcana-Stats) stat.
 | ![key1](https://i.imgur.com/QkNufux.png) | Key of Unity | 4 | 40 | Adds a set to an item.
 | ![key2](https://i.imgur.com/7ARDTkP.png) | Key of New Dawn | 5 | 20 | Re-rolls an items set.
