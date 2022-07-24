@@ -26,3 +26,29 @@
 | Studious | Level 25-50, Armor Only |
 | Thunder Atronach | Any Except Weapons |
 | Weapon Master | Weapons Only |
+
+### Major Arcana Chaos
+| Affix | Equipment | Stat I | Stat II | Stat III | Stat IV | Stat V |
+| --- | --- | --- | --- | --- | --- | --- |
+| Chariot | Armor Only |
+| Death | Armor Only |
+| Hanged Man | Armor Only |
+| Hermit | Armor Only |
+| High Priestess | Armor Only |
+| Judgment | Armor Only |
+| Justice | Armor Only |
+| Strength | Armor Only |
+| Temperance | Armor Only |
+| The Devil | Armor Only |
+| The Emperor | Armor Only |
+| The Empress | Armor Only | 
+| The Fool | Armor Only | 
+| The Hierophant | Armor Only |
+| The Lovers | Armor Only |
+| The Magician | Armor Only | 
+| The Moon | Armor Only | 
+| The Star | Armor Only |
+| The Sun | Armor Only |
+| The World | Armor Only |
+| Tower | Armor Only |
+| Wheel of Fortune | Armor Only |
