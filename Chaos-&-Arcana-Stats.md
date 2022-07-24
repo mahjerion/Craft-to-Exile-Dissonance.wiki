@@ -2,7 +2,8 @@ In Craft to Exile [Dissonance], you can add specialized item stats known as Chao
 
 Do note the following:
 * You may only have one Chaos or Major Arcana Chaos stat per item.
-* Some of the Chaos stats have **negative** effects such as the Clueless and Clumsy stats.
+* Some of the Chaos stats have **negative** effects such as the Clueless and Clumsy stats. Stats with only penalties have been _italicized_.
+* All stats have equal weightings.
 
 ***
 
@@ -14,12 +15,12 @@ Do note the following:
 | Barbarian | Any Except Weapons |
 | Bulwark | Any Except Weapons | 
 | Clumsy Scholar | Any Except Weapons | 
-| Clueless | Jewelry Only |
-| Clumsy | Weapons Only |
-| Crippled | Any Except Weapons | 
-| Cursed | Weapons Only | 
+| _Clueless_ | Jewelry Only |
+| _Clumsy_ | Weapons Only |
+| _Crippled_ | Any Except Weapons | 
+| _Cursed_ | Weapons Only | 
 | Devoted | Armor Only |
-| Diseased | Any Except Weapons |
+| _Diseased_ | Any Except Weapons |
 | Earth Atronach | Any Except Weapons | 
 | Elemental | Any Except Weapons |
 | Fire Atronach | Any Except Weapons |
