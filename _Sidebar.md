@@ -28,7 +28,7 @@
 ### Mine and Slash Compendium
 * [Rarities & Tiers](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Rarities-&-Tiers)
 * Equipment Affixes
-* [Chaos & Arcana Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mob-Affixes)
+* [Chaos & Arcana Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Chaos-&-Arcana-Stats)
 * [Mob Affixes](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mob-Affixes)
 * Uniques
 * Runewords
