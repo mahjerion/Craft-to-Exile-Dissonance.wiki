@@ -31,7 +31,7 @@ Do note the following:
 | Resourceful | Any Except Weapons |
 | Seething | Weapons Only |
 | Stealthy | Any Except Weapons |
-| Studious | Level 25-50, Armor Only |
+| Studious | Level 10-50, Armor Only |
 | Thunder Atronach | Any Except Weapons |
 | Weapon Master | Weapons Only |
 
