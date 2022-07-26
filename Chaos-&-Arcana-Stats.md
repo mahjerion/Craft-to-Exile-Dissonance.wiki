@@ -8,7 +8,7 @@ Do note the following:
 
 ***
 
-### Chaos Stat
+### Chaos Stats
 | Trait | Equipment | Weight | Stat I | Stat II | Stat III |
 | --- | --- | --- | --- | --- | --- |
 | Armored | Any Except Weapons | 1000 | + Armor Percent (2.0x) |
@@ -40,7 +40,7 @@ Do note the following:
 | Studious | Level 10-50, Armor Only | 3000 | + Bonus Experience (3.0x) |
 | Weapon Master | Weapons Only | 1000 | + Physical Attack Damage Percent (1.5x) | + Critical Hit Chance Percent (1.0x) |
 
-### Major Arcana Chaos Stat
+### Major Arcana Chaos Stats
 | Trait | Equipment | Weight | Stat I | Stat II | Stat III | Stat IV |
 | --- | --- | --- | --- | --- | --- | --- |
 | Chariot | Armor Only | 50 | + Strength (1.0x) | + Intelligence (1.0x) | + Fire Attack Damage Percent (1.5x) |
