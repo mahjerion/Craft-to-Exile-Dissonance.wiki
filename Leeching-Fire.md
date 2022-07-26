@@ -1,3 +1,5 @@
+##### _Updated for 2.16.2_
+
 ### Welcome to the face-tanking, melee-slapping, fire-stick build of your dreams.
 
 ## Table of Contents
