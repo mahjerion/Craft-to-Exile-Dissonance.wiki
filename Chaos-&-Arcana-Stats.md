@@ -30,7 +30,7 @@ Do note the following:
 | Frost Atronach | Any Except Weapons | 1000 | + Frost Spell Damage (1.5x) | + Cooldown Reduction (1.5x) |
 | Golem | Any Except Weapons | 1000 | + Health Percent (3.0x) |
 | Holy | Any Except Weapons | 1000 | + Increased Healing (1.5x) | Faster Cast Rate (1.5x) |
-| Lightning Atronach | Any Except Weapons | 1000 | + Lightning Spell Damage (1.5x) | + 
+| Lightning Atronach | Any Except Weapons | 1000 | + Lightning Spell Damage (1.5x) | + Increased Area of Effect (1.0x) |
 | Lucky | Weapons Only | 1000 | + Bonus All Drops (1.0x) | + Critical Hit Chance (1.0x) |
 | Spiky | Weapons Only | 1000 | + Spell Damage (1.0x) | + Elemental Penetration (1.5x) |
 | Resourceful | Any Except Weapons | 1000 | + Cooldown Reduction (1.0x) | + Increased Duration (1.0x) |
