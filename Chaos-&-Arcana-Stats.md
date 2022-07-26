@@ -1,4 +1,4 @@
-In Craft to Exile [Dissonance], you can add specialized item stats known as Chaos stats or Major Arcana stats to your equipment using Chaos and Chaotic Wisp [currency](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Currency) orbs, respectively.
+In Craft to Exile [Dissonance], you can add specialized item stats known as Chaos stats or Major Arcana Chaos stats to your equipment using Chaos and Chaotic Wisp [currency](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Currency) orbs. Chaos orbs have a chance of applying Major Arcana stats, whereas Chaotic Wisp orbs will always apply a Major Arcana Chaos stat.
 
 Do note the following:
 * You may only have one Chaos or Major Arcana Chaos stat per item.
@@ -33,7 +33,7 @@ Do note the following:
 | Seething | Weapons Only |
 | Stealthy | Any Except Weapons |
 | Studious | Level 10-50, Armor Only |
-| Thunder Atronach | Any Except Weapons |
+| Lightning Atronach | Any Except Weapons |
 | Weapon Master | Weapons Only |
 
 ### Major Arcana Chaos Stat
