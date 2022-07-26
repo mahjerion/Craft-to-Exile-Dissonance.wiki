@@ -1,3 +1,5 @@
+##### _Updated for 2.16.2_
+
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#primer)
 1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker#masteries)
