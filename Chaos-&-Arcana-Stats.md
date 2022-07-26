@@ -9,8 +9,8 @@ Do note the following:
 ***
 
 ### Chaos Stat
-| Trait | Equipment | Weight | Stat I | Stat II | Stat III | Stat IV |
-| --- | --- | --- | --- | --- | --- | --- |
+| Trait | Equipment | Weight | Stat I | Stat II | Stat III |
+| --- | --- | --- | --- | --- | --- |
 | Armored | Any Except Weapons | 1000 | + Armor Percent (2.0x) |
 | Assassin | Any Except Weapons | 1000 | + 25% Chance Incr. Move Speed on Crit. |
 | Barbarian | Any Except Weapons | 1000 | + Physical Attack Damage Percent (2.0x) | _- Mana Regeneration Percent (0.5x)_ |
@@ -43,25 +43,26 @@ Do note the following:
 ### Major Arcana Chaos Stat
 | Trait | Equipment | Weight | Stat I | Stat II | Stat III | Stat IV |
 | --- | --- | --- | --- | --- | --- | --- |
-| Chariot | Armor Only | 50 |
-| Death | Armor Only | 50 |
-| Hanged Man | Armor Only | 50 |
-| Hermit | Armor Only | 50 |
-| High Priestess | Armor Only | 50 |
-| Judgment | Armor Only | 50 |
-| Justice | Armor Only | 50 |
-| Strength | Armor Only | 50 |
-| Temperance | Armor Only | 50 |
-| The Devil | Armor Only | 50 |
-| The Emperor | Armor Only | 50 |
-| The Empress | Armor Only | 50 |
-| The Fool | Armor Only | 50 |
-| The Hierophant | Armor Only | 50 |
-| The Lovers | Armor Only | 50 |
-| The Magician | Armor Only | 50 |
-| The Moon | Armor Only | 50 |
-| The Star | Armor Only | 50 |
-| The Sun | Armor Only | 50 |
-| The World | Armor Only | 50 |
-| Tower | Armor Only | 50 |
-| Wheel of Fortune | Armor Only | 50 |
+| Chariot | Armor Only | 50 | + Strength (1.0x) | + Intelligence (1.0x) | + Fire Attack Damage Percent (1.5x) |
+| Death | Armor Only | 50 | + Physical Attack Damage Percent (1.0x) | + Summon Damage (1.0x) | + Damage Over Time (1.0x) |
+| Hanged Man | Armor Only | 50 | _- Health Regeneration Percent (0.5x)_ | + Dodge (1.5x) | + Summon Damage (1.5x) |
+| Hermit | Armor Only | 50 | + Wisdom (1.0x) | + Critical Hit (0.75x) | + Nature Spell Damage (1.0x) |
+| High Priestess | Armor Only | 50 | + Intelligence (1.0x) | + Wisdom (1.0x) | + Frost Attack Damage Percent (1.5x) | + Frost Spell Damage (1.5x) |
+| Judgment | Armor Only | 50 | + Fire Penetration (1.0x) | + Lightning Penetration (1.0x) | + Spellsteal (0.75x) |
+| Justice | Armor Only | 50 | + Sword Damage (2.0x) | + Armor Penetration (1.0x) | + Lightning Attack Damage Percent (1.5x) |
+| Strength | Armor Only | 50 | + Strength (3.0x) | + Physical Attack Damage Percent (1.5x) |
+| Temperance | Armor Only | 50 | + Energy Regeneration (1.0x) | + Mana Regeneration (1.0x) | + Frost Penetration (1.0x) |
+| The Devil | Armor Only | 50 | + Health Regeneration (1.0x) | + Energy Regeneration (1.0x) | + Nature Spell Damage (1.0x) |
+| The Emperor | Armor Only | 50 | + Vitality (1.0x) | + Strength (1.0x) | + Nature Attack Damage Percent (1.5x) |
+| The Empress | Armor Only | 50 | + Armor (1.5x) | + Critical Damage Percent (0.75x) | + Nature Spell Damage (1.0x) |
+| The Fool | Armor Only | 50 | + Dexterity (2.0x) | + Critical Hit (0.75x) | + Physical Attack Damage Percent (1.0x) |
+| The Hierophant | Armor Only | 50 | + Wisdom (1.0x) | + Mana Multi (0.5x) | + Frost Spell Damage (1.0x) | + Lightning Spell Damage (1.0x) |
+| The Lovers | Armor Only | 50 | + Armor Penetration (1.5x) | + Elemental Penetration (1.5x) |
+| The Magician | Armor Only | 50 | + Intelligence (1.0x) | + Magic Shield Percent (0.5x) | + Lightning Spell Damage (1.5x) |
+| The Moon | Armor Only | 50 | + Stamina (1.0x) | + Health Percent (1.0x) | + Frost Resist (1.5x) |
+| The Sniper | Armor Only | 50 | + Dexterity (1.0x) | + Stamina (1.0x) | + Bow Damage (2.0x) | + Crossbow Damage (2.0x) |
+| The Star | Armor Only | 50 | + Health Regeneration (1.5x) | + Lightning Resist (1.0x) | + Bonus Experience (1.0x) |
+| The Sun | Armor Only | 50 | + Health Percent (1.0x) | + Energy (1.0x) | + Fire Spell Damage (1.0x) |
+| The World | Armor Only | 50 | + Vitality (1.0x) | + Wisdom (1.0x) | + Frost Attack Damage Percent (1.5x) | + Nature Attack Damage Percent (1.5x) |
+| Tower | Armor Only | 50 | + Damage Reduction (1.0x) | + Health Percent (0.5x) |
+| Wheel of Fortune | Armor Only | 50 | + Critical Hit (0.75x) | + Critical Damage (0.75x) | + Armor Penetration (1.0x) |
