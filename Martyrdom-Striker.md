@@ -42,11 +42,11 @@ And to a lesser extent:
 ## Masteries
 
 * Primary: Divine
-* Secondary: Unholy (Health Synergies), Nature (Tank), or Ocean (Support)
+* Secondary: Unholy (Damage/Health Synergy), Nature (Tank), or Ocean (Support)
 
-Obviously, you want to specialize in Divine for Martyrdom. Start with a single point in Purifying Fires to help with leveling from 1-10. After, you'll want to save points to max Martyrdom ASAP, followed by a single point into Anger. Then max Enrage, Anger, then Bravery. The rest is up to you - you can choose to grab Defend for extra Armor, or grab some heal spells. It's better to max Anger/Enrage before Bravery because the armor reduction will help out with Martyrdom damage much more than the Health boost from Bravery.
+Obviously, you want to specialize in Divine for Martyrdom. Start with a single point in Purifying Fires to help with leveling from 1-10. After, you'll want to save points to max Martyrdom and then Bravery ASAP, followed by a single point into Anger. Then max Enrage and then Anger. The rest is up to you - you can choose to grab Defend for extra Armor, or grab some heal spells. It's better to max Bravery before Enrage because of the large boost to Vitality and Health Regen.
 
-Secondary choice for your Mastery is really up to you. But the Unholy Mastery is fantastic for a health-based build.
+Secondary choice for your Mastery is really up to you. But the Unholy Mastery is fantastic for a health-based damage build.
 
 ### Level 31 Divine Tree
 ![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
@@ -54,10 +54,10 @@ Secondary choice for your Mastery is really up to you. But the Unholy Mastery is
 ## Talent Tree
 
 * We start with the left side instead of the bottom because it gives us access to Spell Damage nodes in the top while still giving us the same access to the Health Nodes in the bottom!
-* We want to take advantage of the fact that Martyrdom is *spell damage*. So your primary nodes of focus are Spell Damage nodes and Health nodes!
+* We want to take advantage of the fact that Martyrdom is considered *spell damage*. So your primary nodes of focus are Spell Damage nodes and Health nodes!
 * We also take advantage of Blood Mage - this way, we don't need to worry about upkeeping mana costs.
 * Vampire is dependent on your second tree. I would take it if you go Nature, just because Nature's Balm applies a regen that is _not_ affected by the -1000% Health Regen Multi, but Ocean's Nourishment buff _is_ (so I wouldn't take it with Ocean as a second tree).
-* I actually _don't_ like grabbing Overflowing Vitality except for the Ender Dragon fight. The reason for this is because Overflowing Vitality has a whopping -20% Multi on Health. But realistically, it's probably still good as you can weave basic attacks between Martyrdom casts. It's up to you!
+* I personally _don't_ like grabbing Overflowing Vitality except for the Ender Dragon fight. The reason for this is because Overflowing Vitality has a whopping -20% Multi on Health. But realistically, it's probably still good as you can weave basic attacks between Martyrdom casts. It's up to you!
 * Other possible nodes: Stout Defender, Steady Hand, Power Overwhelming.
 
 ### Level 40 Talent Tree
