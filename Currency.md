@@ -23,7 +23,7 @@ In Craft to Exile [Dissonance], the max instability is 3000, and each currency w
 | ![orb3](https://i.imgur.com/C5Jr1d6.png) | Orb of Transmutation | 0 | 0 | Transforms a common item.
 | ![orb4](https://i.imgur.com/DIua471.png) | Orb of Blessing | 0 | 25 | Re-rolls all numbers on an item
 | ![crystal1](https://i.imgur.com/F0RTPDz.png) | Crystal of Legend | 0 | 10 | Adds another secondary stat.
-| ![stone1](https://i.imgur.com/tPgwNQ3.png) | Stone of Corruption | 1 | 500 | Increases an items level by 2.
+| ![stone1](https://i.imgur.com/tPgwNQ3.png) | Stone of Corruption | 1 | 250 | Increases an items level by 5.
 | ![jar1](https://i.imgur.com/K4FHkWf.png) | Endless Road | 2 | 0 | Increases map tier.
 | ![stone2](https://i.imgur.com/oDkSoMT.png) | Stone of Hope | 2 | 0 | Transform any rarity equipment into higher rarity.
 | ![crystal2](https://i.imgur.com/sEYWcIB.png) | Crystal of Ascension | 2 | 5 | Increases item level.
