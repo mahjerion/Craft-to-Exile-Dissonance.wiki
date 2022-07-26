@@ -8,56 +8,56 @@ Do note the following:
 ***
 
 ### Chaos Stat
-| Trait | Equipment | Stat I | Stat II | Stat III | Stat IV |
-| --- | --- | --- | --- | --- | --- |
-| Armored | Any Except Weapons |
-| Assassin | Any Except Weapons |
-| Barbarian | Any Except Weapons |
-| Bulwark | Any Except Weapons | 
-| Clumsy Scholar | Any Except Weapons | 
-| _Clueless_ | Jewelry Only |
-| _Clumsy_ | Weapons Only |
-| _Crippled_ | Any Except Weapons | 
-| _Cursed_ | Weapons Only | 
-| Devoted | Armor Only |
-| _Diseased_ | Any Except Weapons |
-| Earth Atronach | Any Except Weapons | 
-| Elemental | Any Except Weapons |
-| Fire Atronach | Any Except Weapons |
-| Fleeting Wind | Any Except Weapons |
-| Frost Atronach | Any Except Weapons |
-| Golem | Any Except Weapons |
-| Holy | Any Except Weapons |
-| Lucky | Weapons Only |
-| Resourceful | Any Except Weapons |
-| Seething | Weapons Only |
-| Stealthy | Any Except Weapons |
-| Studious | Level 10-50, Armor Only |
-| Lightning Atronach | Any Except Weapons |
-| Weapon Master | Weapons Only |
+| Trait | Equipment | Weight | Stat I | Stat II | Stat III | Stat IV |
+| --- | --- | --- | --- | --- | --- | --- |
+| Armored | Any Except Weapons | 1000 |
+| Assassin | Any Except Weapons | 1000 |
+| Barbarian | Any Except Weapons | 1000 |
+| Bulwark | Any Except Weapons | 1000 |
+| Clumsy Scholar | Any Except Weapons | 1000 |
+| _Clueless_ | Jewelry Only | 3000 |
+| _Clumsy_ | Weapons Only | 500 |
+| _Crippled_ | Armor Only | 4000 |
+| _Cursed_ | Weapons Only | 500 |
+| Devoted | Armor Only | 1000 |
+| Diseased | Any Except Weapons | 1000 |
+| Earth Atronach | Any Except Weapons | 1000 |
+| Elemental | Any Except Weapons | 1000 |
+| Fire Atronach | Any Except Weapons | 1000 |
+| Fleeting Wind | Any Except Weapons | 1000 |
+| Frost Atronach | Any Except Weapons | 1000 |
+| Golem | Any Except Weapons | 1000 |
+| Holy | Any Except Weapons | 1000 |
+| Lucky | Weapons Only | 1000 |
+| Resourceful | Any Except Weapons | 1000 |
+| Seething | Weapons Only | 1000 |
+| Stealthy | Any Except Weapons | 1000 |
+| Studious | Level 10-50, Armor Only | 3000 |
+| Lightning Atronach | Any Except Weapons | 1000 |
+| Weapon Master | Weapons Only | 1000 |
 
 ### Major Arcana Chaos Stat
-| Trait | Equipment | Stat I | Stat II | Stat III | Stat IV |
-| --- | --- | --- | --- | --- | --- |
-| Chariot | Armor Only |
-| Death | Armor Only |
-| Hanged Man | Armor Only |
-| Hermit | Armor Only |
-| High Priestess | Armor Only |
-| Judgment | Armor Only |
-| Justice | Armor Only |
-| Strength | Armor Only |
-| Temperance | Armor Only |
-| The Devil | Armor Only |
-| The Emperor | Armor Only |
-| The Empress | Armor Only | 
-| The Fool | Armor Only | 
-| The Hierophant | Armor Only |
-| The Lovers | Armor Only |
-| The Magician | Armor Only | 
-| The Moon | Armor Only | 
-| The Star | Armor Only |
-| The Sun | Armor Only |
-| The World | Armor Only |
-| Tower | Armor Only |
-| Wheel of Fortune | Armor Only |
+| Trait | Equipment | Weight | Stat I | Stat II | Stat III | Stat IV |
+| --- | --- | --- | --- | --- | --- | --- |
+| Chariot | Armor Only | 50 |
+| Death | Armor Only | 50 |
+| Hanged Man | Armor Only | 50 |
+| Hermit | Armor Only | 50 |
+| High Priestess | Armor Only | 50 |
+| Judgment | Armor Only | 50 |
+| Justice | Armor Only | 50 |
+| Strength | Armor Only | 50 |
+| Temperance | Armor Only | 50 |
+| The Devil | Armor Only | 50 |
+| The Emperor | Armor Only | 50 |
+| The Empress | Armor Only | 50 |
+| The Fool | Armor Only | 50 |
+| The Hierophant | Armor Only | 50 |
+| The Lovers | Armor Only | 50 |
+| The Magician | Armor Only | 50 |
+| The Moon | Armor Only | 50 |
+| The Star | Armor Only | 50 |
+| The Sun | Armor Only | 50 |
+| The World | Armor Only | 50 |
+| Tower | Armor Only | 50 |
+| Wheel of Fortune | Armor Only | 50 |
