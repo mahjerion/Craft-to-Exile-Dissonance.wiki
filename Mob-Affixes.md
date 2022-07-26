@@ -14,7 +14,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | ----- | ------ | ------ | ------- | -------- | ------- | ------- |
 | **Accurate** | 1000 | + Critical Hit Chance (2.0x) | + Critical Hit Damage (2.0x) |
 | **Cold Casting** | 750 | + **Frost Nova Spell** (On Damage Dealt)** | + Frost Resist (2.0x) |
-| **Deadly** | 1000 | + Physical Damage Percent (1.5x) | + Armor Penetration (2.0x) |
+| **Deadly** | 1000 | + Physical Attack Damage Percent (1.5x) | + Armor Penetration (2.0x) |
 | **Deterministic** | 750 | + Armor Penetration (1.0x) | + Critical Hit Chance (3.0x) |
 | **Evasive** | 1000 | + Dodge (3.0x) | + Dodge Percent (1.0x) |
 | **Flame Casting** | 750 | + **Flame Sweep Spell** (On Damage Dealt)** | + Fire Resist (2.0x) |
