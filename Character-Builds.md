@@ -11,7 +11,7 @@ In each of the build guides you'll find the following:
 1. **Masteries** Guide - showing you what spells to prioritize and which secondary tree to get.
 1. **Talent Tree** Guide - giving you a rough outline of paths to take and which Gamechanger nodes are key to the build.
 1. **Equipment** Guide - Not necessarily the exact gears to wear, but the types of stats to look out for, and possibly key uniques to making the build work.
-1. **What To Do After** - For starter builds, this is where you'll find what builds you can easily transition into or what to do next.
+1. **What To Do After** - For some builds, this is where you'll find what builds you can easily transition into or what to do next.
 
 Also, check out Pari's extensive document on Ocean combinations [here](https://docs.google.com/document/d/1UiE6QXzdgU1l1S20q1BKsaeOpftnfPlRQKYCmpBgPHE/edit)!
 
