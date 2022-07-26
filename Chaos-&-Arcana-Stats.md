@@ -52,7 +52,7 @@ Do note the following:
 | Justice | Armor Only | 50 | + Sword Damage (2.0x) | + Armor Penetration (1.0x) | + Lightning Attack Damage Percent (1.5x) |
 | Strength | Armor Only | 50 | + Strength (3.0x) | + Physical Attack Damage Percent (1.5x) |
 | Temperance | Armor Only | 50 | + Energy Regeneration (1.0x) | + Mana Regeneration (1.0x) | + Frost Penetration (1.0x) |
-| The Devil | Armor Only | 50 | + Health Regeneration (1.0x) | + Energy Regeneration (1.0x) | + Nature Spell Damage (1.0x) |
+| The Devil | Armor Only | 50 | + Health Regeneration (1.0x) | + Energy Regeneration (1.0x) | + Fire Spell Damage (1.0x) |
 | The Emperor | Armor Only | 50 | + Vitality (1.0x) | + Strength (1.0x) | + Nature Attack Damage Percent (1.5x) |
 | The Empress | Armor Only | 50 | + Armor (1.5x) | + Critical Damage Percent (0.75x) | + Nature Spell Damage (1.0x) |
 | The Fool | Armor Only | 50 | + Dexterity (2.0x) | + Critical Hit (0.75x) | + Physical Attack Damage Percent (1.0x) |
