@@ -39,7 +39,7 @@ I usually do a 2:1 or 3:1 ratio. You may need to adjust for equipment stat requi
 * Primary: Storm
 * Secondary: Ocean
 
-Save your points and unlock Lightning Totem _and_ Chilling Field at level 10. At level 15 you will be able to put points into Totem Static, Static (effect), and Galvanic Arc. This is when the build starts to take off. Make sure to max out Galvanic Arc before Lightning Spear! Slow enemies with Chilling Field, apply Static using Lightning Totem, and finish off stragglers with Lightning Spear + Galvanic Arc. You can also grab Electric Prowess (Lightning Spear Synergy) to help with sustain.
+Put a single point into Lightning Spear to begin with. Save your points and unlock Lightning Totem _and_ Chilling Field simultaneously at level 5. At level 10 you will be able to put points into Totem Static, Static (effect), and Lightning Spear's Galvanic Arc synergy. This is when the build starts to take off. Make sure to max out Galvanic Arc before Lightning Spear! Slow enemies with Chilling Field, apply Static using Lightning Totem, and finish off stragglers with Lightning Spear + Galvanic Arc. You can also grab Electric Prowess (Lightning Spear Synergy) to help with sustain.
 
 You will want to grab Quick Charge and Recharge. Have at least a single point in Recharge, and put many points into Quick Charge!
 
