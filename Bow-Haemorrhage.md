@@ -48,7 +48,7 @@ Your stats are going to be dependent on what playstyle you're able to fit at the
 Start working on your Mastery level in your spell tree (always keep the amounts of points you invested equal to your current level), start with a point in Double Shot. Double Shot is a great starter spell since you can quickly weave it in between basic attacks. Following the quest guide can get you to level 15 or so without many troubles early on.
 
 ### Post-Bleed:
-Once you can, start putting points into Arrow Barrage. Arrow Barrage is amazing at applying a lot of stacks. Once you have access to the Bleed node, you want to start transitioning your stats to the above stated. Any "Attack Spell" that states it can proc on-hit can also proc bleed, so be mindful of that in your rotations of skills. Be aware that the Wounds passive can also have a nice increase in DPS DoT from the buffs we will be getting in the Talent tree. 
+Once you can, start putting points into Arrow Barrage. Arrow Barrage is amazing at applying a lot of stacks of bleed. Once you have access to the Bleed node, you want to start transitioning your stats to the above stated. Any "Attack Spell" that states it can proc on-hit can also proc bleed, so be mindful of that in your rotations of skills. Be aware that the Wounds passive can also have a nice increase in DPS DoT from the buffs we will be getting in the Talent tree. You can also put points into Arrow Storm, which can apply bleed AND wounds stacks on large groups of enemies.
 
 ### Level 55 Hunting + Divine Trees
 ![55 tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/bleed%20bow/bleed%20bow%2050.png)
