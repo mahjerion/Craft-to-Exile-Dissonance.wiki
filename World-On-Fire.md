@@ -1,3 +1,5 @@
+##### _Updated for 2.16.2_
+
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire#primer)
 1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire#masteries)
