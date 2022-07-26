@@ -79,4 +79,4 @@ Once you reach level 40, you will be able to put points into the Stray Currents 
 
 ## What To Do After
 
-To be honest, Battery Fusillade is a pretty powerful end-game spell already. And this build provides plenty of defenses for mapping. You could opt to go for Magic Shield at this point to have more eHP, and/or start building towards crit.
+To be honest, these spells are pretty powerful end-game already. And this build provides plenty of defenses for mapping. You could opt to go for Magic Shield at this point to have more eHP, and/or start building towards crit.
