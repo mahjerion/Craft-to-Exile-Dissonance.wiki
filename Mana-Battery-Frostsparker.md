@@ -47,9 +47,7 @@ You will want to max out Recharge as soon as possible to help with sustain. Have
 
 Eventually unlock Power Surge at level 35. We don't want Critical Surge because we're using the Power Overwhelming Talent Tree node.
 
-Once you reach about level 55, you will be able to unlock Battery Fusillade + Overcharge. This spell will usually melt small groups of enemies and is fantastic for maps. You may also want to grab Electrical Discharge if you find yourself having trouble with single target DPS.
-
-After maxing Battery Fusillade and its synergy, you can slowly work on maxing out the other spells. Feel free to experiment from that point on!
+Once you reach level 40, you will be able to put points into the Stray Currents Synergy. It is recommended you max this out before maxing out Power Surge. From this point on, you can slowly max out the spells to improve your overall damage!
 
 ### Level 30 Storm + Ocean Trees
 ![30 mastery](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/mana%20battery%2030.png)
