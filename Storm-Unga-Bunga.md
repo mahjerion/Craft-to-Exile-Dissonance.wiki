@@ -42,15 +42,15 @@ _Optionally: Drop Quick Charge in favor of Static._
 ### Level 30 Storm Tree
 ![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
 
-In the Divine tree, you would only grab Wizardry buff for further boosts to your stats and some extra Cooldown Reduction. Optionally, you can grab Charge for a dash spell. This is purely used for free fireworks to power Elytra flight.
-
 ### Level 70 Storm + Divine Trees
 ![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
 
-Alternatively, you can opt into Unholy rather than Divine if you wish for a stronger secondary tree. You have an early heal via Unholy Meditation, while Flesh & Mind Sacrifice offers a massive boost in damage at the cost of some defensive survivability.
+In the Divine tree, you would only grab Wizardry buff for further boosts to your stats and some extra Cooldown Reduction. Optionally, you can grab Charge for a dash spell. This is purely used for free fireworks to power Elytra flight.
 
 ### Level 70 Storm + Unholy Trees
 ![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
+
+Alternatively, you can opt into Unholy rather than Divine if you wish for a stronger secondary tree. You have an early heal via Unholy Meditation, while Flesh & Mind Sacrifice offers a massive boost in damage at the cost of some defensive survivability.
 
 ## Talent Tree
 
