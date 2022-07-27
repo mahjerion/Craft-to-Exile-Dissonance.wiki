@@ -1,4 +1,4 @@
-##### _Updated for 2.16.2_
+##### _Updated for 2.16.3_
 
 ### Are you looking to bleed your enemies out from a distance while healing from their suffering? A little sadistic, but do I have the build for you!
 
