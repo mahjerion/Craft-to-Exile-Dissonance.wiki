@@ -1,4 +1,4 @@
-##### _Updated for 2.16.2_
+##### _Updated for 2.16.3_
 
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner#primer)
