@@ -68,6 +68,8 @@ Power Surge provides a nice boost to Elemental Spell Damage which affects Fire I
 
 ## Talent Tree
 
+Note that depending on your gear, you may need to grab Blood Mage at a later level if you are unable to sustain the blood costs of your abilities. Make sure to grab Health Regeneration and Life/Spellsteal where you can.
+
 ### Level 55 Talent Tree
 ![55 talent](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/leeching%20fire%20talent%2055.png)
 
