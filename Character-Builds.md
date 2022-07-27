@@ -23,6 +23,8 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 [Cinder's Leeching Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Leeching-Fire) - this face-tanking, melee-slapping, fire-stick build is a sure*fire* way to light up your day. This build scales defenses with damage by focusing on Lifesteal and its ability to be extremely bursty.
 
+[PieSauce's Storm Unga Bunga](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Storm-Unga-Bunga) - if you're looking to faceroll your keyboard with the highest lightning damage you could possibly muster up, look no further! This pure-damage build utilizes huge bonuses to lightning damage and synergies with mana to provide maximum output, while retaining some defensive structure in the form of Mana Battery.
+
 ### Spellcaster
 
 [Mahj's Mana Battery Frostsparker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker) - this spell-slinging build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
