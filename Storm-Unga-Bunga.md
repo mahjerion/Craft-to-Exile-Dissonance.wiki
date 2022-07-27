@@ -40,15 +40,15 @@ _Optionally: Drop Quick Charge in favor of Static._
 
 
 ### Level 30 Storm Tree
-![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
+![30 storm tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/unga%20bunga/30-spell-tree.png)
 
 ### Level 70 Storm + Divine Trees
-![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
+![70 storm divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/unga%20bunga/70-divine-tree.png)
 
 In the Divine tree, you would only grab Wizardry buff for further boosts to your stats and some extra Cooldown Reduction. Optionally, you can grab Charge for a dash spell. This is purely used for free fireworks to power Elytra flight.
 
 ### Level 70 Storm + Unholy Trees
-![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
+![70 storm unholy tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/unga%20bunga/70-unholy-tree.png)
 
 Alternatively, you can opt into Unholy rather than Divine if you wish for a stronger secondary tree. You have an early heal via Unholy Meditation, while Flesh & Mind Sacrifice offers a massive boost in damage at the cost of some defensive survivability.
 
@@ -62,11 +62,11 @@ Alternatively, you can opt into Unholy rather than Divine if you wish for a stro
 
 
 ### Level 40 Talent Tree
-![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2040.png)
+![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/unga%20bunga/40-talent.png)
 
 ### Level 80 Talent Tree
 _Refer to the level 40 tree for the first half._
-![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2080.png)
+![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/unga%20bunga/80-talent.png)
 
 ## Equipment
 
