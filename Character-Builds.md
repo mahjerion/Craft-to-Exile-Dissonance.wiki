@@ -1,6 +1,6 @@
 # General Tips & How To Use This Page
 * Keep in mind, experimentation is unavoidable. Respec. potions are relatively cheap to craft.
-* Starting at level 10, you gain access to a second Mastery tree. You can only choose two!
+* Starting at level 10, you gain access to a second Mastery tree.
 * At max level (120), you will gain access to a third Mastery tree.
 * Keep your total Mastery level equal to your level. Putting points into Mastery provides raw stats such as Mana, Health, Regeneration, etc. By putting one point into the Mastery tree per level, you'll be left with one point per level to spend on spells.
 
