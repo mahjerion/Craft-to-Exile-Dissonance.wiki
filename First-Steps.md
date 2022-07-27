@@ -25,6 +25,7 @@ Craft to Exile [Dissonance] was intended for group play. Luckily, partying is im
 1. You will need to recreate your party every time you all relog.
 
 Some things to note about partying:
-* Party experience share only applies to members within 100 blocks of the killer and within the same dimension.
+* Party experience share only applies to members within 100 blocks of the killer and within the same dimension. 
 * For each additional party member, you will receive an additional 20% experience boost per kill. Eg. party of 3, a kill would provide 140% experience, which would be split 3 ways.
+* The bonus experience caps at an additional 100% experience (so 200% per kill), which is a party of 6. If a player leaves the vicinity or dimension, the split will be adjusted accordingly to the remaining nearby members.
 * Experience level penalty is determined on an individual basis. Experience is split, and then the penalty is calculated for each player based on their level difference to the mob.
