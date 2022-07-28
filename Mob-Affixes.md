@@ -40,6 +40,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **of Retribution** | 500 | + Fire Damage (0.25x) | + Lightning Damage (0.25x) | + Fire Resist (1.0x) | + Lightning Resist (1.0x) |
 | **of Rock Skin** | 1000 | + Armor (2.0x) | + Armor Percent (3.0x) |
 | **of Scalding** | 500 | + Frost Damage (0.25x) | + Fire Damage (0.25x) | + Frost Resist (1.0x) | + Fire Resist (1.0x) |
+| **of Speed** | 750 | + **Speed Spell** (On Damage Received)** | + Dodge (1.0x) |
 | **of the Cobra** | 750 | + Physical Dispersion* (1.0x) | + Nature Damage (0.25x) | + Nature Penetration (1.5x) | + Nature Resist (1.0x) |
 | **of the Sniper** | 1000 | + Armor Penetration (1.5x) | + Critical Hit Damage (1.5x) | + Armor (1.0x) |
 | **of Thunder Strikes** | 750 | + Physical Dispersion* (1.0x) | + Lightning Damage (0.25x) | + Lightning Penetration (1.5x) | + Lightning Resist (1.0x) |
@@ -61,3 +62,5 @@ _\** - Spells are triggered when mobs deal damage or receive damage. Mob spell i
 **Weaken Curse Spell** - When mob receives damage, weaken the attacker with a curse that reduces spell damage, cooldown reduction, and elemental resistances for about 10 seconds. The curse also applies a small Nature DoT on the attacker.
 
 **Bloody Strike Spell** - When mob deals damage, apply 2 bleed stacks to targets in front of them.
+
+**Speed Spell** - When mob received damage, apply a speed and haste buff to it.
