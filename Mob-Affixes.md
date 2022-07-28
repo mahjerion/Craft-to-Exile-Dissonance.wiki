@@ -63,4 +63,4 @@ _\** - Spells are triggered when mobs deal damage or receive damage. Mob spell i
 
 **Bloody Strike Spell** - When mob deals damage, apply 2 bleed stacks to targets in front of them.
 
-**Speed Spell** - When mob received damage, apply a speed and haste buff to it.
+**Speed Spell** - When mob received damage, apply a speed buff to it.
