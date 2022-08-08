@@ -26,7 +26,7 @@ Brief explanation of different defense options: magic shield acts as an addition
 | Off-hand | Orb | These orbs can be held in the offhand to provide stats. Generally, these are meant for mages. |
 | Jewelry | Necklace | Necklaces provide flat bonuses to resource stats, such as health and mana. |
 | Jewelry | Ring | Rings provide resistances to the elements. Since you can wear two of them, their stats provided tend to be a bit lower.  |
-| Jewelry | Bracelet | Bracelets provide bonuses to resource regeneration, such as eenrgy regeneration. |
+| Jewelry | Bracelet | Bracelets provide bonuses to resource regeneration, such as energy regeneration. |
 | Jewelry | Charm | Charms are tiny adornments that can be worn to provide core stats (STR, DEX, WIS, etc.) |
 
 ## Special Types
