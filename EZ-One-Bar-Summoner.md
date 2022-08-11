@@ -1,12 +1,12 @@
 ##### _Updated for 2.18.0_
 
 ## Table of Contents
-1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/One-Bar-EZ-Summoner#primer)
-1. [Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/One-Bar-EZ-Summoner#stats)
-1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/One-Bar-EZ-Summoner#masteries)
-1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/One-Bar-EZ-Summoner#talent-tree)
-1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/One-Bar-EZ-Summoner#equipment)
-1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/One-Bar-EZ-Summoner#what-to-do-after)
+1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#primer)
+1. [Stats](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#stats)
+1. [Masteries](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#masteries)
+1. [Talent Tree](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#talent-tree)
+1. [Equipment](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#equipment)
+1. [What To Do After](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#what-to-do-after)
 
 ## Primer
 
