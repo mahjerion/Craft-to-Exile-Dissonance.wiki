@@ -1,4 +1,4 @@
-##### _Updated for 2.16.3_
+##### _Updated for 2.18.0_
 
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#primer)
@@ -67,6 +67,8 @@ Secondary choice for your Mastery is really up to you. But the Unholy Mastery is
 
 ### Level 80 Talent Tree
 ![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2080.png)
+
+_The 2.18.0 tree changes don't change this build._
 
 ## Equipment
 
