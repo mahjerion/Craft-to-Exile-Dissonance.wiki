@@ -1,4 +1,4 @@
-##### _Updated for 2.18.0_
+##### _Updated for 2.18.0b_
 
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner#primer)
@@ -50,8 +50,11 @@ Obviously, you want to specialize in Divine for Martyrdom. Start with a single p
 
 Secondary choice for your Mastery is really up to you. But the Unholy Mastery is fantastic for a health-based damage build.
 
-### Level 31 Divine Tree
-![31 divine tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%20spell%2030.png)
+### Level 40 Unholy + Hunting Trees
+![40 trees](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/pure%20summoner/mastery%2040.png)
+
+### Level 80 Unholy + Hunting Trees
+![80 trees](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/pure%20summoner/mastery%2080.png)
 
 ## Talent Tree
 
@@ -63,12 +66,10 @@ Secondary choice for your Mastery is really up to you. But the Unholy Mastery is
 * Other possible nodes: Stout Defender, Steady Hand, Power Overwhelming.
 
 ### Level 40 Talent Tree
-![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2040.png)
+![40 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/pure%20summoner/talent%2040.png)
 
 ### Level 80 Talent Tree
-![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/martyrdom%2080.png)
-
-_The 2.18.0 tree changes don't change this build._
+![80 talent tree](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/builds/pure%20summoner/talent%2080.png)
 
 ## Equipment
 
