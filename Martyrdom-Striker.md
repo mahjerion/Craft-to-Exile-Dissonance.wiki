@@ -55,7 +55,7 @@ Secondary choice for your Mastery is really up to you. But the Unholy Mastery is
 
 ## Talent Tree
 
-* We start with the left side instead of the bottom because it gives us access to Spell Damage nodes in the top while still giving us the same access to the Health Nodes in the bottom!
+* We start with the left side instead of the bottom because it gives us access to Spell Damage nodes in the top while still giving us the same access to the Health nodes in the bottom!
 * We want to take advantage of the fact that Martyrdom is considered *spell damage*. So your primary nodes of focus are Spell Damage nodes and Health nodes!
 * We also take advantage of Blood Mage - this way, we don't need to worry about upkeeping mana costs.
 * Vampire is dependent on your second tree. I would take it if you go Nature, just because Nature's Balm applies a regen that is _not_ affected by the -1000% Health Regen Multi, but Ocean's Nourishment buff _is_ (so I wouldn't take it with Ocean as a second tree).
