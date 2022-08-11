@@ -1,4 +1,4 @@
-##### _Updated for 2.18.0_
+##### _Updated for 2.18.0b_
 
 ## Table of Contents
 1. [Primer](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker#primer)
