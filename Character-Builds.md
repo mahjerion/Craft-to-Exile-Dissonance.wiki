@@ -39,4 +39,6 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 ### Summoner
 
+[Mahj's EZ One-Bar Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/EZ-One-Bar-Summoner) - utilize two nodes that provide substantial cooldown reduction and summon damage to bring out an army of Zombies, Skeletons, and Wolves! This really easy to play build only requires you to upkeep your summons and apply one buff to them!
+
 [Mahj's Icy Burst Summoner](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Icy-Burst-Summoner) - summon zombies, and scale your damage with magic shield while applying plenty of DoTs and crowd controls. This build takes advantage of summons triggering on-attack effects such as Arctic Breath and Soul Shred!
