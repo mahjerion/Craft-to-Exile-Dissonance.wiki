@@ -32,22 +32,22 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | ----- | ------ | ------ | ------- | -------- | -------- |
 | **of Conductivity** | 500 | + Frost Damage (0.25x) | + Lightning Damage (0.25x) | + Frost Resist (1.0x) | + Lightning Resist (1.0x) |
 | **of Elemental Resistance** | 1000 | + Elemental Resists (3.0x) |
-| **of Harsh Winter** | 750 | + Physical Dispersion* (1.0x) | + Frost Damage (0.25x) | + Frost Penetration (1.5x) | + Frost Resist (1.0x) |
+| **of Harsh Winter** | 750 | + Phys Damage Gained as Frost Damage (2.0x)* | + Frost Penetration (1.5x) | + Frost Resist (1.0x) |
 | **of Leeching** | 1000 | + Lifesteal (3.0x) | + Life On Hit (1.0x) | + Armor (1.0x) |
 | **of Liquid Death** | 500 | + Frost Damage (0.25x) | + Nature Damage (0.25x) | + Frost Resist (1.0x) | + Nature Resist (1.0x) |
 | **of Mountains** | 1000 | + Health (3.0x) | + Armor (1.0x) |
-| **of Raging Volcano** | 750 | + Physical Dispersion* (1.0x) | + Fire Damage (0.25x) | + Fire Penetration (1.5x) | + Fire Resist (1.0x) |
+| **of Raging Volcano** | 750 | + Phys Damage Gained as Fire Damage (2.0x)* | + Fire Penetration (1.5x) | + Fire Resist (1.0x) |
 | **of Retribution** | 500 | + Fire Damage (0.25x) | + Lightning Damage (0.25x) | + Fire Resist (1.0x) | + Lightning Resist (1.0x) |
 | **of Rock Skin** | 1000 | + Armor (2.0x) | + Armor Percent (3.0x) |
 | **of Scalding** | 500 | + Frost Damage (0.25x) | + Fire Damage (0.25x) | + Frost Resist (1.0x) | + Fire Resist (1.0x) |
 | **of Speed Casting** | 750 | + **Speed Spell** (On Damage Received)** | + Dodge (1.0x) |
-| **of the Cobra** | 750 | + Physical Dispersion* (1.0x) | + Nature Damage (0.25x) | + Nature Penetration (1.5x) | + Nature Resist (1.0x) |
+| **of the Cobra** | 750 | + Phys Damage Gained as Nature Damage (2.0x)* | + Nature Penetration (1.5x) | + Nature Resist (1.0x) |
 | **of the Sniper** | 1000 | + Armor Penetration (1.5x) | + Critical Hit Damage (1.5x) | + Armor (1.0x) |
-| **of Thunder Strikes** | 750 | + Physical Dispersion* (1.0x) | + Lightning Damage (0.25x) | + Lightning Penetration (1.5x) | + Lightning Resist (1.0x) |
+| **of Thunder Strikes** | 750 | + Phys Damage Gained as Lightning Damage (2.0x)* | + Lightning Penetration (1.5x) | + Lightning Resist (1.0x) |
 | **of Toxic Fumes** | 500 | + Fire Damage (0.25x) | + Nature Damage (0.25x) | + Fire Resist (1.0x) | + Nature Resist (1.0x) |
 | **of Venom Shock** | 500 | + Lightning Damage (0.25x) | + Nature Damage (0.25x) | + Lightning Resist (1.0x) | + Nature Resist (1.0x) |
 
-_\* - Physical Dispersion converts all of the mob's physical damage to the element with the highest damage._
+_\* - The mob gains about 25-50% of their physical damage as the elemental damage._
 
 _\** - Spells are triggered when mobs deal damage or receive damage. Mob spell information can be found below._
 
