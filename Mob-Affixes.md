@@ -13,41 +13,41 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | Affix | Weight | Stat I | Stat II | Stat III | Stat IV | Stat V |
 | ----- | ------ | ------ | ------- | -------- | ------- | ------- |
 | **Accurate** | 1000 | + Critical Hit Chance (2.0x) | + Critical Hit Damage (2.0x) |
-| **Cold Casting** | 750 | + **Frost Nova Spell** (On Damage Dealt)** | + Frost Resist (2.0x) |
+| **Cold Casting** | 750 | + **Frost Nova Spell** (On Damage Dealt)** | + Frost Penetration (1.5x) |
 | **Deadly** | 1000 | + Physical Attack Damage Percent (1.5x) | + Armor Penetration (2.0x) |
 | **Deterministic** | 750 | + Armor Penetration (1.5x) | + Critical Hit Chance (3.0x) |
 | **Evasive** | 1000 | + Dodge (3.0x) | + Dodge Percent (1.0x) |
-| **Flame Casting** | 750 | + **Flame Sweep Spell** (On Damage Dealt)** | + Fire Resist (2.0x) |
-| **Lightning Casting** | 750 | + **Lightning Discharge Spell** (On Damage Dealt)** | + Lightning Resist (2.0x) |
+| **Flame Casting** | 750 | + **Flame Sweep Spell** (On Damage Dealt)** | + Fire Penetration (1.5x) |
+| **Lightning Casting** | 750 | + **Lightning Discharge Spell** (On Damage Dealt)** | + Lightning Penetration (1.5x) |
 | **Massive** | 1000 | + Health (1.0x) | + Health Percent (2.0x) | + Armor (1.0x) |
 | **Prismatic** | 500 | + Frost Damage (0.1x) | + Fire Damage (0.1x) | + Lightning Damage (0.1x) | + Nature Damage (0.1x) | + Elemental Resists (0.5x) |
 | **Regenerative** | 1000 | + Health Regeneration (3.0x) | + Dodge (1.0x) |
 | **Resistant** | 1000 | + Armor (1.0x) | + Elemental Resists (1.5x) |
 | **Sanguine Casting** | 750 | + **Bloody Strike Spell** (On Damage Dealt)** | + Armor Penetration (2.0x) | + Life on Hit (1.0x) |
-| **Venom Casting** | 750 | + **Weaken Curse Spell** (On Damage Received)** | + Nature Resist (2.0x) |
+| **Venom Casting** | 750 | + **Weaken Curse Spell** (On Damage Received)** | + Nature Penetration (1.5x) |
 
 ### Suffixes
 
 | Affix | Weight | Stat I | Stat II | Stat III | Stat IV |
 | ----- | ------ | ------ | ------- | -------- | -------- |
-| **of Conductivity** | 500 | + Frost Damage (0.25x) | + Lightning Damage (0.25x) | + Frost Resist (1.0x) | + Lightning Resist (1.0x) |
+| **of Conductivity** | 500 | + Phys DMG Gained as Frost DMG (1.0x)* | + Phys DMG Gained as Lightning DMG (1.0x)* | + Frost Resist (1.5x) | + Lightning Resist (1.5x) |
 | **of Elemental Resistance** | 1000 | + Elemental Resists (3.0x) |
-| **of Harsh Winter** | 750 | + Phys Damage Gained as Frost Damage (2.0x)* | + Frost Penetration (1.5x) | + Frost Resist (1.0x) |
+| **of Harsh Winter** | 750 | + Phys DMG Gained as Frost DMG (2.0x)* | + Frost Penetration (1.0x) | + Frost Resist (2.0x) |
 | **of Leeching** | 1000 | + Lifesteal (3.0x) | + Life On Hit (1.0x) | + Armor (1.0x) |
-| **of Liquid Death** | 500 | + Frost Damage (0.25x) | + Nature Damage (0.25x) | + Frost Resist (1.0x) | + Nature Resist (1.0x) |
+| **of Liquid Death** | 500 | + Phys DMG Gained as Frost DMG (1.0x)* | + Phys DMG Gained as Nature DMG (1.0x)* | + Frost Resist (1.5x) | + Nature Resist (1.5x) |
 | **of Mountains** | 1000 | + Health (3.0x) | + Armor (1.0x) |
-| **of Raging Volcano** | 750 | + Phys Damage Gained as Fire Damage (2.0x)* | + Fire Penetration (1.5x) | + Fire Resist (1.0x) |
-| **of Retribution** | 500 | + Fire Damage (0.25x) | + Lightning Damage (0.25x) | + Fire Resist (1.0x) | + Lightning Resist (1.0x) |
+| **of Raging Volcano** | 750 | + Phys DMG Gained as Fire DMG (2.0x)* | + Fire Penetration (1.0x) | + Fire Resist (2.0x) |
+| **of Retribution** | 500 | + Phys DMG Gained as Fire DMG (1.0x)* | + Phys DMG Gained as Lightning DMG (1.0x)* | + Fire Resist (1.5x) | + Lightning Resist (1.5x) |
 | **of Rock Skin** | 1000 | + Armor (2.0x) | + Armor Percent (3.0x) |
-| **of Scalding** | 500 | + Frost Damage (0.25x) | + Fire Damage (0.25x) | + Frost Resist (1.0x) | + Fire Resist (1.0x) |
+| **of Scalding** | 500 | + Phys DMG Gained as Frost DMG (1.0x)* | + Phys DMG Gained as Fire DMG (1.0x)* | + Frost Resist (1.5x) | + Fire Resist (1.5x) |
 | **of Speed Casting** | 750 | + **Speed Spell** (On Damage Received)** | + Dodge (1.0x) |
-| **of the Cobra** | 750 | + Phys Damage Gained as Nature Damage (2.0x)* | + Nature Penetration (1.5x) | + Nature Resist (1.0x) |
+| **of the Cobra** | 750 | + Phys DMG Gained as Nature DMG (2.0x)* | + Nature Penetration (1.0x) | + Nature Resist (2.0x) |
 | **of the Sniper** | 1000 | + Armor Penetration (1.5x) | + Critical Hit Damage (1.5x) | + Armor (1.0x) |
-| **of Thunder Strikes** | 750 | + Phys Damage Gained as Lightning Damage (2.0x)* | + Lightning Penetration (1.5x) | + Lightning Resist (1.0x) |
-| **of Toxic Fumes** | 500 | + Fire Damage (0.25x) | + Nature Damage (0.25x) | + Fire Resist (1.0x) | + Nature Resist (1.0x) |
-| **of Venom Shock** | 500 | + Lightning Damage (0.25x) | + Nature Damage (0.25x) | + Lightning Resist (1.0x) | + Nature Resist (1.0x) |
+| **of Thunder Strikes** | 750 | + Phys DMG Gained as Lightning DMG (2.0x)* | + Lightning Penetration (1.0x) | + Lightning Resist (2.0x) |
+| **of Toxic Fumes** | 500 | + Phys DMG Gained as Fire DMG (1.0x)* | + Phys DMG Gained as Nature DMG (1.0x)* | + Fire Resist (1.5x) | + Nature Resist (1.5x) |
+| **of Venom Shock** | 500 | + Phys DMG Gained as Lightning DMG (1.0x)* | + Phys DMG Gained as Nature DMG (1.0x)* | + Lightning Resist (1.5x) | + Nature Resist (1.5x) |
 
-_\* - The mob gains about 25-50% of their physical damage as the elemental damage._
+_\* - The mob gains about 12.5-25% of their physical damage as the elemental damage._
 
 _\** - Spells are triggered when mobs deal damage or receive damage. Mob spell information can be found below._
 
