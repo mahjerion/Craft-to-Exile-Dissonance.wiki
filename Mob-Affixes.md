@@ -14,7 +14,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | ----- | ------ | ------ | ------- | -------- | ------- | ------- |
 | **Accurate** | 1000 | + Critical Hit Chance (2.0x) | + Critical Hit Damage (2.0x) |
 | **Cold Casting** | 750 | + **Frost Nova Spell** (On Damage Dealt)** | + Frost Penetration (1.5x) |
-| **Deadly** | 1000 | + Physical Attack Damage Percent (1.5x) | + Armor Penetration (2.0x) |
+| **Deadly** | 1000 | + Physical Attack Damage Percent (2.0x) | + Armor Penetration (2.0x) |
 | **Deterministic** | 750 | + Armor Penetration (1.5x) | + Critical Hit Chance (3.0x) |
 | **Evasive** | 1000 | + Dodge (3.0x) | + Dodge Percent (1.0x) |
 | **Flame Casting** | 750 | + **Flame Sweep Spell** (On Damage Dealt)** | + Fire Penetration (1.5x) |
@@ -42,7 +42,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **of Scalding** | 500 | + Phys DMG Gained as Frost DMG (1.0x)* | + Phys DMG Gained as Fire DMG (1.0x)* | + Frost Resist (1.5x) | + Fire Resist (1.5x) |
 | **of Speed Casting** | 750 | + **Speed Spell** (On Damage Received)** | + Dodge (1.0x) |
 | **of the Cobra** | 750 | + Phys DMG Gained as Nature DMG (2.0x)* | + Nature Penetration (1.0x) | + Nature Resist (2.0x) |
-| **of the Sniper** | 1000 | + Armor Penetration (1.5x) | + Critical Hit Damage (1.5x) | + Armor (1.0x) |
+| **of the Sniper** | 1000 | + Armor Penetration (3.0x) | + Critical Hit Damage (1.5x) | + Armor (1.0x) |
 | **of Thunder Strikes** | 750 | + Phys DMG Gained as Lightning DMG (2.0x)* | + Lightning Penetration (1.0x) | + Lightning Resist (2.0x) |
 | **of Toxic Fumes** | 500 | + Phys DMG Gained as Fire DMG (1.0x)* | + Phys DMG Gained as Nature DMG (1.0x)* | + Fire Resist (1.5x) | + Nature Resist (1.5x) |
 | **of Venom Shock** | 500 | + Phys DMG Gained as Lightning DMG (1.0x)* | + Phys DMG Gained as Nature DMG (1.0x)* | + Lightning Resist (1.5x) | + Nature Resist (1.5x) |
