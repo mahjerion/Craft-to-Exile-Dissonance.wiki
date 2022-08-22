@@ -5,6 +5,7 @@ Do note the following:
 * Some of the Chaos stats have **negative** effects such as the Clueless and Clumsy stats. Stats with only penalties have been _italicized_.
 * The weight determines the chance that a stat is rolled, based against the weight of the other stats.
 * The multipliers (denoted by 1.0x, etc.) are a relative indicator of how much of the stat the mob is receiving. 1.0x is the standard.
+* There is a very small chance that equipment drop with Chaos or Major Arcana Chaos stats already rolled in.
 
 ***
 
