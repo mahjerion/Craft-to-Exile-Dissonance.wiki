@@ -4,9 +4,9 @@
 
 ***
 
-In Craft to Exile [Dissonance], there are 7 different skill trees to choose from. You can access the skill menu through the **Mine and Slash** hub (press H).
+In Craft to Exile [Dissonance], there are 8 different skill trees to choose from. You can access the skill menu through the **Mine and Slash** hub (press H).
 
-Note: you get to choose from an additional skill tree at level 10. Be careful allocating your first point as you cannot take back the point. However, it is possible to craft reset potions later on.
+Note: you get to choose from an additional skill tree at level 10, and another at 100. Be careful allocating your first point as you cannot take back the point. However, it is possible to craft reset potions later on.
 
 | Element | Specialization|
 | ---- | ---- |
@@ -17,6 +17,7 @@ Note: you get to choose from an additional skill tree at level 10. Be careful al
 |Hunting | Damage & Utility (Bow Specialization)
 |Divine | Healing & Physical Damage
 |Unholy | Damage & Utility
+|Force | Damage & Utility
 
 Let's take a look at the water skill tree:
 
