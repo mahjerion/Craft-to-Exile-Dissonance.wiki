@@ -27,6 +27,6 @@ Hosting a server with Akliz is dead simple. It should be pretty easy with other 
 ## Updating Your Server
 1. If you're updating through Akliz, you can usually just update through their automated process without worries.
 1. Before you update your server, it's recommended that you backup your world, server.properties, and any custom configurations first.
-1. Delete the config, defaultconfig, global_data_pack, ma-chat, mods, and scripts folders in your server. In the case that Forge is also updated, you will also need to delete the libraries folder, and the forge .jar. Do NOT delete your world save and server.properties!
+1. Delete the config, defaultconfig, openloader, ma-chat, mods, and scripts folders in your server. In the case that Forge is also updated, you will also need to delete the libraries folder, and the forge .jar. Do NOT delete your world save and server.properties!
 1. Copy the same folders and file you deleted from the step above from the new [server files](https://www.curseforge.com/minecraft/modpacks/crafttoexiledissonance/files) into your server. We delete and copy because sometimes I remove files, and simply copying the new files over will not remove files that were meant to be deleted.
 1. Alternatively, if you're hosting on your own PC, you can just [follow the steps](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Server-Setup#hosting-a-server-on-your-pc) to set up a new server, then move over your world save and server.properties.
