@@ -24,7 +24,7 @@ The maximum number of affixes a mob can have at any time is 2 (a prefix + a suff
 | **Regenerative** | 1000 | + Health Regeneration (3.0x) | + Dodge (1.0x) |
 | **Resistant** | 1000 | + Armor (1.0x) | + Elemental Resists (3.0x) |
 | **Sanguine Casting** | 750 | + **Bloody Strike Spell** (On Damage Dealt)** | + Armor Penetration (2.0x) | + Life on Hit (1.0x) |
-| **Venom Casting** | 750 | + **Weaken Curse Spell** (On Damage Received)** | + Nature Penetration (1.5x) |
+| **Venom Casting** | 750 | + **Weaken Curse Spell** (On Damage Dealt)** | + Nature Penetration (1.5x) |
 
 ### Suffixes
 
@@ -59,7 +59,7 @@ _\** - Spells are triggered when mobs deal damage or receive damage. Mob spell i
 
 **Lightning Discharge Spell** - When mob deals damage, send out a lightning nova that deals damage around them in large AOE.
 
-**Weaken Curse Spell** - When mob receives damage, weaken the attacker with a curse that reduces spell damage, cooldown reduction, and elemental resistances for about 10 seconds. The curse also applies a small Nature DoT on the attacker.
+**Weaken Curse Spell** - When mob deals damage, weaken the target with a curse that reduces spell damage, cooldown reduction, and elemental resistances for about 10 seconds. The curse also applies a small Nature DoT on the attacker.
 
 **Bloody Strike Spell** - When mob deals damage, apply 2 bleed stacks to targets in front of them.
 
