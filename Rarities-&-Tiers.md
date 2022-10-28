@@ -8,13 +8,13 @@ In regards to stats, mobs have innate stats that are multiplied by rarity and ti
 
 The way affix chance works is the mob will roll for both affixes first, and if it fails, will then roll for a single affix.
 
-| Rarity | Name | Weight | HP Multi | DMG Multi | Stat Multi | Loot Multi | EXP Multi | Single Affix Chance (%) | Both Affix Chance (%) |
+| Rarity | Name | Chance | HP Multi | DMG Multi | Stat Multi | Loot Multi | EXP Multi | Single Affix Chance (%) | Both Affix Chance (%) |
 | ------ | ---- | ------ | -------- | --------- | ---------- | ---------- | --------- | ----------------------- | --------------------- |
-| Common | Weak | 83.2 | 1.0 | 1.0 | 1.0 | 0.7 | 1.0 | 0 | 0 |
-| Uncommon | Adept | 12.8 | 1.5 | 1.25 | 1.25 | 1.25 | 2.0 | 50 | 0 |
-| Rare | Veteran | 3.2 | 2.0 | 1.5 | 1.5 | 2.0 | 4.0 | 100 | 12.5 |
-| Epic | Elite | 0.6 | 2.5 | 1.75 | 1.75 | 4.0 | 7.0 | 100 | 50 |
-| Legendary | Champion | 0.1 | 3.0 | 2.0 | 2.0 | 8.0 | 10.0 | 100 | 100 |
+| Common | Weak | 66.9% | 1.0 | 1.0 | 1.0 | 0.7 | 1.0 | 0 | 0 |
+| Uncommon | Adept | 22.3% | 1.5 | 1.25 | 1.25 | 1.25 | 2.0 | 50 | 0 |
+| Rare | Veteran | 7.4% | 2.0 | 1.5 | 1.5 | 2.0 | 4.0 | 100 | 12.5 |
+| Epic | Elite | 2.5% | 2.5 | 1.75 | 1.75 | 4.0 | 7.0 | 100 | 50 |
+| Legendary | Champion | 0.8% | 3.0 | 2.0 | 2.0 | 8.0 | 10.0 | 100 | 100 |
 | Boss | Boss | [Maps Only](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Maps) | 10.0 | 3.0 | 4.0 | 20.0 | 40.0 | 100 | 100 |
 
 ## Tiers
