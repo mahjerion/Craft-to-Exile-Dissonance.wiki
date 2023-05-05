@@ -1,7 +1,7 @@
 ## Wither (Level 26)
 
 <p align="center">
-<img width=20% height=20% src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/aa/Wither.png/revision/latest/scale-to-width-down/250?cb=20191229161710">
+<img width=20% height=20% src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/3b/Wither_JE2_BE2.png/revision/latest/scale-to-width-down/350?cb=20191229161710">
 </p>
 
 ### Spawn Location
