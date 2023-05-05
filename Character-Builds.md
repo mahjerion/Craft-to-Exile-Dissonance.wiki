@@ -21,21 +21,21 @@ Also, check out Pari's extensive document on Ocean combinations [here](https://d
 
 [Mahj's Martyrdom Striker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Martyrdom-Striker) - this bruiser-style melee build scales off of HP and is a great way to start the game without worrying about defenses. The main spell of the build is Martyrdom, and the secondary tree is up to you.
 
-[Cinder's Leeching Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Leeching-Fire) - this face-tanking, melee-slapping, fire-stick build is a sure*fire* way to light up your day. This build scales defenses with damage by focusing on Lifesteal and its ability to be extremely bursty.
+[2.16.3] [Cinder's Leeching Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Leeching-Fire) - this face-tanking, melee-slapping, fire-stick build is a sure*fire* way to light up your day. This build scales defenses with damage by focusing on Lifesteal and its ability to be extremely bursty.
 
-[PieSauce's Storm Unga Bunga](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Storm-Unga-Bunga) - if you're looking to faceroll your keyboard with the highest lightning damage you could possibly muster up, look no further! This pure-damage build utilizes huge bonuses to lightning damage and synergies with mana to provide maximum output, while retaining some defensive structure in the form of Mana Battery.
+[2.16.3] [PieSauce's Storm Unga Bunga](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Storm-Unga-Bunga) - if you're looking to faceroll your keyboard with the highest lightning damage you could possibly muster up, look no further! This pure-damage build utilizes huge bonuses to lightning damage and synergies with mana to provide maximum output, while retaining some defensive structure in the form of Mana Battery.
 
 ### Spellcaster
 
 [Mahj's Mana Battery Frostsparker](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Mana-Battery-Frostsparker) - this spell-slinging build takes advantage of two strong AOE abilities early on, and transitions into one of the most self-sustaining and defensive spell-based builds without sacrificing too much damage!
 
-[MystiqNova's World On Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire) - ever want to just burn everything in the world? Do you have pyromantic-tendencies? Focused primarily on Fire Mastery, this build utilizes the great AOE effects and high single-target damage output of the Fire Mastery tree. "Clearing groups of enemies swiftly, like setting the whole world on fire."
+[2.16.3] [MystiqNova's World On Fire](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/World-On-Fire) - ever want to just burn everything in the world? Do you have pyromantic-tendencies? Focused primarily on Fire Mastery, this build utilizes the great AOE effects and high single-target damage output of the Fire Mastery tree. "Clearing groups of enemies swiftly, like setting the whole world on fire."
 
 ### Ranger
 
 [Mahj's Crit AoE Arrow Mob Deleter](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Crit-AoE-Arrow-Mob-Deleter) - warning: mobs will explode from a single arrow. This crit build relies on the powerful area of effect triggers from Exert and Critical Surge. It also deals fantastic single target DPS thanks to Imbue, and Hunting Mastery's innate strength against single targets. This is NOT a bleed build.
 
-[Cinder's Bow Haemorrhage](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Bow-Haemorrhage) - if you're looking to bleed your enemies out from a distance while healing from their suffering, this is the build for you. This build takes advantage of quick hitting Hunting spells like Arrow Barrage to quickly apply stacks of bleed from Bleed Mastery, and relies on the Warlock node to quickly recuperate health.
+[2.16.3] [Cinder's Bow Haemorrhage](https://github.com/mahjerion/Craft-to-Exile-Dissonance/wiki/Bow-Haemorrhage) - if you're looking to bleed your enemies out from a distance while healing from their suffering, this is the build for you. This build takes advantage of quick hitting Hunting spells like Arrow Barrage to quickly apply stacks of bleed from Bleed Mastery, and relies on the Warlock node to quickly recuperate health.
 
 ### Summoner
 
