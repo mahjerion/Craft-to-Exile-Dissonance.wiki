@@ -3,7 +3,7 @@
 The Amalgalich is a powerful undead boss from Lycanites Mobs. Do not try to take this boss on alone! And beware, the Amalgalich has a one-shot succ move.
 
 <p align="center">
-<img width="150" height="150" src="https://wiki.lycanitesmobs.com/_media/creatures:amalgalich.png?w=300&tok=0ac35d">
+<img width="150" height="150" src="https://i.imgur.com/C7jOrRo.png">
 </p>
 
 ### Spawn Location
@@ -28,7 +28,7 @@ The Amalgalich is a massive undead that will constantly bombard targets with gia
 Asmodeus is known to be the mastermind behind any form of demonic invasion, sometimes even Rahovart falls in line.
 
 <p align="center">
-<img width="150" height="150" src="https://wiki.lycanitesmobs.com/_media/creatures:asmodeus.png?w=200&tok=ec0284">
+<img width="150" height="150" src="http://i.imgur.com/FH7LU1h.png">
 </p>
 
 ### Spawn Location
@@ -53,7 +53,7 @@ This great demon, or devil, has a wide array of attacks and is capable of jumpin
 As the lord of the Underworld, Rahovart's name alone strikes fear and terror into the hearts of even the most evil of beings.
 
 <p align="center">
-<img width="150" height="200" src="https://wiki.lycanitesmobs.com/_media/creatures:rahovart.png?w=400&h=600&tok=7f854e">
+<img width="150" height="200" src="http://i.imgur.com/39GJnxq.png">
 </p>
 
 ### Spawn Location
